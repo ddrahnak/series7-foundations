@@ -224,7 +224,7 @@ Foundations.register({
     <p>This lesson supports Chapter 15 (Portfolio and Market Analysis) and Chapter 16 (Fundamental Analysis).</p>
     <p class="muted">Tracker topics: Economics and securities analysis.</p>
     <p class="muted">Not covered here: financial statements and ratios, reading price charts, the yield curve and exchange rates. Chapters 15 and 16 teach them.</p>
-    <p class="muted">Lesson 9, Matching investments to people, comes next.</p>
+    <p><a href="#lesson-9">Next: Lesson 9, Matching investments to people</a></p>
   </div>
 </section>
 <footer>A study aid written for this course. It is simplified on purpose. Your STC materials are the authority on exam details.</footer>

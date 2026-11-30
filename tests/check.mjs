@@ -181,6 +181,31 @@ const mathChecks = {
       if (phase === 'trough') ok(lv < 3, `L8 at ${t} the trough phase sits at the bottom of the wave`);
     }
     ok(seen.size === 4, 'L8 the slider reaches all four phases');
+  },
+  'lesson-9': m => {
+    ok(JSON.stringify(m.CAPS) === '{"low":30,"medium":60,"high":90}', 'L9 illustrative comfort limits: 30%, 60% and 90% in stocks');
+    ok(m.timeCap(1) === 0 && m.timeCap(2) === 0 && m.timeCap(4) === 16 && m.timeCap(10) === 64 && m.timeCap(30) === 100, 'L9 the time limit at 1, 2, 4, 10 and 30 years');
+    ok(JSON.stringify(m.mix(1, 'high')) === '{"stocks":0,"bonds":40,"cash":60}', 'L9 one year, high tolerance: no stocks');
+    ok(JSON.stringify(m.mix(4, 'high')) === '{"stocks":16,"bonds":64,"cash":20}', 'L9 four years, high tolerance: 16% stocks');
+    ok(JSON.stringify(m.mix(10, 'medium')) === '{"stocks":60,"bonds":35,"cash":5}', 'L9 ten years, medium tolerance: 60% stocks');
+    ok(JSON.stringify(m.mix(30, 'low')) === '{"stocks":30,"bonds":65,"cash":5}', 'L9 thirty years, low tolerance: 30% stocks');
+    ok(JSON.stringify(m.mix(30, 'high')) === '{"stocks":90,"bonds":5,"cash":5}', 'L9 thirty years, high tolerance: 90% stocks');
+    ok(m.limitedBy(4, 'high') === 'time' && m.limitedBy(30, 'low') === 'tolerance', 'L9 which limit wins: time at 4 years, comfort at 30');
+    ok(m.gainType(14) === 'long' && m.gainType(12) === 'short' && m.gainType(13) === 'long' && m.gainType(6) === 'short', 'L9 a gain is long-term only when held more than 12 months');
+    for (const tol of ['low', 'medium', 'high']) {
+      let prev = -1;
+      for (let years = 1; years <= 30; years++) {
+        const x = m.mix(years, tol), tag = `L9 ${tol} tolerance, ${years} years`;
+        ok(x.stocks + x.bonds + x.cash === 100, `${tag}: the mix adds to 100%`);
+        ok(x.stocks >= 0 && x.bonds >= 0 && x.cash >= 0, `${tag}: no part is negative`);
+        ok(x.stocks === Math.min(m.CAPS[tol], m.timeCap(years)), `${tag}: stocks are the lower of the two limits`);
+        ok(x.stocks >= prev, `${tag}: more time never means less stock`);
+        ok(x.stocks <= m.mix(years, 'high').stocks && x.stocks >= m.mix(years, 'low').stocks, `${tag}: more tolerance never means less stock`);
+        const why = m.limitedBy(years, tol);
+        ok(why === 'time' ? m.timeCap(years) < m.CAPS[tol] : why === 'tolerance' ? m.CAPS[tol] < m.timeCap(years) : m.CAPS[tol] === m.timeCap(years), `${tag}: limitedBy() names the lower limit`);
+        prev = x.stocks;
+      }
+    }
   }
 };
 
