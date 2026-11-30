@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "test": "node tests/check.mjs",
+    "test:browser": "node tools/click-through.mjs",
     "serve": "node tools/serve.mjs",
     "build:drive": "node tools/build-standalone.mjs"
   }
