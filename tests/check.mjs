@@ -160,6 +160,27 @@ const mathChecks = {
         ok(m.intrinsic(type, K, price) >= 0, `L7 ${type} at ${price}: intrinsic value is never negative`);
       }
     }
+  },
+  'lesson-8': m => {
+    ok(near(m.level(0), 0, 1e-9) && near(m.level(100), 0, 1e-9), 'L8 the wave is at its low at both troughs');
+    ok(near(m.level(50), 100, 1e-9), 'L8 the wave is at its high at the peak');
+    ok(near(m.level(25), 50, 1e-9) && near(m.level(75), 50, 1e-9), 'L8 the wave is halfway up in mid-expansion and mid-contraction');
+    ok(m.phaseAt(20) === 'expansion' && m.phaseAt(50) === 'peak' && m.phaseAt(75) === 'contraction' && m.phaseAt(100) === 'trough' && m.phaseAt(0) === 'trough', 'L8 phases at 0, 20, 50, 75 and 100');
+    ok(m.phaseAt(25) === 'expansion' && m.phaseAt(5) === 'trough' && m.phaseAt(6) === 'expansion' && m.phaseAt(45) === 'peak' && m.phaseAt(56) === 'contraction' && m.phaseAt(95) === 'trough', 'L8 phase boundaries');
+    ok(m.realReturn(5, 3) === 2 && m.realReturn(3, 5) === -2 && m.realReturn(4, 0) === 4, 'L8 real return is yield minus inflation');
+    const seen = new Set();
+    for (let t = 0; t <= 100; t++) {
+      const lv = m.level(t), phase = m.phaseAt(t);
+      seen.add(phase);
+      ok(lv >= -1e-9 && lv <= 100 + 1e-9, `L8 at ${t} the wave stays on the chart`);
+      ok(near(m.level(100 - t), lv, 1e-9), `L8 at ${t} the way down mirrors the way up`);
+      if (t > 0) ok(m.rising(t) === (m.level(t) > m.level(t - 1) + 1e-12 && t < 50), `L8 at ${t} rising() agrees with the wave`);
+      if (phase === 'expansion') ok(m.rising(t), `L8 at ${t} output grows in an expansion`);
+      if (phase === 'contraction') ok(!m.rising(t), `L8 at ${t} output shrinks in a contraction`);
+      if (phase === 'peak') ok(lv > 97, `L8 at ${t} the peak phase sits at the top of the wave`);
+      if (phase === 'trough') ok(lv < 3, `L8 at ${t} the trough phase sits at the bottom of the wave`);
+    }
+    ok(seen.size === 4, 'L8 the slider reaches all four phases');
   }
 };
 

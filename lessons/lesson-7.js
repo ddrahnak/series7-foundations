@@ -204,7 +204,7 @@ Foundations.register({
     <p>This lesson supports Chapter 12 (Options).</p>
     <p class="muted">Tracker topics: Options.</p>
     <p class="muted">Not covered here: spreads, straddles and other two-option positions, index options, opening an options account, margin and taxes. Chapter 12 teaches them.</p>
-    <p class="muted">Lesson 8, The economy, comes next.</p>
+    <p><a href="#lesson-8">Next: Lesson 8, The economy</a></p>
   </div>
 </section>
 <footer>A study aid written for this course. It is simplified on purpose. Your STC materials are the authority on exam details.</footer>
