@@ -15,7 +15,7 @@ Foundations.register({
 <header>
   <p class="eyebrow">Lesson 2 of 9 \u00b7 about 15 minutes</p>
   <h1>Risk and return</h1>
-  <p class="lede">Investments that can earn more can also lose more. Risk is how far the result can swing, and you can shrink part of it by not putting everything in one place.</p>
+  <p class="lede">More risk means a chance of bigger gains and bigger losses. You can shrink part of that risk, but not all of it, by diversifying: not putting everything in one place.</p>
 </header>
 
 <section class="block">
@@ -23,7 +23,7 @@ Foundations.register({
   <p>Each bar shows how far one year&rsquo;s result can swing for that kind of investment. The safest is at the bottom, and each step up widens the bar in both directions.</p>
   <figure class="fig">
     <div class="ladder" id="l2-ladder" role="img" aria-label="Six kinds of investment from Treasury bills at the bottom to options at the top. The range of possible one-year results widens at each step up, on both the loss side and the gain side."></div>
-    <figcaption>The risk ladder. You cannot reach for the wide right side of a bar without accepting its left side too. Widths are illustrative, not measurements.</figcaption>
+    <figcaption>The risk ladder. You cannot reach for the wide gain side of a bar without accepting its loss side too. Widths are illustrative, not measurements.</figcaption>
   </figure>
 </section>
 
@@ -34,7 +34,7 @@ Foundations.register({
 </section>
 
 <section class="block">
-  <h2>What spreading your money does</h2>
+  <h2>What spreading your money does (Diversification)</h2>
   <p>Some risk belongs to one company. Some belongs to the whole market. Drag the slider to hold more stocks and see which kind goes away.</p>
   <div class="lab">
     <div class="slider">
@@ -65,7 +65,7 @@ Foundations.register({
 </section>
 
 <section class="block">
-  <h2>The quiet risk in a fixed payment</h2>
+  <h2>The quiet risk in a fixed payment (Inflation risk)</h2>
   <p>A bond that pays $50 a year pays exactly $50 every year. Drag the slider to see what that $50 buys later.</p>
   <div class="lab">
     <div class="presets" id="l2-years">
@@ -140,19 +140,20 @@ Foundations.register({
     ];
     const LO = -100, HI = 150, pos = v => (v - LO) / (HI - LO) * 100;
     const ladder = q('#l2-ladder');
-    LADDER.forEach(([name, lo, hi]) => {
+    // Say what the two sides mean before the first bar: loss to the left of the center line, gain to the right
+    const top = el('div', 'ladder-head'), loss = el('span', '', 'Loss'), same = el('span', 'mid', 'no change'), gain = el('span', '', 'Gain');
+    loss.style.left = pos(0) / 2 + '%'; same.style.left = pos(0) + '%'; gain.style.left = (pos(0) + 100) / 2 + '%';
+    top.append(loss, same, gain); ladder.append(top);
+    LADDER.forEach(([name, lo, hi], i) => {
       const row = el('div'), head = el('div', 'bar-head'), track = el('div', 'track');
       head.append(el('span', '', name));
+      if (i === 0) head.append(el('span', 'group-label', 'Highest risk'));
+      if (i === LADDER.length - 1) head.append(el('span', 'group-label', 'Lowest risk'));
       const zero = el('span', 'gridv zero'); zero.style.left = pos(0) + '%'; track.append(zero);
       if (lo < 0) { const b = el('span', 'bar loss'); b.style.left = pos(lo) + '%'; b.style.width = (pos(0) - pos(lo)) + '%'; track.append(b); }
       const g = el('span', 'bar gain'); g.style.left = pos(0) + '%'; g.style.width = (pos(hi) - pos(0)) + '%'; track.append(g);
       row.append(head, track); ladder.append(row);
     });
-    const axis = el('div', 'axis');
-    const lose = el('span', '', '\u2190 lose more'), same = el('span', '', 'no change'), gain = el('span', '', 'gain more \u2192');
-    lose.style.cssText = 'left:0;transform:none'; same.style.left = pos(0) + '%'; gain.style.cssText = 'right:0;left:auto;transform:none';
-    axis.append(lose, same, gain);
-    ladder.append(axis);
 
     /* Causes and their names */
     [

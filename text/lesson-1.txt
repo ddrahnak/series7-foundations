@@ -26,10 +26,10 @@ What you receive: the same interest each period, then your money back.
 
 [Picture: You pay the company for shares. The company pays you dividends only if the board declares them, and there is no date when your money comes back.]
 
-Caption: A stock is a share of ownership. Dividends are a choice, and the company never owes you your money back. To cash out, you sell your shares to another investor.
+Caption: A stock is a share of ownership. The company never owes you your money back. To cash out, you sell your shares to another investor.
 
 - You are an owner. You hold a share of the company.
-- You get a share of the profits, called dividends, when the board decides to pay them.
+- Some companies pay out part of their profits as dividends. The board decides each time, and many companies pay none.
 - Your upside has no ceiling. If the company grows, so does your share.
 - If the company fails, you are paid last.
 
@@ -59,7 +59,7 @@ Caption: Every year works the same way. Lenders are paid their fixed interest fi
 
 [Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
 
-- Given: Lenders bought bonds $400,000 paying 6% a year
+- Given: Lenders bought bonds $400,000 paying 6% a year, which is $24,000
 - Given: Owners bought stock $600,000 with no promised payment
 - Option: Bad year
 - Option: Thin year

@@ -61,6 +61,7 @@ Foundations.register({
     </svg>
     <figcaption>The top row holds the buyers, who have rights. The bottom row holds the sellers, who have obligations. A buyer is also called a holder, and a seller is also called a writer. Being assigned means a buyer has used the option and the seller must now do her part.</figcaption>
   </figure>
+  <p class="note"><b>Think of it like a ticket.</b> The buyer holds a ticket she can use or throw away. The seller has made a promise and must keep it if the buyer shows up. <b>Where it stops:</b> selling a ticket costs the seller nothing more. The seller of an option can end up owing far more than she was paid.</p>
 </section>
 
 <section class="block">
@@ -88,6 +89,7 @@ Foundations.register({
     <li>Monthly options expire on the third Friday of the month. After that the option no longer exists.</li>
     <li>The Options Clearing Corporation issues every listed option and stands behind it, so a buyer does not depend on one seller keeping her word.</li>
   </ul>
+  <p class="note"><b>Think of the premium like a deposit that holds a price.</b> Pay $300 today and the price of $50 a share is held for her until the option expires. <b>Where it stops:</b> a deposit usually comes off the final price. A premium does not. It is gone whether she uses the option or not.</p>
 </section>
 
 <section class="block">
@@ -114,6 +116,7 @@ Foundations.register({
     <li>Premium equals intrinsic value plus time value. With the stock at 57, a 50 call priced at 9 has 7 of intrinsic value and 2 of time value.</li>
     <li>Time value shrinks as expiration gets closer and is gone on the last day.</li>
   </ul>
+  <p class="note"><b>Think of a call like a coupon to buy something for $50.</b> If the store price is $58, the coupon is worth $8. If the store price is $45, the coupon is worth nothing, because she would just pay $45. <b>Where it stops:</b> a coupon is free and an option is not. In the money means the option is worth something, not that she has made a profit.</p>
 </section>
 
 <section class="block">
@@ -151,6 +154,7 @@ Foundations.register({
     <li>For breakeven, think &ldquo;call up, put down&rdquo;: add the premium to a call&rsquo;s strike price, and subtract it from a put&rsquo;s.</li>
     <li>Buyer and seller are mirror images. Every dollar one makes, the other loses.</li>
   </ul>
+  <p class="note"><b>Think of the seller like an insurance company.</b> She collects a small payment up front and keeps it most of the time. Once in a while she has to pay out far more than she took in. <b>Where it stops:</b> an insurance company spreads its risk over thousands of customers. One option seller may have it all on one stock.</p>
 </section>
 
 <section class="block">
@@ -175,6 +179,7 @@ Foundations.register({
     <li>A call is covered when the seller owns the shares she may have to deliver. Without the shares it is uncovered, also called naked.</li>
     <li>A covered call gives only a little protection. If the stock falls, the premium is all that softens the loss.</li>
   </ul>
+  <p class="note"><b>Think of a protective put like phone insurance.</b> She pays a little now so that a bad drop does not cost her the full amount. <b>Where it stops:</b> the put does not replace what she lost. It lets her sell at the strike price, so she still takes the fall down to that price, plus the premium she paid.</p>
 </section>
 
 <section class="block">

@@ -3,7 +3,7 @@ Plain-text copy of an interactive lesson, for a reader that cannot run the page.
 The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-2
 This file is generated from the lesson's source. It is a study aid, simplified on purpose.
 
-Big idea: Investments that can earn more can also lose more. Risk is how far the result can swing, and you can shrink part of it by not putting everything in one place.
+Big idea: More risk means a chance of bigger gains and bigger losses. You can shrink part of that risk, but not all of it, by diversifying: not putting everything in one place.
 
 ## More upside comes with more downside
 
@@ -11,15 +11,15 @@ Each bar shows how far one year's result can swing for that kind of investment. 
 
 [Picture: Six kinds of investment from Treasury bills at the bottom to options at the top. The range of possible one-year results widens at each step up, on both the loss side and the gain side.]
 
-- Options you buy
+- Loss - no change - Gain
+- Options you buy - Highest risk
 - Common stock
 - High-yield bonds
 - Investment-grade corporate bonds
 - Treasury bonds
-- Treasury bills
-- <- lose more - no change - gain more ->
+- Treasury bills - Lowest risk
 
-Caption: The risk ladder. You cannot reach for the wide right side of a bar without accepting its left side too. Widths are illustrative, not measurements.
+Caption: The risk ladder. You cannot reach for the wide gain side of a bar without accepting its loss side too. Widths are illustrative, not measurements.
 
 ## Risk has more than one cause
 
@@ -34,7 +34,7 @@ The exam expects you to match what went wrong to the name of the risk. Read each
 - When rates fall and money comes back - Reinvestment risk - Interest and maturing principal are reinvested at lower rates.
 - When the issuer repays early - Call risk - Bonds are usually called after rates fall, so you reinvest for less.
 
-## What spreading your money does
+## What spreading your money does (Diversification)
 
 Some risk belongs to one company. Some belongs to the whole market. Drag the slider to hold more stocks and see which kind goes away.
 
@@ -53,7 +53,7 @@ Illustrative numbers, chosen to show the shape.
 - Market risk is the floor. Diversifying cannot remove it.
 - The exam calls company risk nonsystematic and market risk systematic.
 
-## The quiet risk in a fixed payment
+## The quiet risk in a fixed payment (Inflation risk)
 
 A bond that pays $50 a year pays exactly $50 every year. Drag the slider to see what that $50 buys later.
 

@@ -97,11 +97,11 @@ Foundations.register({
           <line class="d-ghost" x1="172" y1="125" x2="234" y2="125"/>
           <line class="d-line" x1="154" y1="119.5" x2="165" y2="130.5"/><line class="d-line" x1="154" y1="130.5" x2="165" y2="119.5"/>
         </svg>
-        <figcaption>A stock is a share of ownership. Dividends are a choice, and the company never owes you your money back. To cash out, you sell your shares to another investor.</figcaption>
+        <figcaption>A stock is a share of ownership. The company never owes you your money back. To cash out, you sell your shares to another investor.</figcaption>
       </figure>
       <ul>
         <li>You are an owner. You hold a share of the company.</li>
-        <li>You get a share of the profits, called dividends, when the board decides to pay them.</li>
+        <li>Some companies pay out part of their profits as dividends. The board decides each time, and many companies pay none.</li>
         <li>Your upside has no ceiling. If the company grows, so does your share.</li>
         <li>If the company fails, you are paid last.</li>
       </ul>
@@ -180,7 +180,7 @@ Foundations.register({
   </figure>
   <div class="lab">
     <div class="setup">
-      <div>Lenders bought bonds <b>$400,000</b>paying 6% a year</div>
+      <div>Lenders bought bonds <b>$400,000</b>paying 6% a year, which is $24,000</div>
       <div>Owners bought stock <b>$600,000</b>with no promised payment</div>
     </div>
     <div class="presets" id="l1-presets">

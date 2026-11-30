@@ -191,6 +191,9 @@ input[type=range]{accent-color:var(--accent);width:100%;height:30px;margin:0}
 
 /* Shared pieces for later lessons */
 .ladder{display:flex;flex-direction:column;gap:10px}
+.ladder-head{position:relative;height:20px;font:600 13px/20px var(--body);letter-spacing:.08em;text-transform:uppercase}
+.ladder-head span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+.ladder-head .mid{font:500 11px/20px var(--num);letter-spacing:0;text-transform:none;color:var(--ink-2)}
 .bar.plain{background:var(--accent);border-radius:0 4px 4px 0}
 .bar.ink{background:var(--ink);border-radius:0 4px 4px 0}
 .causes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px}

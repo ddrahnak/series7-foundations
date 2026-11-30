@@ -13,6 +13,8 @@ There are two kinds of option, a call and a put, and each one has a buyer and a 
 
 Caption: The top row holds the buyers, who have rights. The bottom row holds the sellers, who have obligations. A buyer is also called a holder, and a seller is also called a writer. Being assigned means a buyer has used the option and the seller must now do her part.
 
+Think of it like a ticket. The buyer holds a ticket she can use or throw away. The seller has made a promise and must keep it if the buyer shows up. Where it stops: selling a ticket costs the seller nothing more. The seller of an option can end up owing far more than she was paid.
+
 ## Reading a contract
 
 An option is written as one short line. Each piece answers a question.
@@ -24,6 +26,8 @@ Caption: The strike price is the price at which the stock changes hands if the o
 - Using an option is called exercising it. The holder of a stock option can exercise on any business day up to expiration.
 - Monthly options expire on the third Friday of the month. After that the option no longer exists.
 - The Options Clearing Corporation issues every listed option and stands behind it, so a buyer does not depend on one seller keeping her word.
+
+Think of the premium like a deposit that holds a price. Pay $300 today and the price of $50 a share is held for her until the option expires. Where it stops: a deposit usually comes off the final price. A premium does not. It is gone whether she uses the option or not.
 
 ## In the money and out of the money
 
@@ -37,6 +41,8 @@ Caption: A call is in the money when the stock is above the strike price: the ri
 - Time value is the rest of the premium. Buyers pay it for the chance that the stock moves their way before expiration.
 - Premium equals intrinsic value plus time value. With the stock at 57, a 50 call priced at 9 has 7 of intrinsic value and 2 of time value.
 - Time value shrinks as expiration gets closer and is gone on the last day.
+
+Think of a call like a coupon to buy something for $50. If the store price is $58, the coupon is worth $8. If the store price is $45, the coupon is worth nothing, because she would just pay $45. Where it stops: a coupon is free and an option is not. In the money means the option is worth something, not that she has made a profit.
 
 ## Profit and loss at expiration
 
@@ -62,6 +68,8 @@ Slider: Stock price at expiration (from 30 to 70, starts at 58)
 - For breakeven, think "call up, put down": add the premium to a call's strike price, and subtract it from a put's.
 - Buyer and seller are mirror images. Every dollar one makes, the other loses.
 
+Think of the seller like an insurance company. She collects a small payment up front and keeps it most of the time. Once in a while she has to pay out far more than she took in. Where it stops: an insurance company spreads its risk over thousands of customers. One option seller may have it all on one stock.
+
 ## Options with stock she already owns
 
 Options are not only for betting on a price. Two common uses start with stock already in the account.
@@ -72,6 +80,8 @@ Caption: A protective put works like insurance: she pays a premium, and if the s
 
 - A call is covered when the seller owns the shares she may have to deliver. Without the shares it is uncovered, also called naked.
 - A covered call gives only a little protection. If the stock falls, the premium is all that softens the loss.
+
+Think of a protective put like phone insurance. She pays a little now so that a bad drop does not cost her the full amount. Where it stops: the put does not replace what she lost. It lets her sell at the strike price, so she still takes the fall down to that price, plus the premium she paid.
 
 ## Matching the option to the client
 
