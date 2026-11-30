@@ -108,6 +108,29 @@ const mathChecks = {
         ok(s.preferred >= 0 && s.common >= 0 && s.short >= 0, `${tag}: no negative amounts`);
       }
     }
+  },
+  'lesson-6': m => {
+    ok(m.NAV === 19 && JSON.stringify(m.SCHEDULE) === '[[0,5],[25000,4],[50000,3],[100000,2],[250000,1]]', 'L6 illustrative fund: $19.00 NAV and a five-step schedule');
+    ok(m.salesChargePct(5000) === 5 && m.salesChargePct(24999) === 5, 'L6 under $25,000 the sales charge is 5%');
+    ok(m.salesChargePct(25000) === 4 && m.salesChargePct(48000) === 4, 'L6 $25,000 and $48,000 pay 4%');
+    ok(m.salesChargePct(50000) === 3 && m.salesChargePct(100000) === 2 && m.salesChargePct(300000) === 1, 'L6 $50,000 pays 3%, $100,000 pays 2%, $300,000 pays 1%');
+    ok(near(m.offeringPrice(19, 5), 20, 1e-9), 'L6 $19.00 NAV with a 5% charge has a $20.00 offering price');
+    ok(near(m.offeringPrice(19, 4), 19.7917, 0.0001), 'L6 $19.00 NAV with a 4% charge has a $19.79 offering price');
+    ok(m.offeringPrice(19, 0) === 19, 'L6 with no sales charge the offering price is the NAV');
+    ok(near(m.chargeFromPrices(20, 19), 5, 1e-9), 'L6 a $20.00 price over a $19.00 NAV is a 5% sales charge');
+    ok(m.chargeDollars(10000, 5) === 500 && m.chargeDollars(48000, 4) === 1920, 'L6 sales charge dollars: $500 on $10,000 at 5%, $1,920 on $48,000 at 4%');
+    ok(near(m.sharesBought(10000, 20), 500, 1e-9), 'L6 $10,000 at $20.00 buys 500 shares');
+    ok(m.nextBreakpoint(48000) === 50000 && m.nextBreakpoint(50000) === 100000 && m.nextBreakpoint(5000) === 25000, 'L6 next breakpoints above $48,000, $50,000 and $5,000');
+    ok(m.nextBreakpoint(250000) === null && m.nextBreakpoint(300000) === null, 'L6 no breakpoint above the top step');
+    let prevPct = 99, prevShares = 0;
+    for (let amount = 5000; amount <= 300000; amount += 1000) {
+      const pct = m.salesChargePct(amount), pop = m.offeringPrice(m.NAV, pct), shares = m.sharesBought(amount, pop);
+      ok(pct <= prevPct && pct >= 1 && pct <= 8.5, `L6 at $${amount} the charge never rises with size and stays under the 8.5% ceiling`);
+      ok(near(m.chargeFromPrices(pop, m.NAV), pct, 1e-9), `L6 at $${amount} the charge is that percentage of the offering price`);
+      ok(near(shares * m.NAV, amount - m.chargeDollars(amount, pct), 1e-6), `L6 at $${amount} the shares are worth the amount minus the sales charge`);
+      ok(shares > prevShares, `L6 at $${amount} more money buys more shares`);
+      prevPct = pct; prevShares = shares;
+    }
   }
 };
 

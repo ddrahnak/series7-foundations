@@ -98,8 +98,8 @@ Every lesson has these parts, in this order:
 | 3 | Interest rates and bond prices | The seesaw, yields, premium and discount | 5, 6, 8 | Done |
 | 4 | The bond families | Corporates, Treasuries, agencies, and munis with their tax angle | 6, 7, 8 | Done |
 | 5 | Stocks in depth | Common vs. preferred, dividends, rights and warrants | 4 | Done |
-| 6 | Packaged products | Mutual funds, ETFs and annuities, and what they cost | 9, 10 | Next |
-| 7 | Options | Rights vs. obligations | 12 | To do |
+| 6 | Packaged products | Mutual funds, ETFs and annuities, and what they cost | 9, 10 | Done |
+| 7 | Options | Rights vs. obligations | 12 | Next |
 | 8 | The economy | The business cycle, the Fed, inflation, and what each does to prices | 15, 16 | To do |
 | 9 | Matching investments to people | Objectives, time horizon, taxes, and suitable recommendations | 1, 2, 14 | To do |
 
@@ -113,7 +113,7 @@ Exam facts used in the course: 125 scored questions, 3 hours 45 minutes, passing
 
 1. **Copy my results button.** Add it once, to `F.quiz` in the shared kit, so every lesson gets it. After at least one answer, a "Copy my results" button puts one line of plain text on the clipboard for the learner to paste into her AI tutor, which logs it to her tracker. Format: `Lesson 3, Interest rates and bond prices: 4 of 6. Missed: Q3 <short topic>, Q5 <short topic>.` Give each question an optional `topic` (two to five words) to name misses; fall back to the first words of the question. Use `navigator.clipboard.writeText`, and if that fails, show the text selected in a box so it can be copied by hand. Confirm with a short "Copied" message. Nothing is sent anywhere or stored. Lesson 1 has its own quiz code inside `index.html`, so either give it the same button or move it to `F.quiz` as part of item 2. Add tests for the text it builds.
 2. Move Lesson 1 out of `index.html` into `lessons/lesson-1.js`, so the shell holds no lesson and the standalone builder covers every lesson. Move its tests with it.
-3. Build Lessons 6 to 9.
+3. Build Lessons 7 to 9.
 
 ## Working in this repo
 

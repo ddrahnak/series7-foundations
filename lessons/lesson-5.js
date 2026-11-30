@@ -240,7 +240,7 @@ Foundations.register({
     <p>This lesson supports Chapter 4 (Equity Securities).</p>
     <p class="muted">Tracker topics: Equity securities.</p>
     <p class="muted">Not covered here: stock splits, American depositary receipts (ADRs) and restricted stock. Chapter 4 teaches them.</p>
-    <p class="muted">Lesson 6, Packaged products, comes next.</p>
+    <p><a href="#lesson-6">Next: Lesson 6, Packaged products</a></p>
   </div>
 </section>
 <footer>A study aid written for this course. It is simplified on purpose. Your STC materials are the authority on exam details.</footer>
