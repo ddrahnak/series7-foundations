@@ -85,6 +85,29 @@ const mathChecks = {
         ok((y > m.afterTaxYield(m.CORP, b) + 1e-9) === (b > m.breakEvenBracket(y, m.CORP) + 1e-9), `L4 at ${b}% a ${y.toFixed(1)}% muni: the muni wins only above the break-even rate`);
       }
     }
+  },
+  'lesson-5': m => {
+    const annual = m.annualPreferred(m.SHARES, m.PAR, m.RATE);
+    ok(annual === 60000, 'L5 10,000 shares of 6% preferred with $100 par are owed $60,000 a year');
+    ok(m.annualPreferred(1, 100, 6) === 6, 'L5 one share of 6% preferred with $100 par pays $6 a year');
+    ok(m.preferredOwed(60000, 2, true) === 180000, 'L5 cumulative, 2 years skipped: owed $180,000');
+    ok(m.preferredOwed(60000, 2, false) === 60000, 'L5 non-cumulative, 2 years skipped: owed $60,000');
+    ok(m.preferredOwed(6, 2, true) === 18, 'L5 per share: $6 cumulative preferred with 2 years skipped is owed $18');
+    ok(JSON.stringify(m.split(100000, 180000)) === '{"preferred":100000,"common":0,"short":80000}', 'L5 $100,000 against $180,000: all to preferred, $80,000 short');
+    ok(JSON.stringify(m.split(250000, 180000)) === '{"preferred":180000,"common":70000,"short":0}', 'L5 $250,000 against $180,000: common gets $70,000');
+    ok(m.conversionRatio(100, 25) === 4, 'L5 $100 par at a $25 conversion price converts to 4 shares');
+    ok(m.cumulativeVotes(100, 3) === 300, 'L5 100 shares and 3 seats give 300 cumulative votes');
+    for (const cumulative of [true, false]) for (let y = 0; y <= 3; y++) {
+      const owed = m.preferredOwed(annual, y, cumulative);
+      ok(owed <= 400000, `L5 ${cumulative ? 'cumulative' : 'non-cumulative'}, ${y} skipped: the amount owed fits on the lab's scale`);
+      for (let cash = 0; cash <= 400000; cash += 10000) {
+        const s = m.split(cash, owed), tag = `L5 ${cumulative ? 'cumulative' : 'non-cumulative'}, ${y} skipped, $${cash}`;
+        ok(s.preferred + s.common === cash, `${tag}: every dollar is handed out once`);
+        ok(s.preferred + s.short === owed, `${tag}: paid plus short equals what preferred is owed`);
+        ok(s.common === 0 || s.short === 0, `${tag}: common is paid only after preferred is paid in full`);
+        ok(s.preferred >= 0 && s.common >= 0 && s.short >= 0, `${tag}: no negative amounts`);
+      }
+    }
   }
 };
 

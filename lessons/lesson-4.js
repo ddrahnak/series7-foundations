@@ -241,7 +241,7 @@ Foundations.register({
     <h3>In your STC course</h3>
     <p>This lesson supports Chapter 6 (Corporate Debt), Chapter 7 (Municipal Debt) and Chapter 8 (U.S. Treasury and Government Agency Debt).</p>
     <p class="muted">Tracker topics: Corporate debt; Municipal securities; US government and agency debt; Taxation.</p>
-    <p class="muted">Lesson 5, Stocks in depth, comes next.</p>
+    <p><a href="#lesson-5">Next: Lesson 5, Stocks in depth</a></p>
   </div>
 </section>
 <footer>A study aid written for this course. It is simplified on purpose. Your STC materials are the authority on exam details.</footer>

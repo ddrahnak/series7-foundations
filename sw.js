@@ -10,6 +10,7 @@ const SHELL = [
   'lessons/lesson-2.js',
   'lessons/lesson-3.js',
   'lessons/lesson-4.js',
+  'lessons/lesson-5.js',
   'fonts/bricolage-grotesque.woff2',
   'fonts/ibm-plex-sans-400.woff2',
   'fonts/ibm-plex-sans-500.woff2',
