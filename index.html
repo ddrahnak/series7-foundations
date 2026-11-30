@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Series 7 Foundations</title>
+<meta name="description" content="Nine visual lessons on the investment ideas behind the Series 7 exam.">
+<meta name="theme-color" content="#eef1ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1412" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="S7 Foundations">
+<style>
+/* fonts:start  Self-hosted so the site works offline and calls no other website. Licences are in fonts/. */
+@font-face{font-family:"Bricolage Grotesque";src:url(fonts/bricolage-grotesque.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(fonts/ibm-plex-sans-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(fonts/ibm-plex-sans-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(fonts/ibm-plex-sans-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(fonts/ibm-plex-mono-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(fonts/ibm-plex-mono-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(fonts/ibm-plex-mono-600.woff2) format("woff2");font-weight:600;font-display:swap}
+/* fonts:end */
+:root{
+  /* Layout: one reading column, 720px at most, so each lesson reads top to bottom on a phone. Labs sit in bordered panels inside the column. */
+  --paper:#eef1ee;
+  --surface:#ffffff;
+  --ink:#16211d;
+  --ink-2:#56635d;
+  --rule:#dde3df;
+  --rule-strong:#b3beb8;
+  --accent:#2456d6;
+  --on-accent:#ffffff;
+  --gain:#0f8a5f;
+  --loss:#d8432f;
+  --gain-text:#0b6b48;
+  --loss-text:#b3321f;
+  --display:"Bricolage Grotesque","Avenir Next","Segoe UI",sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --num:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#0f1412;--surface:#171d1a;--ink:#e9efeb;--ink-2:#9aa8a1;--rule:#29322e;--rule-strong:#44514b;
+    --accent:#6590f2;--on-accent:#0b1020;--gain:#13a08a;--loss:#e8604c;--gain-text:#4fd1a1;--loss-text:#ff8a76;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0f1412;--surface:#171d1a;--ink:#e9efeb;--ink-2:#9aa8a1;--rule:#29322e;--rule-strong:#44514b;
+  --accent:#6590f2;--on-accent:#0b1020;--gain:#13a08a;--loss:#e8604c;--gain-text:#4fd1a1;--loss-text:#ff8a76;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--body)}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+[hidden]{display:none!important}
+.wrap{max-width:752px;margin:0 auto;padding:18px 16px 48px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px;font-size:14px}
+.brand{font:600 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);text-decoration:none}
+.topbar a.map{font-weight:500}
+.eyebrow{margin:0;font:600 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+h1{margin:8px 0 10px;font:700 34px/1.08 var(--display);letter-spacing:-.015em;text-wrap:balance}
+.lede{margin:0;font-size:18px;line-height:1.5;color:var(--ink-2);max-width:60ch}
+section.block{margin-top:40px;display:flex;flex-direction:column;gap:14px}
+h2{margin:0;font:600 23px/1.2 var(--display);letter-spacing:-.01em;text-wrap:balance}
+h3{margin:0;font:600 12px/1.2 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+p{margin:0;max-width:65ch}
+.muted{color:var(--ink-2)}
+.small{font-size:14px}
+
+/* Bond vs stock */
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.deal{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.deal-kicker{font:600 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.deal-name{display:flex;align-items:baseline;gap:8px;font:700 26px/1 var(--display)}
+.deal-name small{font:500 13px/1 var(--num);color:var(--ink-2)}
+.deal ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.flow{display:flex;flex-direction:column;gap:4px;border-top:1px solid var(--rule);padding-top:10px}
+.flow svg{width:100%;height:48px;display:block}
+.flow .pay{fill:var(--accent)}
+.flow .back{fill:var(--ink)}
+.flow .base{stroke:var(--rule-strong);stroke-width:1}
+.flow-cap{font-size:13px;color:var(--ink-2)}
+.note{border-left:3px solid var(--accent);background:var(--surface);border-radius:0 10px 10px 0;padding:12px 14px}
+.note b{font-weight:600}
+
+/* Diagrams */
+.fig{margin:0;display:flex;flex-direction:column;gap:8px}
+.fig svg{display:block;width:100%;height:auto;max-width:460px;color:var(--ink)}
+.deal .fig svg{max-width:none}
+.fig figcaption{font-size:14px;line-height:1.45;color:var(--ink-2);max-width:60ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px 24px;align-items:start}
+.figs h3{margin-bottom:10px}
+.d-box{fill:var(--paper);stroke:currentColor;stroke-width:1.5}
+.d-box.d-key{stroke:var(--accent);stroke-width:2}
+.d-ghost{fill:none;stroke:var(--rule-strong);stroke-width:1.5;stroke-dasharray:4 4}
+.d-axis{stroke:var(--rule-strong);stroke-width:1.5}
+.d-line{stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.d-line.d-acc{stroke:var(--accent)}
+.d-line.d-dash{stroke-dasharray:6 5}
+.d-fill{fill:currentColor}
+.d-acc-fill{fill:var(--accent)}
+.d-t{fill:currentColor;font:600 12px var(--body)}
+.d-l{fill:currentColor;font:500 11.5px var(--body)}
+.d-s{fill:var(--ink-2);font:500 11px var(--body)}
+
+/* Labs */
+.lab{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:14px}
+.setup{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.setup div{border:1px dashed var(--rule-strong);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.35}
+.setup b{display:block;font:600 17px/1.2 var(--num)}
+.presets{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--rule-strong);background:transparent;border-radius:999px;padding:7px 12px;font-size:14px;font-weight:500}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--surface)}
+.slider label{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15px}
+.slider output{font:600 18px var(--num)}
+input[type=range]{accent-color:var(--accent);width:100%;height:30px;margin:0}
+.sums{display:flex;flex-direction:column;font-variant-numeric:tabular-nums}
+.sums div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--rule)}
+.sums div:first-child{border-top:0}
+.sums span small{display:block;color:var(--ink-2);font-size:13px}
+.sums b{font:600 17px var(--num);white-space:nowrap}
+.sums .total{border-top:2px solid var(--ink)}
+.sums .total b{font-size:20px}
+.pos{color:var(--gain-text)} .neg{color:var(--loss-text)}
+.bars{display:flex;flex-direction:column;gap:10px}
+.bar-head{display:flex;justify-content:space-between;gap:12px;font-size:14px}
+.bar-head b{font:600 15px var(--num)}
+.plot{position:relative;display:flex;flex-direction:column;gap:10px}
+.track{position:relative;height:22px}
+.gridv{position:absolute;top:0;bottom:0;width:1px;background:var(--rule)}
+.gridv.zero{background:var(--rule-strong);width:2px;margin-left:-1px;top:-4px;bottom:-4px}
+.bar{position:absolute;top:0;height:22px;min-width:0;z-index:1}
+.bar.gain{background:var(--gain);border-radius:0 4px 4px 0}
+.bar.loss{background:var(--loss);border-radius:4px 0 0 4px}
+.axis{position:relative;height:18px;font:500 11px var(--num);color:var(--ink-2)}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.aha{font-weight:600;border-top:1px solid var(--rule);padding-top:12px}
+.notice{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;max-width:65ch}
+
+/* Who gets paid first */
+.tiers{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.tier{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:11px 0;border-top:1px solid var(--rule)}
+.tier:first-child{border-top:0;padding-top:0}
+.tier.owners-start{border-top:2px solid var(--ink)}
+.rank{width:26px;height:26px;border-radius:50%;border:1px solid var(--rule-strong);display:grid;place-items:center;font:600 13px var(--num)}
+.tier-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 10px}
+.tier-name{font-weight:600}
+.tier-note{font-size:13px;color:var(--ink-2);line-height:1.4}
+.tier-track{height:14px;border-radius:0 4px 4px 0;background:var(--paper);margin-top:6px;position:relative;overflow:hidden;min-width:10px}
+.tier-fill{position:absolute;left:0;top:0;bottom:0;background:var(--gain);border-radius:0 4px 4px 0}
+.tier-amt{font:500 13px var(--num);color:var(--ink-2);margin-top:4px}
+.pill{font:600 12px/1 var(--body);padding:5px 9px;border-radius:999px;border:1px solid currentColor;white-space:nowrap}
+.pill.full{color:var(--gain-text)} .pill.none{color:var(--loss-text)} .pill.part{color:var(--ink)}
+.group-label{font:600 12px/1.2 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+
+/* Glossary */
+.gloss-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+.gloss-box{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.gloss-box .gloss{align-self:stretch}
+.btn{border:1px solid var(--ink);background:transparent;border-radius:8px;padding:8px 12px;font-weight:600;font-size:14px}
+.gloss{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px}
+.gloss details{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:10px 12px}
+.gloss summary{font-weight:600;cursor:pointer}
+.gloss details p{margin-top:6px;font-size:15px;color:var(--ink-2)}
+
+/* Quiz */
+.quiz{display:flex;flex-direction:column;gap:12px}
+.q{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:16px;margin:0;display:flex;flex-direction:column;gap:10px;min-width:0}
+.q legend{float:left;width:100%;padding:0;font-weight:600;margin-bottom:10px}
+.q-num{font:600 12px/1 var(--num);color:var(--ink-2);display:block;margin-bottom:6px}
+.opts{display:flex;flex-direction:column;gap:6px;clear:both}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;border:1px solid var(--rule-strong);background:transparent;border-radius:10px;padding:10px 12px;font-size:15px;line-height:1.4}
+.opt .mark{flex:none;width:20px;font:600 14px var(--num);color:var(--ink-2)}
+.opt:disabled{cursor:default;color:var(--ink)}
+.opt.right{border-color:var(--gain);box-shadow:inset 0 0 0 1px var(--gain)}
+.opt.right .mark{color:var(--gain-text)}
+.opt.wrong{border-color:var(--loss);box-shadow:inset 0 0 0 1px var(--loss)}
+.opt.wrong .mark{color:var(--loss-text)}
+.fb{font-size:15px;border-top:1px solid var(--rule);padding-top:10px}
+.fb b{font-weight:600}
+.score{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;font-weight:600}
+
+/* Shared pieces for later lessons */
+.ladder{display:flex;flex-direction:column;gap:10px}
+.bar.plain{background:var(--accent);border-radius:0 4px 4px 0}
+.bar.ink{background:var(--ink);border-radius:0 4px 4px 0}
+.causes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px}
+.causes li{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.cause-if{font-size:13px;color:var(--ink-2)}
+.cause-name{font-weight:600}
+.cause-hit{font-size:14px;color:var(--ink-2);line-height:1.4}
+.clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px}
+.client{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:4px;font-size:15px;line-height:1.45}
+.client b{font-weight:600}
+.client .fit{font:600 12px/1.2 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.result{border:1px solid var(--rule);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:5px;min-width:0;align-items:flex-start}
+.result-l{font:600 11px/1.2 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.result-v{font:600 22px/1.1 var(--num)}
+.result-s{font-size:13px;color:var(--ink-2);line-height:1.35}
+.meter{position:relative;height:16px;border-radius:4px;background:var(--paper);overflow:hidden}
+.meter span{position:absolute;left:0;top:0;bottom:0;background:var(--accent);border-radius:0 4px 4px 0}
+.priceline{position:relative;height:58px;margin:0 8px}
+.priceline .rail{position:absolute;left:0;right:0;top:27px;height:2px;background:var(--rule-strong)}
+.priceline .par{position:absolute;top:16px;height:24px;width:2px;background:var(--ink);margin-left:-1px}
+.priceline .mark{position:absolute;top:20px;width:16px;height:16px;border-radius:50%;margin-left:-8px;border:2px solid var(--surface)}
+.priceline .mark.m2{background:var(--ink-2)} .priceline .mark.m20{background:var(--accent)}
+.priceline .zone{position:absolute;top:0;font:600 11px/1 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.priceline .plab{position:absolute;top:44px;font:500 11px var(--num);color:var(--ink-2);transform:translateX(-50%);white-space:nowrap}
+.sw{width:12px;height:12px;border-radius:3px;flex:none;display:inline-block}
+.keyline{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--ink-2);margin:0;padding:0;list-style:none}
+.keyline li{display:flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:50%;flex:none}
+.dot.m2{background:var(--ink-2)} .dot.m20{background:var(--accent)}
+.d-band{fill:var(--accent);opacity:.14}
+.d-dot{fill:var(--accent);stroke:var(--surface);stroke-width:2.5}
+.d-plank{stroke:currentColor;stroke-width:6;stroke-linecap:round}
+.d-bar{fill:var(--accent)} .d-bar.ink{fill:currentColor}
+
+/* Course map */
+.lessons{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.lessons li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:14px 0;border-top:1px solid var(--rule)}
+.lessons li:first-child{border-top:2px solid var(--ink)}
+.l-num{font:600 15px var(--num);color:var(--ink-2)}
+.l-title{font:600 18px/1.25 var(--display)}
+.l-title a{color:var(--ink);text-decoration-color:var(--accent);text-underline-offset:3px}
+.l-blurb{display:block;font:400 15px/1.45 var(--body);color:var(--ink-2);margin-top:2px}
+.state{font:600 12px/1 var(--body);padding:5px 9px;border-radius:999px;border:1px solid var(--rule-strong);color:var(--ink-2);white-space:nowrap}
+.state.ready{border-color:var(--accent);color:var(--accent)}
+.endcard{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+footer{margin-top:40px;font-size:13px;color:var(--ink-2);max-width:65ch}
+
+@media (min-width:720px){
+  .wrap{padding:28px 24px 64px}
+  h1{font-size:46px}
+  .lab,.q,.deal{padding:20px}
+}
+@media (max-width:520px){
+  .tier-head{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:400px){
+  .setup{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:no-preference){
+  .bar,.tier-fill{transition:width .18s ease,left .18s ease}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <nav class="topbar" aria-label="Course">
+    <a class="brand" href="#home">Series 7 Foundations</a>
+    <a class="map" href="#home" id="map-link">All lessons</a>
+  </nav>
+
+  <!-- Course map -->
+  <div id="view-home" hidden>
+    <header>
+      <p class="eyebrow">Investments and recommendations</p>
+      <h1>Series 7 Foundations</h1>
+      <p class="lede">Nine lessons that build the ideas behind the largest part of the exam. Each one stands on the one before it, so take them in order.</p>
+    </header>
+    <section class="block">
+      <ol class="lessons" id="lesson-list"></ol>
+    </section>
+    <footer>A study aid written for this course. It is simplified on purpose. Your STC materials are the authority on exam details.</footer>
+  </div>
+
+  <!-- Lesson 1 -->
+  <article id="view-lesson-1">
+    <header>
+      <p class="eyebrow">Lesson 1 of 9 · about 15 minutes</p>
+      <h1>Owning vs. lending</h1>
+      <p class="lede">A company that needs money can borrow it or sell a piece of itself. Almost every investment on the Series 7 is a version of one of those two deals.</p>
+    </header>
+
+    <section class="block" aria-labelledby="l1-two">
+      <h2 id="l1-two">Two ways to put money into a company</h2>
+      <div class="duo">
+        <div class="deal">
+          <span class="deal-kicker">Lend to it</span>
+          <span class="deal-name">Bond <small>debt</small></span>
+          <figure class="fig">
+            <svg viewBox="0 0 320 150" role="img" aria-label="You lend the company 1,000 dollars. The company pays you interest twice a year, then returns your 1,000 dollars at maturity.">
+              <rect class="d-box" x="6" y="14" width="72" height="124" rx="8"/>
+              <text class="d-t" x="42" y="74" text-anchor="middle">You</text>
+              <text class="d-s" x="42" y="90" text-anchor="middle">lender</text>
+              <rect class="d-box" x="242" y="14" width="72" height="124" rx="8"/>
+              <text class="d-t" x="278" y="74" text-anchor="middle">Company</text>
+              <text class="d-s" x="278" y="90" text-anchor="middle">borrower</text>
+              <text class="d-l" x="160" y="33" text-anchor="middle">You lend $1,000</text>
+              <line class="d-line" x1="86" y1="41" x2="226" y2="41"/><polygon class="d-fill" points="236,41 225,35.5 225,46.5"/>
+              <text class="d-l" x="160" y="73" text-anchor="middle">Interest, twice a year</text>
+              <line class="d-line d-acc" x1="94" y1="81" x2="234" y2="81"/><polygon class="d-acc-fill" points="84,81 95,75.5 95,86.5"/>
+              <text class="d-l" x="160" y="113" text-anchor="middle">$1,000 back at maturity</text>
+              <line class="d-line" x1="94" y1="121" x2="234" y2="121"/><polygon class="d-fill" points="84,121 95,115.5 95,126.5"/>
+            </svg>
+            <figcaption>A bond is a loan. Your money goes in, interest comes back on schedule, and the loan is repaid at the end.</figcaption>
+          </figure>
+          <ul>
+            <li>You are a creditor. The company owes you.</li>
+            <li>You get interest on a set schedule, and your money back on a set date.</li>
+            <li>Your upside is fixed. A great year pays you the same as an average one.</li>
+            <li>If the company fails, you are paid before the owners.</li>
+          </ul>
+          <div class="flow">
+            <svg viewBox="0 0 240 48" preserveAspectRatio="none" aria-hidden="true">
+              <line class="base" x1="0" x2="240" y1="47" y2="47"/>
+              <rect class="pay" x="8" y="35" width="22" height="12" rx="2"/><rect class="pay" x="42" y="35" width="22" height="12" rx="2"/>
+              <rect class="pay" x="76" y="35" width="22" height="12" rx="2"/><rect class="pay" x="110" y="35" width="22" height="12" rx="2"/>
+              <rect class="pay" x="144" y="35" width="22" height="12" rx="2"/><rect class="pay" x="178" y="35" width="22" height="12" rx="2"/>
+              <rect class="back" x="210" y="4" width="22" height="43" rx="2"/>
+            </svg>
+            <span class="flow-cap">What you receive: the same interest each period, then your money back.</span>
+          </div>
+        </div>
+        <div class="deal">
+          <span class="deal-kicker">Own part of it</span>
+          <span class="deal-name">Stock <small>equity</small></span>
+          <figure class="fig">
+            <svg viewBox="0 0 320 150" role="img" aria-label="You pay the company for shares. The company pays you dividends only if the board declares them, and there is no date when your money comes back.">
+              <rect class="d-box" x="6" y="14" width="72" height="124" rx="8"/>
+              <text class="d-t" x="42" y="74" text-anchor="middle">You</text>
+              <text class="d-s" x="42" y="90" text-anchor="middle">owner</text>
+              <rect class="d-box" x="242" y="14" width="72" height="124" rx="8"/>
+              <text class="d-t" x="278" y="74" text-anchor="middle">Company</text>
+              <text class="d-s" x="278" y="90" text-anchor="middle">part yours</text>
+              <text class="d-l" x="160" y="33" text-anchor="middle">You pay for shares</text>
+              <line class="d-line" x1="86" y1="41" x2="226" y2="41"/><polygon class="d-fill" points="236,41 225,35.5 225,46.5"/>
+              <text class="d-l" x="160" y="73" text-anchor="middle">Dividends, if declared</text>
+              <line class="d-line d-acc d-dash" x1="96" y1="81" x2="234" y2="81"/><polygon class="d-acc-fill" points="84,81 95,75.5 95,86.5"/>
+              <text class="d-l" x="160" y="111" text-anchor="middle">No money-back date</text>
+              <line class="d-ghost" x1="172" y1="125" x2="234" y2="125"/>
+              <line class="d-line" x1="154" y1="119.5" x2="165" y2="130.5"/><line class="d-line" x1="154" y1="130.5" x2="165" y2="119.5"/>
+            </svg>
+            <figcaption>A stock is a share of ownership. Dividends are a choice, and the company never owes you your money back. To cash out, you sell your shares to another investor.</figcaption>
+          </figure>
+          <ul>
+            <li>You are an owner. You hold a share of the company.</li>
+            <li>You get a share of the profits, called dividends, when the board decides to pay them.</li>
+            <li>Your upside has no ceiling. If the company grows, so does your share.</li>
+            <li>If the company fails, you are paid last.</li>
+          </ul>
+          <div class="flow">
+            <svg viewBox="0 0 240 48" preserveAspectRatio="none" aria-hidden="true">
+              <line class="base" x1="0" x2="240" y1="47" y2="47"/>
+              <rect class="pay" x="8" y="39" width="22" height="8" rx="2"/><rect class="pay" x="42" y="29" width="22" height="18" rx="2"/>
+              <rect class="pay" x="110" y="33" width="22" height="14" rx="2"/><rect class="pay" x="144" y="17" width="22" height="30" rx="2"/>
+              <rect class="pay" x="178" y="25" width="22" height="22" rx="2"/><rect class="pay" x="210" y="9" width="22" height="38" rx="2"/>
+            </svg>
+            <span class="flow-cap">What you receive: dividends that rise, fall or get skipped. Nothing is promised back.</span>
+          </div>
+        </div>
+      </div>
+      <div class="figs">
+        <div>
+          <h3>Fixed vs. no ceiling</h3>
+          <figure class="fig">
+            <svg viewBox="0 0 340 200" role="img" aria-label="As the company does better, the bond investor's payoff rises to a fixed level and stays flat, while the stock investor's payoff starts at nothing and keeps rising with no ceiling.">
+              <text class="d-s" x="40" y="13">What the investor ends up with</text>
+              <line class="d-axis" x1="40" y1="20" x2="40" y2="160"/><line class="d-axis" x1="40" y1="160" x2="326" y2="160"/>
+              <polyline class="d-line" points="40,138 104,92 320,92"/>
+              <line class="d-line d-acc" x1="40" y1="160" x2="296" y2="28"/><polygon class="d-acc-fill" points="305,23.4 298.3,32.4 293.7,23.6"/>
+              <text class="d-t" x="262" y="31" text-anchor="end">Stock: no ceiling</text>
+              <text class="d-t" x="320" y="110" text-anchor="end">Bond: fixed</text>
+              <text class="d-s" x="40" y="176">Fails</text>
+              <text class="d-s" x="183" y="176" text-anchor="middle">Gets by</text>
+              <text class="d-s" x="326" y="176" text-anchor="end">Booms</text>
+              <text class="d-s" x="183" y="194" text-anchor="middle">How the company does</text>
+            </svg>
+            <figcaption>The lender&rsquo;s payoff is capped at what was promised. The owner&rsquo;s payoff keeps rising with the company, and falls to nothing if it fails.</figcaption>
+          </figure>
+        </div>
+        <div>
+          <h3>Where the money goes</h3>
+          <figure class="fig">
+            <svg viewBox="0 0 340 204" role="img" aria-label="In the primary market the investor's money goes to the company in exchange for new shares or bonds. In the secondary market two investors trade with each other and the company gets nothing.">
+              <text class="d-t" x="8" y="14">Primary market</text>
+              <rect class="d-box" x="8" y="22" width="90" height="40" rx="8"/><text class="d-l" x="53" y="46" text-anchor="middle">Investor</text>
+              <rect class="d-box" x="242" y="22" width="90" height="40" rx="8"/><text class="d-l" x="287" y="46" text-anchor="middle">Company</text>
+              <text class="d-l" x="170" y="29" text-anchor="middle">money</text>
+              <line class="d-line d-acc" x1="106" y1="35" x2="224" y2="35"/><polygon class="d-acc-fill" points="234,35 223,29.5 223,40.5"/>
+              <line class="d-line" x1="116" y1="51" x2="234" y2="51"/><polygon class="d-fill" points="106,51 117,45.5 117,56.5"/>
+              <text class="d-l" x="170" y="68" text-anchor="middle">new shares or bonds</text>
+              <text class="d-t" x="8" y="104">Secondary market</text>
+              <rect class="d-box" x="8" y="112" width="90" height="40" rx="8"/><text class="d-l" x="53" y="136" text-anchor="middle">Investor A</text>
+              <rect class="d-box" x="242" y="112" width="90" height="40" rx="8"/><text class="d-l" x="287" y="136" text-anchor="middle">Investor B</text>
+              <text class="d-l" x="170" y="119" text-anchor="middle">money</text>
+              <line class="d-line d-acc" x1="106" y1="125" x2="224" y2="125"/><polygon class="d-acc-fill" points="234,125 223,119.5 223,130.5"/>
+              <line class="d-line" x1="116" y1="141" x2="234" y2="141"/><polygon class="d-fill" points="106,141 117,135.5 117,146.5"/>
+              <text class="d-l" x="170" y="158" text-anchor="middle">shares or bonds</text>
+              <rect class="d-ghost" x="95" y="172" width="150" height="28" rx="8"/><text class="d-s" x="170" y="190" text-anchor="middle">Company gets nothing</text>
+            </svg>
+            <figcaption>The company receives money only when it first sells a stock or bond. After that, investors trade with each other.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="l1-year">
+      <h2 id="l1-year">One year at Brightside Coffee</h2>
+      <p>Brightside is a made-up company. It raised $1,000,000 to open shops. Drag the slider to change how the year went, and watch who ends up with what.</p>
+      <figure class="fig">
+        <svg viewBox="0 0 320 186" role="img" aria-label="Each year the company's profit pays lenders their fixed interest first. Owners get whatever is left.">
+          <rect class="d-box" x="40" y="6" width="240" height="38" rx="8"/><text class="d-t" x="160" y="30" text-anchor="middle">The year&rsquo;s profit</text>
+          <line class="d-line" x1="160" y1="44" x2="160" y2="62"/><polygon class="d-fill" points="160,72 154.5,61 165.5,61"/>
+          <text class="d-l" x="174" y="62">lenders first</text>
+          <rect class="d-box" x="40" y="74" width="240" height="38" rx="8"/>
+          <text class="d-t" x="160" y="90" text-anchor="middle">Lenders</text><text class="d-s" x="160" y="104" text-anchor="middle">a fixed amount of interest</text>
+          <line class="d-line" x1="160" y1="112" x2="160" y2="130"/><polygon class="d-fill" points="160,140 154.5,129 165.5,129"/>
+          <text class="d-l" x="174" y="130">whatever is left</text>
+          <rect class="d-box d-key" x="40" y="142" width="240" height="38" rx="8"/>
+          <text class="d-t" x="160" y="158" text-anchor="middle">Owners</text><text class="d-s" x="160" y="172" text-anchor="middle">a lot, nothing or a loss</text>
+        </svg>
+        <figcaption>Every year works the same way. Lenders are paid their fixed interest first, and owners get what remains.</figcaption>
+      </figure>
+      <div class="lab">
+        <div class="setup">
+          <div>Lenders bought bonds <b>$400,000</b>paying 6% a year</div>
+          <div>Owners bought stock <b>$600,000</b>with no promised payment</div>
+        </div>
+        <div class="presets" id="year-presets">
+          <button type="button" class="chip" data-profit="-40000">Bad year</button>
+          <button type="button" class="chip" data-profit="24000">Thin year</button>
+          <button type="button" class="chip" data-profit="96000">Good year</button>
+          <button type="button" class="chip" data-profit="200000">Great year</button>
+        </div>
+        <div class="slider">
+          <label for="profit"><span>How did the year go?</span></label>
+          <input type="range" id="profit" min="-40000" max="200000" step="4000" value="96000">
+        </div>
+        <div class="sums">
+          <div><span>Profit before paying lenders</span><b id="sum-profit"></b></div>
+          <div><span>Interest owed to lenders<small>6% of $400,000, the same every year</small></span><b>&minus;$24,000</b></div>
+          <div class="total"><span>Left for owners</span><b id="sum-left"></b></div>
+        </div>
+        <div class="bars">
+          <h3>Return on the money each group put in</h3>
+          <div class="plot" id="plot-year">
+            <div>
+              <div class="bar-head"><span>Lenders (bondholders)</span><b id="ret-lend"></b></div>
+              <div class="track"><span class="bar gain" id="bar-lend"></span></div>
+            </div>
+            <div>
+              <div class="bar-head"><span>Owners (stockholders)</span><b id="ret-own"></b></div>
+              <div class="track"><span class="bar" id="bar-own"></span></div>
+            </div>
+            <div class="axis" id="axis-year"></div>
+          </div>
+        </div>
+        <p class="aha" id="aha-year"></p>
+        <p class="small muted">Taxes are left out to keep the picture clear.</p>
+      </div>
+      <h3>What to notice</h3>
+      <ul class="notice">
+        <li>Interest is a bill. The company owes it in good years and bad.</li>
+        <li>Owners get what is left. That can be a lot, nothing, or a loss.</li>
+        <li>This is why bonds are called fixed income, and why stocks carry more risk and more potential reward.</li>
+      </ul>
+    </section>
+
+    <section class="block" aria-labelledby="l1-fail">
+      <h2 id="l1-fail">If Brightside fails, who gets paid first</h2>
+      <p>Years later Brightside has more kinds of investors, and it goes bankrupt. Everything it owns is sold, and the cash is handed out in a strict order. Each group is paid in full before the next group gets a dollar.</p>
+      <div class="lab">
+        <div class="slider">
+          <label for="cash"><span>Everything is sold for</span><output id="cash-out" for="cash"></output></label>
+          <input type="range" id="cash" min="0" max="1300000" step="25000" value="500000">
+        </div>
+        <ol class="tiers" id="tiers"></ol>
+        <p class="aha" id="aha-fail"></p>
+      </div>
+      <h3>What to notice</h3>
+      <ul class="notice">
+        <li>Creditors come before owners.</li>
+        <li>Among bondholders, secured comes before unsecured, and unsecured before subordinated.</li>
+        <li>Among owners, preferred comes before common.</li>
+        <li>Common stockholders are last in line. That is the price of having no ceiling on the upside.</li>
+      </ul>
+    </section>
+
+    <section class="block" aria-labelledby="l1-words">
+      <div class="gloss-head">
+        <h2 id="l1-words">Words to own</h2>
+        <button type="button" class="btn" id="gloss-toggle">Hide the definitions</button>
+      </div>
+      <p class="muted" id="gloss-hint">Read them once. Then hide the definitions, say each one out loud, and tap a word to check.</p>
+      <div class="gloss" id="gloss"></div>
+    </section>
+
+    <section class="block" aria-labelledby="l1-check">
+      <h2 id="l1-check">Check yourself</h2>
+      <div class="quiz" id="quiz"></div>
+      <div class="score"><span id="score"></span><button type="button" class="btn" id="quiz-reset">Start the questions over</button></div>
+    </section>
+
+    <section class="block">
+      <div class="endcard">
+        <h3>In your STC course</h3>
+        <p>This lesson supports Chapter 4 (Equity Securities), Chapter 5 (Fundamentals of Debt) and Chapter 6 (Corporate Debt). The liquidation order here follows the one in the STC manual.</p>
+        <p><a href="#lesson-2">Next: Lesson 2, Risk and return</a></p>
+      </div>
+    </section>
+    <footer>A study aid written for this course. It is simplified on purpose. Your STC materials are the authority on exam details.</footer>
+  </article>
+</main>
+
+<script id="core">
+const Core = (() => {
+  const INTEREST = 24000, DEBT = 400000, EQUITY = 600000;
+  const usd = n => (n < 0 ? '−$' : '$') + Math.abs(Math.round(n)).toLocaleString('en-US');
+  const pct = x => { const v = Math.round(x * 1000) / 10; return (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1) + '%'; };
+
+  // One year: lenders are paid a fixed amount first, owners get the remainder
+  function year(profit) {
+    const left = profit - INTEREST;
+    return { profit, interest: INTEREST, left, lenderReturn: INTEREST / DEBT, ownerReturn: left / EQUITY };
+  }
+
+  // Liquidation: each claim is paid in full before the next one receives anything
+  const TIERS = [
+    { name: 'Secured bondholders', note: 'Their bonds are backed by specific property, such as the roasting plant.', claim: 200000, kind: 'lender' },
+    { name: 'Employees owed wages', note: 'Unpaid payroll.', claim: 25000, kind: 'lender' },
+    { name: 'Tax authorities', note: 'Unpaid taxes.', claim: 25000, kind: 'lender' },
+    { name: 'Debenture holders and general creditors', note: 'A debenture is a bond backed only by the company’s promise to pay.', claim: 200000, kind: 'lender' },
+    { name: 'Subordinated debenture holders', note: 'They agreed to stand behind the other lenders in exchange for a higher interest rate.', claim: 100000, kind: 'lender' },
+    { name: 'Preferred stockholders', note: 'Owners who are paid ahead of common stockholders.', claim: 150000, kind: 'owner' },
+    { name: 'Common stockholders', note: 'They put in $600,000 and get whatever is left.', claim: null, invested: 600000, kind: 'owner' }
+  ];
+  function liquidate(cash) {
+    let left = cash;
+    return TIERS.map(t => {
+      const paid = t.claim === null ? left : Math.min(left, t.claim);
+      left -= paid;
+      return { ...t, paid };
+    });
+  }
+
+  const LESSONS = [
+    { n: 1, id: 'lesson-1', title: 'Owning vs. lending', blurb: 'What stocks and bonds are, and who gets paid first.' },
+    { n: 2, title: 'Risk and return', blurb: 'Why more return means more risk, and the kinds of risk.' },
+    { n: 3, title: 'Interest rates and bond prices', blurb: 'The seesaw, yields, premium and discount.' },
+    { n: 4, title: 'The bond families', blurb: 'Corporates, Treasuries, agencies, and munis with their tax angle.' },
+    { n: 5, title: 'Stocks in depth', blurb: 'Common vs. preferred, dividends, rights and warrants.' },
+    { n: 6, title: 'Packaged products', blurb: 'Mutual funds, ETFs and annuities, and what they cost.' },
+    { n: 7, title: 'Options', blurb: 'Rights vs. obligations. Pairs with the Options Payoff Explorer.' },
+    { n: 8, title: 'The economy', blurb: 'The business cycle, the Fed, inflation, and what each does to prices.' },
+    { n: 9, title: 'Matching investments to people', blurb: 'Objectives, time horizon, taxes, and suitable recommendations.' }
+  ];
+
+  const GLOSSARY = [
+    ['Issuer', 'The company or government that sells a security to raise money.'],
+    ['Security', 'An investment you can buy and sell, such as a stock or a bond.'],
+    ['Bond', 'A loan from an investor to an issuer. The issuer pays interest and returns the loan on a set date.'],
+    ['Par value (principal)', 'The amount a bond pays back at the end. For most bonds it is $1,000.'],
+    ['Coupon', 'A bond’s stated yearly interest rate. A 6% coupon on a $1,000 bond pays $60 a year.'],
+    ['Maturity', 'The date a bond’s principal is paid back.'],
+    ['Stock (equity)', 'A share of ownership in a company.'],
+    ['Dividend', 'A payment of profits to stockholders. The board of directors decides whether to pay one.'],
+    ['Creditor', 'Someone the company owes money to. Bondholders are creditors.'],
+    ['Debenture', 'A bond backed only by the issuer’s promise to pay, with no specific property behind it.'],
+    ['Preferred stock', 'Stock that pays a fixed dividend and ranks ahead of common stock, usually without a vote.'],
+    ['Primary market', 'Where a security is first sold and the issuer receives the money.'],
+    ['Secondary market', 'Where investors trade securities with each other.']
+  ];
+
+  const QUESTIONS = [
+    { q: 'Brightside has a terrible year and earns no profit. Who is it still legally required to pay?',
+      opts: ['Common stockholders', 'Preferred stockholders', 'Bondholders', 'No one, because there is no profit'], a: 2,
+      why: 'Interest is a debt. The company owes it whether or not it made money. Dividends, common or preferred, are paid only when the board declares them.' },
+    { q: 'A client wants a set payment every six months and her money back in ten years. Which fits best?',
+      opts: ['Common stock', 'Preferred stock', 'A bond', 'Any of these'], a: 2,
+      why: 'Only a bond promises both scheduled interest and the return of principal at maturity. Preferred stock pays a fixed dividend, but it has no maturity date and the dividend is not a debt.' },
+    { q: 'Brightside’s profit triples. Which group gains the most?',
+      opts: ['Bondholders, because their interest rises with profit', 'Common stockholders, because they own what is left after interest', 'Both groups gain equally', 'Debenture holders'], a: 1,
+      why: 'Bond interest is fixed, so the extra profit flows to the owners.' },
+    { q: 'Brightside is liquidated. Which order of payment is correct?',
+      opts: ['Common stock, preferred stock, debentures, secured bonds', 'Secured bonds, debentures, preferred stock, common stock', 'Debentures, secured bonds, common stock, preferred stock', 'Preferred stock, secured bonds, debentures, common stock'], a: 1,
+      why: 'Creditors before owners. Secured before unsecured. Preferred before common.' },
+    { q: 'A client buys 100 shares of Brightside on the stock exchange from another investor. How much of her money goes to Brightside?',
+      opts: ['All of it', 'Half of it', 'None of it', 'Only the commission'], a: 2,
+      why: 'This is a secondary market trade between two investors. Brightside received its money when it first sold the shares in the primary market.' },
+    { q: 'Which statement about a bondholder is true?',
+      opts: ['She owns part of the company', 'She is a creditor of the company', 'She votes for the board of directors', 'Her payment depends on the board declaring it'], a: 1,
+      why: 'A bondholder has lent money to the company. She is owed interest and principal, and she has no ownership or vote.' }
+  ];
+
+  return { INTEREST, DEBT, EQUITY, usd, pct, year, TIERS, liquidate, LESSONS, GLOSSARY, QUESTIONS };
+})();
+</script>
+
+<script id="ui">
+(() => {
+  const { usd, pct, year, liquidate, LESSONS, GLOSSARY, QUESTIONS } = Core;
+  const $ = id => document.getElementById(id);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+
+  /* Views and the lesson registry. Later lessons live in their own files and register here. */
+  const VIEWS = ['home', 'lesson-1'];
+  function route() {
+    const h = (location.hash || '').slice(1), v = VIEWS.includes(h) ? h : 'lesson-1';
+    VIEWS.forEach(id => { $('view-' + id).hidden = id !== v; });
+    $('map-link').hidden = v === 'home';
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+
+  function buildMap() {
+    const list = $('lesson-list'); list.textContent = '';
+    LESSONS.forEach(l => {
+      const id = 'lesson-' + l.n, ready = VIEWS.includes(id), li = el('li');
+      li.append(el('span', 'l-num', String(l.n).padStart(2, '0')));
+      const t = el('span', 'l-title');
+      if (ready) { const a = el('a', '', l.title); a.href = '#' + id; t.append(a); } else t.append(l.title);
+      t.append(el('span', 'l-blurb', l.blurb));
+      li.append(t, el('span', 'state' + (ready ? ' ready' : ''), ready ? 'Ready' : 'Coming'));
+      list.append(li);
+    });
+  }
+
+  const F = window.Foundations = {
+    el, usd, pct, lessons: {},
+    register(lesson) { F.lessons[lesson.id] = lesson; },
+    // Six-question check with instant feedback
+    quiz(box, questions) {
+      const quiz = el('div', 'quiz'), bar = el('div', 'score'), score = el('span'), reset = el('button', 'btn', 'Start the questions over');
+      reset.type = 'button'; bar.append(score, reset); box.append(quiz, bar);
+      let answered = 0, correct = 0;
+      const show = () => { score.textContent = answered === 0 ? `${questions.length} questions` : `${correct} of ${answered} correct so far`; };
+      const build = () => {
+        answered = 0; correct = 0; quiz.textContent = '';
+        questions.forEach((item, qi) => {
+          const fs = el('fieldset', 'q'), lg = el('legend');
+          lg.append(el('span', 'q-num', `Question ${qi + 1} of ${questions.length}`), item.q);
+          const opts = el('div', 'opts'), fb = el('p', 'fb'); fb.hidden = true;
+          item.opts.forEach((text, oi) => {
+            const b = el('button', 'opt'); b.type = 'button';
+            b.append(el('span', 'mark', 'ABCD'[oi]), el('span', '', text));
+            b.addEventListener('click', () => {
+              const ok = oi === item.a;
+              opts.querySelectorAll('.opt').forEach((o, j) => {
+                o.disabled = true;
+                if (j === item.a) { o.classList.add('right'); o.querySelector('.mark').textContent = '✓'; }
+                else if (j === oi) { o.classList.add('wrong'); o.querySelector('.mark').textContent = '✕'; }
+              });
+              fb.textContent = ''; fb.append(el('b', '', ok ? 'Correct. ' : 'Not quite. '), item.why); fb.hidden = false;
+              answered++; if (ok) correct++; show();
+            });
+            opts.append(b);
+          });
+          fs.append(lg, opts, fb); quiz.append(fs);
+        });
+        show();
+      };
+      reset.addEventListener('click', build); build();
+    },
+    // Definitions that can be hidden for recall
+    glossary(box, terms) {
+      const btn = el('button', 'btn', 'Hide the definitions'), grid = el('div', 'gloss'); btn.type = 'button';
+      terms.forEach(([term, def]) => { const d = el('details'); d.open = true; d.append(el('summary', '', term), el('p', '', def)); grid.append(d); });
+      let open = true;
+      btn.addEventListener('click', () => { open = !open; grid.querySelectorAll('details').forEach(d => { d.open = open; }); btn.textContent = open ? 'Hide the definitions' : 'Show the definitions'; });
+      box.append(btn, grid);
+    },
+    start() {
+      const main = document.querySelector('main.wrap');
+      Object.values(F.lessons).sort((a, b) => a.n - b.n).forEach(l => {
+        const art = el('article'); art.id = 'view-' + l.id; art.hidden = true; art.innerHTML = l.html; main.append(art);
+        VIEWS.push(l.id);
+        try { l.init(art, F); } catch (err) { console.error(err); }
+      });
+      buildMap(); route();
+    }
+  };
+
+  /* Lab 1: one year */
+  const LO = -15, HI = 35, pos = v => (v - LO) / (HI - LO) * 100;
+  const plot = $('plot-year'), axis = $('axis-year');
+  [-10, 0, 10, 20, 30].forEach(v => {
+    plot.querySelectorAll('.track').forEach(tr => { const g = el('span', 'gridv' + (v === 0 ? ' zero' : '')); g.style.left = pos(v) + '%'; tr.prepend(g); });
+    const t = el('span', '', (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v) + '%'); t.style.left = pos(v) + '%'; axis.append(t);
+  });
+  function setBar(bar, r) {
+    const v = Math.max(LO, Math.min(HI, r * 100));
+    bar.className = 'bar ' + (v >= 0 ? 'gain' : 'loss');
+    bar.style.left = (v >= 0 ? pos(0) : pos(v)) + '%';
+    bar.style.width = Math.abs(v) / (HI - LO) * 100 + '%';
+  }
+  const profitEl = $('profit');
+  function renderYear() {
+    const y = year(+profitEl.value);
+    $('sum-profit').textContent = usd(y.profit);
+    $('sum-left').textContent = usd(y.left);
+    $('sum-left').className = y.left > 0 ? 'pos' : y.left < 0 ? 'neg' : '';
+    $('ret-lend').textContent = pct(y.lenderReturn);
+    $('ret-own').textContent = pct(y.ownerReturn);
+    setBar($('bar-lend'), y.lenderReturn);
+    setBar($('bar-own'), y.ownerReturn);
+    $('aha-year').textContent =
+      y.profit < 0 ? `The company lost ${usd(-y.profit)} and still owes lenders $24,000. Owners absorb all of it and end the year ${usd(-y.left)} down.`
+      : y.left < 0 ? `Profit did not cover the interest. Lenders are still owed $24,000, so owners end the year ${usd(-y.left)} down.`
+      : y.left === 0 ? 'Every dollar of profit went to lenders. Owners earned nothing.'
+      : `Lenders got their $24,000. Owners keep the remaining ${usd(y.left)}, a ${pct(y.ownerReturn).replace('+', '')} return against the lenders’ 6.0%.`;
+    document.querySelectorAll('#year-presets .chip').forEach(c => c.setAttribute('aria-pressed', +c.dataset.profit === y.profit));
+  }
+  profitEl.addEventListener('input', renderYear);
+  $('year-presets').addEventListener('click', e => { const c = e.target.closest('.chip'); if (c) { profitEl.value = c.dataset.profit; renderYear(); } });
+
+  /* Lab 2: who gets paid first */
+  const cashEl = $('cash'), SCALE = 600000;
+  const lower = s => s.charAt(0).toLowerCase() + s.slice(1);
+  function renderFail() {
+    const cash = +cashEl.value, rows = liquidate(cash);
+    $('cash-out').textContent = usd(cash);
+    const list = $('tiers'); list.textContent = '';
+    rows.forEach((t, i) => {
+      const li = el('li', 'tier' + (t.kind === 'owner' && rows[i - 1].kind === 'lender' ? ' owners-start' : ''));
+      li.append(el('span', 'rank', String(i + 1)));
+      const main = el('div'), head = el('div', 'tier-head');
+      head.append(el('span', 'tier-name', t.name));
+      const base = t.claim === null ? t.invested : t.claim, share = t.paid / base;
+      const state = t.claim === null ? (t.paid > 0 ? 'part' : 'none') : t.paid === t.claim ? 'full' : t.paid > 0 ? 'part' : 'none';
+      const label = t.claim === null ? (t.paid > 0 ? `Gets ${usd(t.paid)}` : '✕ Gets nothing')
+        : state === 'full' ? '✓ Paid in full' : state === 'part' ? `Paid ${Math.round(share * 100)}%` : '✕ Gets nothing';
+      head.append(el('span', 'pill ' + state, label));
+      main.append(head, el('div', 'tier-note', t.note));
+      const track = el('div', 'tier-track'); track.style.width = Math.max(3, base / SCALE * 100) + '%';
+      const fill = el('span', 'tier-fill'); fill.style.width = Math.min(1, share) * 100 + '%'; track.append(fill);
+      main.append(track, el('div', 'tier-amt', t.claim === null ? `${usd(t.paid)} back on $600,000 invested` : `${usd(t.paid)} of ${usd(t.claim)} owed`));
+      li.append(main); list.append(li);
+    });
+    const fixed = rows.slice(0, -1), common = rows[rows.length - 1], k = fixed.findIndex(t => t.paid < t.claim);
+    $('aha-fail').textContent =
+      cash === 0 ? 'There is nothing to hand out. Every group gets nothing.'
+      : k === -1 ? (common.paid > 0
+          ? `Every creditor and the preferred stockholders are paid in full. Common stockholders get the remaining ${usd(common.paid)}, which is ${Math.round(common.paid / common.invested * 100)}% of what they put in.`
+          : 'Every creditor and the preferred stockholders are paid in full. Nothing is left for common stockholders.')
+      : fixed[k].paid > 0 ? `${k === 0 ? '' : 'Everyone above them is paid in full. '}${fixed[k].name} get ${Math.round(fixed[k].paid / fixed[k].claim * 100)} cents on the dollar. Everyone below gets nothing.`
+      : `The cash runs out after ${lower(fixed[k - 1].name)}. ${fixed[k].name} and everyone below get nothing.`;
+  }
+  cashEl.addEventListener('input', renderFail);
+
+  /* Glossary */
+  GLOSSARY.forEach(([term, def]) => {
+    const d = el('details'); d.open = true;
+    d.append(el('summary', '', term), el('p', '', def));
+    $('gloss').append(d);
+  });
+  let glossOpen = true;
+  $('gloss-toggle').addEventListener('click', () => {
+    glossOpen = !glossOpen;
+    document.querySelectorAll('#gloss details').forEach(d => { d.open = glossOpen; });
+    $('gloss-toggle').textContent = glossOpen ? 'Hide the definitions' : 'Show the definitions';
+  });
+
+  /* Questions */
+  let answered = 0, correct = 0;
+  function renderScore() { $('score').textContent = answered === 0 ? `${QUESTIONS.length} questions` : `${correct} of ${answered} correct so far`; }
+  function renderQuiz() {
+    answered = 0; correct = 0;
+    const quiz = $('quiz'); quiz.textContent = '';
+    QUESTIONS.forEach((item, qi) => {
+      const fs = el('fieldset', 'q'), lg = el('legend');
+      lg.append(el('span', 'q-num', `Question ${qi + 1} of ${QUESTIONS.length}`), item.q);
+      const opts = el('div', 'opts'), fb = el('p', 'fb'); fb.hidden = true;
+      item.opts.forEach((text, oi) => {
+        const b = el('button', 'opt'); b.type = 'button';
+        b.append(el('span', 'mark', 'ABCD'[oi]), el('span', '', text));
+        b.addEventListener('click', () => {
+          const ok = oi === item.a;
+          opts.querySelectorAll('.opt').forEach((o, j) => {
+            o.disabled = true;
+            if (j === item.a) { o.classList.add('right'); o.querySelector('.mark').textContent = '✓'; }
+            else if (j === oi) { o.classList.add('wrong'); o.querySelector('.mark').textContent = '✕'; }
+          });
+          fb.textContent = ''; fb.append(el('b', '', ok ? 'Correct. ' : 'Not quite. '), item.why); fb.hidden = false;
+          answered++; if (ok) correct++; renderScore();
+        });
+        opts.append(b);
+      });
+      fs.append(lg, opts, fb); quiz.append(fs);
+    });
+    renderScore();
+  }
+  $('quiz-reset').addEventListener('click', renderQuiz);
+
+  renderYear(); renderFail(); renderQuiz();
+})();
+</script>
+<script src="lessons/lesson-2.js"></script>
+<script src="lessons/lesson-3.js"></script>
+<script>Foundations.start();</script>
+<script>
+/* Offline support. Skipped inside a preview frame and on file:// */
+if ('serviceWorker' in navigator && window.top === window.self && /^https?:$/.test(location.protocol)) {
+  window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+}
+</script>
+</body>
+</html>

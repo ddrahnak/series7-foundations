@@ -1,0 +1,17 @@
+# Build output
+dist/
+node_modules/
+
+# Never commit course-provider material or personal notes
+*.pdf
+*.docx
+*.pptx
+*Handoff*
+private/
+
+# Local tool settings and noise
+.claude/settings.local.json
+.env
+*.log
+.DS_Store
+Thumbs.db

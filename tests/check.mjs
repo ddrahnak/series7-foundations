@@ -1,0 +1,140 @@
+// Checks for Series 7 Foundations. No dependencies. Run with: npm test
+// 1. The numbers each lesson shows are right (math functions against known values).
+// 2. Every lesson has the required parts and is wired into the page and the offline cache.
+import { readFile, readdir } from 'node:fs/promises';
+
+const root = new URL('..', import.meta.url);
+const read = path => readFile(new URL(path, root), 'utf8');
+let failures = 0, checks = 0;
+const ok = (cond, msg) => { checks++; if (!cond) { failures++; console.log('FAIL  ' + msg); } };
+const near = (a, b, tol = 0.005) => Math.abs(a - b) <= tol;
+
+const html = await read('index.html');
+const sw = await read('sw.js');
+const css = html.slice(html.indexOf('<style>'), html.indexOf('</style>'));
+
+/* ---------- Lesson 1 (still inside index.html) ---------- */
+const coreSrc = (html.match(/<script id="core">([\s\S]*?)<\/script>/) || [])[1];
+ok(!!coreSrc, 'index.html has a <script id="core"> block');
+const Core = new Function(coreSrc + ';return Core;')();
+
+for (let p = -40000; p <= 200000; p += 4000) {
+  const y = Core.year(p);
+  ok(y.left === p - 24000, `L1 year(${p}): owners get profit minus interest`);
+  ok(near(y.lenderReturn, 0.06, 1e-12), `L1 year(${p}): lender return is always 6%`);
+  ok(near(y.ownerReturn, (p - 24000) / 600000, 1e-12), `L1 year(${p}): owner return`);
+}
+ok(Core.year(96000).left === 72000 && Core.pct(Core.year(96000).ownerReturn) === '+12.0%', 'L1 good year: owners keep $72,000, a 12.0% return');
+ok(Core.year(24000).left === 0, 'L1 thin year: owners get nothing');
+for (let cash = 0; cash <= 1300000; cash += 25000) {
+  const rows = Core.liquidate(cash);
+  ok(rows.reduce((a, t) => a + t.paid, 0) === cash, `L1 liquidate(${cash}): every dollar is handed out once`);
+  rows.forEach((t, i) => {
+    if (t.claim !== null) ok(t.paid >= 0 && t.paid <= t.claim, `L1 liquidate(${cash}): ${t.name} is not overpaid`);
+    if (i > 0 && t.paid > 0) ok(rows[i - 1].claim === null || rows[i - 1].paid === rows[i - 1].claim, `L1 liquidate(${cash}): ${rows[i - 1].name} is paid in full before ${t.name}`);
+  });
+}
+ok(JSON.stringify(Core.liquidate(500000).map(t => t.paid)) === '[200000,25000,25000,200000,50000,0,0]', 'L1 liquidate(500000) matches the worked example');
+ok(Core.TIERS.map(t => t.name).join('|') === 'Secured bondholders|Employees owed wages|Tax authorities|Debenture holders and general creditors|Subordinated debenture holders|Preferred stockholders|Common stockholders', 'L1 liquidation order');
+ok(Core.QUESTIONS.length === 6 && Core.QUESTIONS.every(q => q.opts.length === 4 && q.a >= 0 && q.a < 4 && q.why), 'L1 has six well-formed questions');
+ok(Core.LESSONS.length === 9 && Core.LESSONS.every((l, i) => l.n === i + 1 && l.title && l.blurb), 'course map lists nine lessons in order');
+
+/* ---------- Math checks for lesson modules ----------
+   Every lesson that has a math object needs an entry here. Add known values worked out by hand or in a spreadsheet. */
+const mathChecks = {
+  'lesson-2': m => {
+    ok(near(m.swing(1), 33.54), 'L2 swing(1) is about 33.54');
+    ok(near(m.swing(30), 15.97), 'L2 swing(30) is about 15.97');
+    ok(m.swing(1000) > m.MARKET && m.swing(1000) < m.MARKET + 0.5, 'L2 swing never drops below market risk');
+    for (let n = 2; n <= 30; n++) ok(m.swing(n) < m.swing(n - 1), `L2 swing falls from ${n - 1} to ${n} stocks`);
+    ok(near(m.buyingPower(50, 3, 20), 27.68), 'L2 $50 after 20 years of 3% inflation buys about $27.68');
+    ok(m.buyingPower(50, 0, 30) === 50, 'L2 no inflation, no loss of buying power');
+  },
+  'lesson-3': m => {
+    const p = m.price;
+    ok(near(p(5, 5, 20), 1000) && near(p(5, 5, 2), 1000), 'L3 coupon equals market rate: both bonds at par');
+    ok(near(p(5, 7, 20), 786.45), 'L3 20-year 5% bond at 7% is $786.45');
+    ok(near(p(5, 7, 2), 963.27), 'L3 2-year 5% bond at 7% is $963.27');
+    ok(near(p(5, 3, 20), 1299.16), 'L3 20-year 5% bond at 3% is $1,299.16');
+    ok(near(p(5, 9, 20), 631.97), 'L3 20-year 5% bond at 9% is $631.97');
+    ok(near(m.currentYield(5, 900), 5.5556, 0.0001), 'L3 current yield of a 5% bond at $900 is 5.56%');
+    for (let r = 1; r <= 9; r += 0.25) {
+      const p20 = p(5, r, 20), p2 = p(5, r, 2), cy = m.currentYield(5, p20);
+      ok(p20 >= 600 && p20 <= 1800, `L3 at ${r}% the 20-year price stays on the price line`);
+      ok(Math.abs(p20 - 1000) >= Math.abs(p2 - 1000) - 1e-9, `L3 at ${r}% the long bond moves at least as far as the short bond`);
+      if (r > 5) ok(5 < cy && cy < r, `L3 at ${r}% discount order: nominal < current < to maturity`);
+      if (r < 5) ok(5 > cy && cy > r, `L3 at ${r}% premium order: nominal > current > to maturity`);
+    }
+  }
+};
+
+/* ---------- Structure checks for every lesson module ---------- */
+// A stand-in for the page, so a lesson's init() can run without a browser.
+const absorb = new Proxy(function () {}, {
+  get: (t, key) => key === Symbol.toPrimitive ? () => 0 : key === 'then' ? undefined : absorb,
+  apply: () => absorb,
+  set: () => true
+});
+
+const files = (await readdir(new URL('lessons/', root))).filter(f => f.endsWith('.js')).sort();
+ok(files.length >= 2, 'lessons/ holds the lesson modules');
+for (const file of files) {
+  const tag = file.replace('.js', '');
+  ok(/^lesson-\d+\.js$/.test(file), `${file}: name follows lesson-N.js`);
+  const src = await read('lessons/' + file);
+  ok(!/[^\x00-\x7F]/.test(src), `${file}: ASCII only (write other characters as \\uXXXX or HTML entities)`);
+  ok(html.includes(`<script src="lessons/${file}"></script>`), `${file}: has a script tag in index.html`);
+  ok(sw.includes(`'lessons/${file}'`), `${file}: is listed in SHELL in sw.js`);
+
+  const registered = [];
+  new Function('Foundations', 'window', src)({ register: l => registered.push(l) }, {});
+  ok(registered.length === 1, `${file}: registers exactly one lesson`);
+  const lesson = registered[0];
+  if (!lesson) continue;
+  const n = Number(file.match(/\d+/)[0]);
+  ok(lesson.id === tag && lesson.n === n, `${file}: id and n match the file name`);
+  ok(Core.LESSONS[n - 1] && lesson.html.includes(`<h1>`), `${file}: has a title and a place in the course map`);
+  ok(lesson.html.includes(`Lesson ${n} of 9`), `${file}: eyebrow says "Lesson ${n} of 9"`);
+
+  const ids = [...lesson.html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]);
+  ok(new Set(ids).size === ids.length, `${file}: no duplicate ids`);
+  ok(ids.every(id => id.startsWith(`l${n}-`)), `${file}: every id starts with l${n}-`);
+  const used = [...src.matchAll(/q\('#([\w-]+)/g)].map(m => m[1]);
+  used.forEach(id => ok(ids.includes(id), `${file}: #${id} is used in init() and exists in the html`));
+  const classes = new Set([...lesson.html.matchAll(/class="([^"]+)"/g)].flatMap(m => m[1].split(/\s+/)));
+  [...classes].filter(Boolean).forEach(c => ok(new RegExp('\\.' + c + '(?![\\w-])').test(css), `${file}: class .${c} has a style in index.html`));
+  ok(/role="img"/.test(lesson.html) && [...lesson.html.matchAll(/<svg[^>]*>/g)].every(m => /aria-label="[^"]{20,}"/.test(m[0])), `${file}: every diagram has a text description`);
+
+  const got = {};
+  const kit = { el: () => absorb, usd: x => '$' + Math.round(x), pct: x => x + '%', lessons: {}, quiz: (box, qs) => { got.quiz = qs; }, glossary: (box, terms) => { got.gloss = terms; } };
+  const fakeRoot = { querySelector: () => absorb, querySelectorAll: () => [] };
+  try { lesson.init(fakeRoot, kit); } catch (err) { ok(false, `${file}: init() threw: ${err.message}`); }
+  ok(Array.isArray(got.quiz) && got.quiz.length === 6, `${file}: has six questions`);
+  (got.quiz || []).forEach((q, i) => ok(q.q && Array.isArray(q.opts) && q.opts.length === 4 && Number.isInteger(q.a) && q.a >= 0 && q.a < 4 && q.why && new Set(q.opts).size === 4, `${file}: question ${i + 1} has four distinct options, one answer and an explanation`));
+  ok(Array.isArray(got.gloss) && got.gloss.length >= 8 && got.gloss.every(t => t.length === 2 && t[0] && t[1]), `${file}: glossary has at least eight terms`);
+  ok(/In your STC course/.test(lesson.html) && /Tracker topics:/.test(lesson.html), `${file}: ends with course chapters and tracker topics`);
+
+  if (lesson.math) {
+    ok(typeof mathChecks[tag] === 'function', `${file}: has math, so tests/check.mjs needs a mathChecks entry for ${tag}`);
+    if (mathChecks[tag]) mathChecks[tag](lesson.math);
+  }
+}
+
+/* ---------- Site wiring ---------- */
+ok(!/https?:\/\//.test(html), 'index.html loads nothing from another website');
+for (const dir of ['fonts', 'icons']) {
+  for (const f of await readdir(new URL(dir + '/', root))) {
+    if (f.endsWith('.txt')) continue;
+    ok(sw.includes(`'${dir}/${f}'`), `${dir}/${f} is listed in SHELL in sw.js`);
+  }
+}
+for (const path of [...sw.matchAll(/'((?:lessons|fonts|icons)\/[^']+|index\.html|manifest\.webmanifest)'/g)].map(m => m[1])) {
+  ok(await readFile(new URL(path, root)).then(() => true, () => false), `sw.js lists ${path}, which exists`);
+}
+const manifest = JSON.parse(await read('manifest.webmanifest'));
+ok(manifest.start_url === './' && manifest.display === 'standalone' && manifest.icons.length >= 2, 'manifest is installable and uses relative paths');
+const ready = [1, ...files.map(f => Number(f.match(/\d+/)[0]))];
+ok(ready.every((n, i) => n === i + 1), 'lessons are numbered without gaps');
+
+console.log(failures ? `\n${failures} of ${checks} checks failed` : `All ${checks} checks passed`);
+process.exit(failures ? 1 : 0);

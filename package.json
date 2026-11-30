@@ -1,0 +1,12 @@
+{
+  "name": "series7-foundations",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Nine visual lessons on the investment ideas behind the Series 7 exam. A static site with no build step.",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/check.mjs",
+    "serve": "node tools/serve.mjs",
+    "build:drive": "node tools/build-standalone.mjs"
+  }
+}
