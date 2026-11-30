@@ -13,35 +13,56 @@ const html = await read('index.html');
 const sw = await read('sw.js');
 const css = html.slice(html.indexOf('<style>'), html.indexOf('</style>'));
 
-/* ---------- Lesson 1 (still inside index.html) ---------- */
+/* ---------- The shell: shared helpers, the course map and the copied result line ---------- */
 const coreSrc = (html.match(/<script id="core">([\s\S]*?)<\/script>/) || [])[1];
 ok(!!coreSrc, 'index.html has a <script id="core"> block');
 const Core = new Function(coreSrc + ';return Core;')();
-
-for (let p = -40000; p <= 200000; p += 4000) {
-  const y = Core.year(p);
-  ok(y.left === p - 24000, `L1 year(${p}): owners get profit minus interest`);
-  ok(near(y.lenderReturn, 0.06, 1e-12), `L1 year(${p}): lender return is always 6%`);
-  ok(near(y.ownerReturn, (p - 24000) / 600000, 1e-12), `L1 year(${p}): owner return`);
-}
-ok(Core.year(96000).left === 72000 && Core.pct(Core.year(96000).ownerReturn) === '+12.0%', 'L1 good year: owners keep $72,000, a 12.0% return');
-ok(Core.year(24000).left === 0, 'L1 thin year: owners get nothing');
-for (let cash = 0; cash <= 1300000; cash += 25000) {
-  const rows = Core.liquidate(cash);
-  ok(rows.reduce((a, t) => a + t.paid, 0) === cash, `L1 liquidate(${cash}): every dollar is handed out once`);
-  rows.forEach((t, i) => {
-    if (t.claim !== null) ok(t.paid >= 0 && t.paid <= t.claim, `L1 liquidate(${cash}): ${t.name} is not overpaid`);
-    if (i > 0 && t.paid > 0) ok(rows[i - 1].claim === null || rows[i - 1].paid === rows[i - 1].claim, `L1 liquidate(${cash}): ${rows[i - 1].name} is paid in full before ${t.name}`);
-  });
-}
-ok(JSON.stringify(Core.liquidate(500000).map(t => t.paid)) === '[200000,25000,25000,200000,50000,0,0]', 'L1 liquidate(500000) matches the worked example');
-ok(Core.TIERS.map(t => t.name).join('|') === 'Secured bondholders|Employees owed wages|Tax authorities|Debenture holders and general creditors|Subordinated debenture holders|Preferred stockholders|Common stockholders', 'L1 liquidation order');
-ok(Core.QUESTIONS.length === 6 && Core.QUESTIONS.every(q => q.opts.length === 4 && q.a >= 0 && q.a < 4 && q.why), 'L1 has six well-formed questions');
 ok(Core.LESSONS.length === 9 && Core.LESSONS.every((l, i) => l.n === i + 1 && l.title && l.blurb), 'course map lists nine lessons in order');
+ok(!/<article/.test(html), 'index.html holds no lesson: every lesson is a module in lessons/');
+ok(Core.usd(1234.4) === '$1,234' && Core.usd(-300) === '−$300' && Core.usd(0) === '$0', 'usd() rounds to whole dollars and marks losses with a minus sign');
+ok(Core.pct(0.12) === '+12.0%' && Core.pct(-0.04) === '−4.0%' && Core.pct(0) === '0.0%', 'pct() shows one decimal and a sign');
+
+{
+  const qs = [
+    { topic: 'current yield', q: 'First question here?', a: 0 }, { topic: 'premium bonds', q: 'Second?', a: 1 },
+    { topic: 'rates and prices', q: 'Third?', a: 2 }, { q: 'A client pays $1,100 for a bond, and then what?', a: 3 },
+    { topic: 'yield order', q: 'Fifth?', a: 0 }, { topic: 'maturity', q: 'Sixth?', a: 1 }
+  ];
+  const line = picks => Core.resultLine(3, 'Interest rates and bond prices', qs, picks);
+  ok(line([0, 1, 2, 3, 0, 1]) === 'Lesson 3, Interest rates and bond prices: 6 of 6. No misses.', 'result line: a perfect score');
+  ok(line([0, 1, 0, 3, 1, 1]) === 'Lesson 3, Interest rates and bond prices: 4 of 6. Missed: Q3 rates and prices, Q5 yield order.', 'result line: four of six, misses named by topic');
+  ok(line([1, 1, 2, 0, 0, 1]) === 'Lesson 3, Interest rates and bond prices: 4 of 6. Missed: Q1 current yield, Q4 A client pays $1,100 for.', 'result line: a question with no topic is named by its first words');
+  ok(line([0]) === 'Lesson 3, Interest rates and bond prices: 1 of 1 answered so far, out of 6 questions. No misses.', 'result line: one answer so far');
+  const some = []; some[1] = 0; some[4] = 0;
+  ok(line(some) === 'Lesson 3, Interest rates and bond prices: 1 of 2 answered so far, out of 6 questions. Missed: Q2 premium bonds.', 'result line: answers given out of order');
+  ok(line([]) === 'Lesson 3, Interest rates and bond prices: 0 of 0 answered so far, out of 6 questions.', 'result line: nothing answered yet');
+  ok(!/[\r\n\t]/.test(line([0, 1, 0, 3, 1, 1])), 'result line: one line of plain text');
+}
+ok(/navigator\.clipboard\.writeText/.test(html) && !/localStorage|sessionStorage|indexedDB|document\.cookie|fetch\(|XMLHttpRequest|sendBeacon/.test(html), 'the copy button uses the clipboard only: nothing is stored or sent');
 
 /* ---------- Math checks for lesson modules ----------
    Every lesson that has a math object needs an entry here. Add known values worked out by hand or in a spreadsheet. */
 const mathChecks = {
+  'lesson-1': m => {
+    for (let p = -40000; p <= 200000; p += 4000) {
+      const y = m.year(p);
+      ok(y.left === p - 24000, `L1 year(${p}): owners get profit minus interest`);
+      ok(near(y.lenderReturn, 0.06, 1e-12), `L1 year(${p}): lender return is always 6%`);
+      ok(near(y.ownerReturn, (p - 24000) / 600000, 1e-12), `L1 year(${p}): owner return`);
+    }
+    ok(m.year(96000).left === 72000 && Core.pct(m.year(96000).ownerReturn) === '+12.0%', 'L1 good year: owners keep $72,000, a 12.0% return');
+    ok(m.year(24000).left === 0, 'L1 thin year: owners get nothing');
+    for (let cash = 0; cash <= 1300000; cash += 25000) {
+      const rows = m.liquidate(cash);
+      ok(rows.reduce((a, t) => a + t.paid, 0) === cash, `L1 liquidate(${cash}): every dollar is handed out once`);
+      rows.forEach((t, i) => {
+        if (t.claim !== null) ok(t.paid >= 0 && t.paid <= t.claim, `L1 liquidate(${cash}): ${t.name} is not overpaid`);
+        if (i > 0 && t.paid > 0) ok(rows[i - 1].claim === null || rows[i - 1].paid === rows[i - 1].claim, `L1 liquidate(${cash}): ${rows[i - 1].name} is paid in full before ${t.name}`);
+      });
+    }
+    ok(JSON.stringify(m.liquidate(500000).map(t => t.paid)) === '[200000,25000,25000,200000,50000,0,0]', 'L1 liquidate(500000) matches the worked example');
+    ok(m.TIERS.map(t => t.name).join('|') === 'Secured bondholders|Employees owed wages|Tax authorities|Debenture holders and general creditors|Subordinated debenture holders|Preferred stockholders|Common stockholders', 'L1 liquidation order');
+  },
   'lesson-2': m => {
     ok(near(m.swing(1), 33.54), 'L2 swing(1) is about 33.54');
     ok(near(m.swing(30), 15.97), 'L2 swing(30) is about 15.97');
@@ -218,7 +239,7 @@ const absorb = new Proxy(function () {}, {
 });
 
 const files = (await readdir(new URL('lessons/', root))).filter(f => f.endsWith('.js')).sort();
-ok(files.length >= 2, 'lessons/ holds the lesson modules');
+ok(files.length === 9, 'lessons/ holds all nine lesson modules');
 for (const file of files) {
   const tag = file.replace('.js', '');
   ok(/^lesson-\d+\.js$/.test(file), `${file}: name follows lesson-N.js`);
@@ -252,6 +273,8 @@ for (const file of files) {
   try { lesson.init(fakeRoot, kit); } catch (err) { ok(false, `${file}: init() threw: ${err.message}`); }
   ok(Array.isArray(got.quiz) && got.quiz.length === 6, `${file}: has six questions`);
   (got.quiz || []).forEach((q, i) => ok(q.q && Array.isArray(q.opts) && q.opts.length === 4 && Number.isInteger(q.a) && q.a >= 0 && q.a < 4 && q.why && new Set(q.opts).size === 4, `${file}: question ${i + 1} has four distinct options, one answer and an explanation`));
+  (got.quiz || []).forEach((q, i) => ok(typeof q.topic === 'string' && /^\S+( \S+){1,4}$/.test(q.topic), `${file}: question ${i + 1} has a topic of two to five words, to name it in the copied result`));
+  ok(lesson.html.includes('class="clients"') && (lesson.html.match(/class="client"/g) || []).length === 3, `${file}: has three client cards`);
   ok(Array.isArray(got.gloss) && got.gloss.length >= 8 && got.gloss.every(t => t.length === 2 && t[0] && t[1]), `${file}: glossary has at least eight terms`);
   ok(/In your STC course/.test(lesson.html) && /Tracker topics:/.test(lesson.html), `${file}: ends with course chapters and tracker topics`);
 
@@ -274,7 +297,7 @@ for (const path of [...sw.matchAll(/'((?:lessons|fonts|icons)\/[^']+|index\.html
 }
 const manifest = JSON.parse(await read('manifest.webmanifest'));
 ok(manifest.start_url === './' && manifest.display === 'standalone' && manifest.icons.length >= 2, 'manifest is installable and uses relative paths');
-const ready = [1, ...files.map(f => Number(f.match(/\d+/)[0]))];
+const ready = files.map(f => Number(f.match(/\d+/)[0]));
 ok(ready.every((n, i) => n === i + 1), 'lessons are numbered without gaps');
 
 console.log(failures ? `\n${failures} of ${checks} checks failed` : `All ${checks} checks passed`);

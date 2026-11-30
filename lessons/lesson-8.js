@@ -295,22 +295,22 @@ Foundations.register({
     ]);
 
     F.quiz(q('#l8-quiz'), [
-      { q: 'The Fed wants to slow inflation. Which action fits?',
+      { topic: 'Fed tightening', q: 'The Fed wants to slow inflation. Which action fits?',
         opts: ['Buy Treasury securities in the open market', 'Sell Treasury securities in the open market', 'Lower the discount rate', 'Lower its target for the federal funds rate'], a: 1,
         why: 'Selling Treasuries pulls money out of the banking system, which pushes rates up and cools spending. The other three all ease.' },
-      { q: 'Which of these is a leading indicator?',
+      { topic: 'leading indicators', q: 'Which of these is a leading indicator?',
         opts: ['The prime rate', 'Payroll jobs', 'Building permits for new homes', 'How long people stay unemployed'], a: 2,
         why: 'A permit is a plan to build, so it moves before the economy does. Payroll jobs move with the economy, and the other two move after it.' },
-      { q: 'Which is an example of fiscal policy?',
+      { topic: 'fiscal policy', q: 'Which is an example of fiscal policy?',
         opts: ['The Fed raises the discount rate', 'The Fed sells Treasury securities', 'Congress cuts income tax rates', 'Banks raise the prime rate'], a: 2,
         why: 'Fiscal policy is taxing and spending by Congress and the President. What the Fed does is monetary policy.' },
-      { q: 'A recession is expected. Which stocks tend to hold up best?',
+      { topic: 'defensive stocks', q: 'A recession is expected. Which stocks tend to hold up best?',
         opts: ['Carmakers and homebuilders', 'Airlines and hotels', 'Utilities and food companies', 'Makers of heavy machinery'], a: 2,
         why: 'People keep buying food and electricity in any economy, so these defensive companies hold their sales. The others are cyclical.' },
-      { q: 'A bond yields 5% and inflation is running at 3%. What is the real return?',
+      { topic: 'real return', q: 'A bond yields 5% and inflation is running at 3%. What is the real return?',
         opts: ['2%', '3%', '5%', '8%'], a: 0,
         why: 'Real return is the yield minus inflation: 5% minus 3% is 2%.' },
-      { q: 'Which of these rates does the Federal Reserve set itself?',
+      { topic: 'discount rate', q: 'Which of these rates does the Federal Reserve set itself?',
         opts: ['The prime rate', 'The discount rate', 'The broker call rate', 'The rate on a 30-year mortgage'], a: 1,
         why: 'The discount rate is what the Fed charges banks that borrow from it. Banks set the prime rate and the broker call rate.' }
     ]);

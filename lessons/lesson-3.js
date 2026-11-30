@@ -205,22 +205,22 @@ Foundations.register({
     ]);
 
     F.quiz(q('#l3-quiz'), [
-      { q: 'Market interest rates rise. What happens to the prices of bonds that were already issued?',
+      { topic: 'rates up, prices down', q: 'Market interest rates rise. What happens to the prices of bonds that were already issued?',
         opts: ['They rise', 'They fall', 'They stay at par', 'Only their coupons change'], a: 1,
         why: 'New bonds now pay more, so older bonds with lower coupons must get cheaper to compete.' },
-      { q: 'A bond with a 5% coupon and a $1,000 par value is trading at $900. What is its current yield?',
+      { topic: 'current yield', q: 'A bond with a 5% coupon and a $1,000 par value is trading at $900. What is its current yield?',
         opts: ['4.50%', '5.00%', '5.56%', '9.00%'], a: 2,
         why: 'Current yield is yearly interest divided by price: $50 divided by $900 is 5.56%.' },
-      { q: 'A bond is trading at a premium. Which list runs from lowest to highest?',
+      { topic: 'yield order at a premium', q: 'A bond is trading at a premium. Which list runs from lowest to highest?',
         opts: ['Nominal yield, current yield, yield to maturity', 'Yield to maturity, current yield, nominal yield', 'Current yield, nominal yield, yield to maturity', 'All three are equal'], a: 1,
         why: 'Above par, the same interest is a smaller share of the price, so current yield is below the coupon. Yield to maturity is lower still because the premium is lost by maturity.' },
-      { q: 'Rates fall by one percentage point. Which bond gains the most in price?',
+      { topic: 'maturity and price swings', q: 'Rates fall by one percentage point. Which bond gains the most in price?',
         opts: ['A 2-year bond with a 5% coupon', 'A 20-year bond with a 5% coupon', 'Both gain the same amount', 'Neither changes'], a: 1,
         why: 'The longer the maturity, the more a rate change moves the price.' },
-      { q: 'A client pays $1,100 for a bond with a 6% coupon and a $1,000 par value. How much interest does she receive each year?',
+      { topic: 'coupon interest in dollars', q: 'A client pays $1,100 for a bond with a 6% coupon and a $1,000 par value. How much interest does she receive each year?',
         opts: ['$55', '$60', '$66', '$110'], a: 1,
         why: 'Interest is the coupon times par, whatever she paid: 6% of $1,000 is $60.' },
-      { q: 'New bonds like it are paying 4%. A bond with a 6% coupon most likely trades:',
+      { topic: 'premium bonds', q: 'New bonds like it are paying 4%. A bond with a 6% coupon most likely trades:',
         opts: ['At a discount', 'At par', 'At a premium', 'It cannot be sold'], a: 2,
         why: 'Its coupon is higher than the market rate, so buyers pay more than par to get it.' }
     ]);

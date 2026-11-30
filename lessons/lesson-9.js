@@ -269,22 +269,22 @@ Foundations.register({
     ]);
 
     F.quiz(q('#l9-quiz'), [
-      { q: 'A 68-year-old retiree needs steady income and cannot afford to lose her savings. Which recommendation fits best?',
+      { topic: 'income with safety', q: 'A 68-year-old retiree needs steady income and cannot afford to lose her savings. Which recommendation fits best?',
         opts: ['Growth stocks of small companies', 'Treasury notes and high-grade corporate bonds', 'Buying call options', 'High-yield bonds'], a: 1,
         why: 'Her objective is income with safety. Strong borrowers paying steady interest fit. The other three risk the savings she cannot afford to lose.' },
-      { q: 'A client says she is comfortable with a lot of risk. She needs this money in one year to pay tuition. Which fits best?',
+      { topic: 'short time horizon', q: 'A client says she is comfortable with a lot of risk. She needs this money in one year to pay tuition. Which fits best?',
         opts: ['Stock funds, because she accepts risk', 'Treasury bills, because the time is short', 'Long-term bonds, for the higher yield', 'Call options, for a quick gain'], a: 1,
         why: 'The lower limit wins. With one year there is no time to recover from a fall, whatever her comfort with risk.' },
-      { q: 'A client sells stock at a profit after holding it for 14 months. How is the profit taxed?',
+      { topic: 'long-term capital gains', q: 'A client sells stock at a profit after holding it for 14 months. How is the profit taxed?',
         opts: ['As a short-term gain, at ordinary income rates', 'As a long-term gain, at lower rates', 'It is not taxed', 'At ordinary income rates plus a 10% penalty'], a: 1,
         why: 'She held it for more than one year, so the gain is long-term and taxed at the lower capital gains rates.' },
-      { q: 'Under Regulation Best Interest, a recommendation to a retail customer must be:',
+      { topic: 'Regulation Best Interest', q: 'Under Regulation Best Interest, a recommendation to a retail customer must be:',
         opts: ['The lowest-cost product available', 'In her best interest, without putting the firm\u2019s interest ahead of hers', 'Approved by her in writing beforehand', 'The one with the highest expected return'], a: 1,
         why: 'The rule is about whose interest comes first. It does not require the cheapest product or the highest return.' },
-      { q: 'A client\u2019s objective is preservation of capital. Which investment fits?',
+      { topic: 'preservation of capital', q: 'A client\u2019s objective is preservation of capital. Which investment fits?',
         opts: ['Treasury bills', 'Common stock', 'High-yield bonds', 'Call options'], a: 0,
         why: 'Preservation of capital means not losing what she has. Treasury bills are short and backed by the US government.' },
-      { q: 'A client may need her money on short notice. Which is the least suitable?',
+      { topic: 'liquidity needs', q: 'A client may need her money on short notice. Which is the least suitable?',
         opts: ['Treasury bills', 'A variable annuity', 'A short-term bond fund', 'An ETF that follows a broad index'], a: 1,
         why: 'A variable annuity is built for the long term. Leaving early can mean a surrender charge, and before age 59\u00bd a tax penalty too.' }
     ]);

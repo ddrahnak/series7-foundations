@@ -296,22 +296,22 @@ Foundations.register({
     ]);
 
     F.quiz(q('#l4-quiz'), [
-      { q: 'Which of these is backed by the full faith and credit of the US government?',
+      { topic: 'Ginnie Mae guarantee', q: 'Which of these is backed by the full faith and credit of the US government?',
         opts: ['A Fannie Mae bond', 'A Ginnie Mae pass-through certificate', 'A Freddie Mac bond', 'A corporate bond rated AAA'], a: 1,
         why: 'Ginnie Mae is part of the government, so its securities carry the direct US guarantee. Fannie Mae and Freddie Mac are government-sponsored companies and do not.' },
-      { q: 'A client with a 32% federal tax rate is offered a municipal bond that yields 3.4%. What taxable yield would leave her the same amount?',
+      { topic: 'tax-equivalent yield', q: 'A client with a 32% federal tax rate is offered a municipal bond that yields 3.4%. What taxable yield would leave her the same amount?',
         opts: ['2.3%', '3.4%', '4.5%', '5.0%'], a: 3,
         why: 'Divide the muni yield by 100% minus the tax rate: 3.4% divided by 0.68 is 5.0%.' },
-      { q: 'How is the interest on a Treasury note taxed?',
+      { topic: 'Treasury interest taxes', q: 'How is the interest on a Treasury note taxed?',
         opts: ['It is free of all income tax', 'Taxed by the federal government, exempt from state and local tax', 'Exempt from federal tax, taxed by the state', 'Taxed by the federal government and by the state'], a: 1,
         why: 'Treasury interest is taxed federally, but states and cities may not tax it.' },
-      { q: 'What backs a general obligation bond?',
+      { topic: 'general obligation bonds', q: 'What backs a general obligation bond?',
         opts: ['The tolls or fees from one project', 'A pool of home loans', 'The issuer\u2019s full faith, credit and taxing power', 'A guarantee from the US Treasury'], a: 2,
         why: 'A GO is repaid from taxes. A bond repaid from the tolls or fees of one project is a revenue bond.' },
-      { q: 'Which bond is the least suitable to hold inside an IRA?',
+      { topic: 'munis in an IRA', q: 'Which bond is the least suitable to hold inside an IRA?',
         opts: ['A corporate bond', 'A Treasury note', 'A Ginnie Mae pass-through certificate', 'A municipal bond'], a: 3,
         why: 'An IRA already shelters interest from tax each year, so the muni\u2019s tax break is wasted and she is left with its lower yield.' },
-      { q: 'A corporate bond is rated BB by S&P. How is it classed?',
+      { topic: 'bond ratings', q: 'A corporate bond is rated BB by S&P. How is it classed?',
         opts: ['Investment grade', 'High yield, below investment grade', 'In default', 'The highest grade'], a: 1,
         why: 'BBB is the lowest investment grade on the S&P scale. BB and below is high yield, also called speculative or junk.' }
     ]);

@@ -285,22 +285,22 @@ Foundations.register({
     ]);
 
     F.quiz(q('#l7-quiz'), [
-      { q: 'Who is obligated to buy the stock if the option is exercised?',
+      { topic: 'who must buy', q: 'Who is obligated to buy the stock if the option is exercised?',
         opts: ['The buyer of a call', 'The seller of a call', 'The buyer of a put', 'The seller of a put'], a: 3,
         why: 'The buyer of a put has the right to sell, so the seller of that put must buy. Buyers have rights. Sellers have obligations.' },
-      { q: 'An investor buys 1 XYZ Jan 50 call at 3. What is her breakeven price at expiration?',
+      { topic: 'call breakeven', q: 'An investor buys 1 XYZ Jan 50 call at 3. What is her breakeven price at expiration?',
         opts: ['47', '50', '53', '56'], a: 2,
         why: 'Call up: add the premium to the strike price. At 53 the call is worth 3, exactly what she paid.' },
-      { q: 'She buys 1 XYZ Jan 50 call at 3. What is the most she can lose?',
+      { topic: 'buyer maximum loss', q: 'She buys 1 XYZ Jan 50 call at 3. What is the most she can lose?',
         opts: ['$3', '$300', '$5,000', 'There is no limit'], a: 1,
         why: 'A buyer can lose only the premium. The premium is $3 a share and one contract covers 100 shares, so $300.' },
-      { q: 'A stock is trading at 46. A 50 put on it has a premium of 6. How does the premium split?',
+      { topic: 'intrinsic and time value', q: 'A stock is trading at 46. A 50 put on it has a premium of 6. How does the premium split?',
         opts: ['6 of intrinsic value and no time value', '4 of intrinsic value and 2 of time value', '2 of intrinsic value and 4 of time value', 'No intrinsic value and 6 of time value'], a: 1,
         why: 'The put is in the money by 4, because the right to sell at 50 beats the market price of 46. The other 2 is time value.' },
-      { q: 'Which position has no limit on its possible loss?',
+      { topic: 'unlimited loss', q: 'Which position has no limit on its possible loss?',
         opts: ['Buying a call', 'Buying a put', 'Selling a put', 'Selling a call without owning the stock'], a: 3,
         why: 'The seller must deliver stock at the strike price, and a stock has no ceiling. A put seller\u2019s loss stops when the stock reaches zero.' },
-      { q: 'A client owns 100 shares with a large gain. She fears a drop but wants to keep the stock. Which fits best?',
+      { topic: 'protective put', q: 'A client owns 100 shares with a large gain. She fears a drop but wants to keep the stock. Which fits best?',
         opts: ['Sell a put', 'Buy a put', 'Sell a call', 'Buy a call'], a: 1,
         why: 'A put lets her sell at the strike price however far the stock falls. Selling a call would bring in only the premium as protection.' }
     ]);

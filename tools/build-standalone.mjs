@@ -2,7 +2,6 @@
 // (for example as a copy in a Drive folder that an AI tutor reads).
 // It reuses the page's own styles and shared lesson kit, so the copies cannot drift from the course.
 // Usage: npm run build:drive   Output: dist/standalone/
-// Lesson 1 still lives inside index.html, so it is not built here until it is moved to lessons/lesson-1.js.
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
@@ -13,6 +12,9 @@ const src = await readFile(new URL('index.html', root), 'utf8');
 const line = re => { const m = src.match(re); if (!m) throw new Error('index.html: could not find ' + re); return m[0]; };
 const css = src.slice(src.indexOf('<style>') + 7, src.indexOf('</style>')).replace(/\/\* fonts:start[\s\S]*?fonts:end \*\/\n?/, '');
 const el = line(/^  const el = .*$/m), usd = line(/^  const usd = .*$/m), pct = line(/^  const pct = .*$/m);
+const lineStart = src.indexOf('  // result-line:start'), lineEnd = src.indexOf('  // result-line:end');
+if (lineStart < 0 || lineEnd < lineStart) throw new Error('index.html: could not find the result-line block');
+const resultLine = src.slice(lineStart, lineEnd).trimEnd();
 const kitStart = src.indexOf('  const F = window.Foundations = {');
 const kit = src.slice(kitStart, src.indexOf('\n  };\n', kitStart) + 6);
 if (kitStart < 0 || !kit.includes('start()')) throw new Error('index.html: could not find the shared lesson kit');
@@ -49,6 +51,7 @@ ${fonts}
 ${el}
 ${usd}
 ${pct}
+${resultLine}
   /* A single lesson: no course map and no routing */
   const VIEWS = [], buildMap = () => {};
   const route = () => {

@@ -21,20 +21,21 @@ One learner who has passed the SIE, is new to financial markets, learns best fro
 | `npm test` | Checks every lesson's math and structure. Run it before every commit. |
 | `npm run serve` | Serves the site at http://localhost:4173 for a look in the browser. |
 | `npm run build:drive` | Writes one self-contained HTML file per lesson module to `dist/standalone/`. |
+| `npm run test:browser` | Clicks through every lab, glossary and quiz in a headless browser at phone width, on the site and on the standalone copies. Needs `npm run serve` running, Edge or Chrome installed, and Node 22 or later. |
 
-There is nothing to install. Node 18 or later is the only requirement.
+There is nothing to install. Node 18 or later is the only requirement for everything except `npm run test:browser`.
 
 ## Layout
 
 ```
-index.html            The shell: all CSS and design tokens, hash routing, course map,
-                      shared lesson kit (window.Foundations), and Lesson 1 (still inline)
-lessons/lesson-N.js   One module per lesson, from Lesson 2 on. Each registers itself with the shell.
+index.html            The shell: all CSS and design tokens, hash routing, course map and the
+                      shared lesson kit (window.Foundations). It holds no lesson.
+lessons/lesson-N.js   One module per lesson. Each registers itself with the shell.
 sw.js                 Service worker. Network first, cache as the offline fallback. SHELL lists every file.
 manifest.webmanifest  Makes the site installable. Relative paths only.
 fonts/  icons/        Self-hosted fonts (SIL Open Font License) and app icons
 tests/check.mjs       Math and structure checks
-tools/                Local preview server and the standalone-lesson builder
+tools/                Local preview server, the standalone-lesson builder and the browser click-through
 ```
 
 ## How a lesson module works
@@ -50,6 +51,7 @@ Foundations.register({
 
 - `index.html` loads each module with a script tag, then calls `Foundations.start()`, which creates `<article id="view-lesson-N">`, sets its HTML and calls `init`.
 - `F` gives a lesson `el`, `usd`, `pct`, `quiz(box, questions)` and `glossary(box, terms)`.
+- `F.quiz` adds a "Copy my results" button to every lesson. After at least one answer it puts one line on the clipboard, for example `Lesson 3, Interest rates and bond prices: 4 of 6. Missed: Q3 yield order at a premium, Q5 coupon interest in dollars.` If the browser refuses to copy, the line is shown in a box to copy by hand. Nothing is stored or sent. The line is built by `Core.resultLine` in `index.html`.
 - Every number on screen comes from a function in `math`. The page reads from `math`. `math` never reads from the page.
 
 ## Lesson template
@@ -62,7 +64,7 @@ Every lesson has these parts, in this order:
 4. **What to notice.** Three or four bullets.
 5. **Client link.** Three `.client` cards that tie the idea to a recommendation for a kind of customer.
 6. **Words to own.** `F.glossary` with at least eight terms. Definitions are one sentence.
-7. **Check yourself.** `F.quiz` with exactly six questions, four options each, one answer, and a `why` that teaches.
+7. **Check yourself.** `F.quiz` with exactly six questions, four options each, one answer, a `why` that teaches, and a `topic` of two to five words that names the question in the copied result.
 8. **Endcard.** The STC chapters the lesson supports, the tracker topics, and the next lesson.
 9. **Footer.** The standard study-aid line.
 
@@ -85,7 +87,7 @@ Every lesson has these parts, in this order:
 4. Check the title against the `LESSONS` list in the `core` script in `index.html`.
 5. Turn the previous lesson's "comes next" line into a link: `<a href="#lesson-N">`.
 6. Add known-value checks for the new `math` functions to `mathChecks` in `tests/check.mjs`.
-7. Run `npm test`. Then run `npm run serve` and look at the lesson at 390px in light and dark. Move every control to both ends and answer every question.
+7. Run `npm test`. Then run `npm run serve` and, in a second terminal, `npm run test:browser`, which moves every control through every setting and answers every question in a real browser. Look at the lesson yourself at 390px in light and dark as well: the script checks that things work, not that they read well.
 8. Commit. A push to `main` deploys the site through GitHub Pages.
 9. Run `npm run build:drive` and tell the user the new file is in `dist/standalone/` to add to the tutor's folder.
 
@@ -93,7 +95,7 @@ Every lesson has these parts, in this order:
 
 | # | Lesson | Covers | STC chapters | Status |
 | --- | --- | --- | --- | --- |
-| 1 | Owning vs. lending | What stocks and bonds are, and who gets paid first | 4, 5, 6 | Done (inline in `index.html`) |
+| 1 | Owning vs. lending | What stocks and bonds are, and who gets paid first | 4, 5, 6 | Done |
 | 2 | Risk and return | Why more return means more risk, and the kinds of risk | 14, 1 | Done |
 | 3 | Interest rates and bond prices | The seesaw, yields, premium and discount | 5, 6, 8 | Done |
 | 4 | The bond families | Corporates, Treasuries, agencies, and munis with their tax angle | 6, 7, 8 | Done |
@@ -111,8 +113,8 @@ Exam facts used in the course: 125 scored questions, 3 hours 45 minutes, passing
 
 ## Backlog
 
-1. **Copy my results button.** Add it once, to `F.quiz` in the shared kit, so every lesson gets it. After at least one answer, a "Copy my results" button puts one line of plain text on the clipboard for the learner to paste into her AI tutor, which logs it to her tracker. Format: `Lesson 3, Interest rates and bond prices: 4 of 6. Missed: Q3 <short topic>, Q5 <short topic>.` Give each question an optional `topic` (two to five words) to name misses; fall back to the first words of the question. Use `navigator.clipboard.writeText`, and if that fails, show the text selected in a box so it can be copied by hand. Confirm with a short "Copied" message. Nothing is sent anywhere or stored. Lesson 1 has its own quiz code inside `index.html`, so either give it the same button or move it to `F.quiz` as part of item 2. Add tests for the text it builds.
-2. Move Lesson 1 out of `index.html` into `lessons/lesson-1.js`, so the shell holds no lesson and the standalone builder covers every lesson. Move its tests with it.
+Nothing is open. All nine lessons are built, each in its own module, and every quiz has the "Copy my results" button.
+
 ## Working in this repo
 
 - **You are the owner's main partner on this course, not just its builder.** Make the content and teaching decisions yourself and explain them. Check every exam fact, figure and rule against FINRA, the SEC, the MSRB, the IRS, the Treasury or another primary source before using it, and cite the source when you report back. Ask the owner only about judgment calls and preferences, not facts you can check.

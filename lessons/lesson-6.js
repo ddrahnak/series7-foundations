@@ -291,22 +291,22 @@ Foundations.register({
     ]);
 
     F.quiz(q('#l6-quiz'), [
-      { q: 'A mutual fund has a NAV of $19.00 and a sales charge of 5%. What is its public offering price?',
+      { topic: 'public offering price', q: 'A mutual fund has a NAV of $19.00 and a sales charge of 5%. What is its public offering price?',
         opts: ['$18.05', '$19.95', '$20.00', '$20.95'], a: 2,
         why: 'Divide the NAV by 100% minus the sales charge: $19.00 divided by 0.95 is $20.00. The $1.00 charge is 5% of the $20.00 price.' },
-      { q: 'A client enters an order to buy a mutual fund at 11 a.m. What price does she pay?',
+      { topic: 'forward pricing', q: 'A client enters an order to buy a mutual fund at 11 a.m. What price does she pay?',
         opts: ['The NAV from the previous close', 'The fund\u2019s market price at 11 a.m.', 'The next NAV calculated after her order, plus any sales charge', 'The lowest NAV of that day'], a: 2,
         why: 'This is forward pricing. A mutual fund works out its NAV once a day after the market closes, and every order that day gets that price.' },
-      { q: 'Which of these can trade at a price well below its net asset value?',
+      { topic: 'closed-end funds', q: 'Which of these can trade at a price well below its net asset value?',
         opts: ['A mutual fund bought from the fund', 'A closed-end fund', 'A mutual fund redeemed with the fund', 'A fixed annuity'], a: 1,
         why: 'A closed-end fund trades between investors on an exchange, so its price is whatever buyers will pay. Mutual fund shares are bought and redeemed at NAV.' },
-      { q: 'A client wants to put $48,000 into a fund that has a breakpoint at $50,000. What should her representative do?',
+      { topic: 'breakpoint sales', q: 'A client wants to put $48,000 into a fund that has a breakpoint at $50,000. What should her representative do?',
         opts: ['Enter the order for $48,000 without comment', 'Tell her about the breakpoint and the letter of intent', 'Split the money between two fund companies', 'Suggest she invest a little less'], a: 1,
         why: 'She is close to a lower sales charge and must be told. Keeping quiet to earn the bigger charge is a breakpoint sale, which is a violation.' },
-      { q: 'In a variable annuity, who bears the investment risk?',
+      { topic: 'variable annuity risk', q: 'In a variable annuity, who bears the investment risk?',
         opts: ['The insurance company', 'The investor', 'The fund manager', 'The federal government'], a: 1,
         why: 'Her money sits in a separate account and its value moves with the investments she picked. In a fixed annuity, the insurance company takes the risk.' },
-      { q: 'A 50-year-old takes earnings out of a variable annuity she bought with after-tax money. How are those earnings taxed?',
+      { topic: 'annuity withdrawal taxes', q: 'A 50-year-old takes earnings out of a variable annuity she bought with after-tax money. How are those earnings taxed?',
         opts: ['They are tax-free, because she paid in after-tax money', 'As a capital gain', 'As ordinary income, plus a 10% penalty', 'As ordinary income, with no penalty'], a: 2,
         why: 'Annuity earnings are taxed as ordinary income when they come out, and before age 59\u00bd they usually owe a 10% federal penalty as well.' }
     ]);

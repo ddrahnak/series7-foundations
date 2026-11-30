@@ -7,6 +7,7 @@ const SHELL = [
   './',
   'index.html',
   'manifest.webmanifest',
+  'lessons/lesson-1.js',
   'lessons/lesson-2.js',
   'lessons/lesson-3.js',
   'lessons/lesson-4.js',

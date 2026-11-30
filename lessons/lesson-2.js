@@ -231,22 +231,22 @@ Foundations.register({
     ]);
 
     F.quiz(q('#l2-quiz'), [
-      { q: 'A client has all of her savings in one company\u2019s stock. Which risk falls the most if she spreads the money across 20 companies?',
+      { topic: 'diversification and business risk', q: 'A client has all of her savings in one company\u2019s stock. Which risk falls the most if she spreads the money across 20 companies?',
         opts: ['Market risk', 'Business risk', 'Inflation risk', 'Interest rate risk'], a: 1,
         why: 'Business risk, also called nonsystematic risk, belongs to a single company, so owning many companies averages it out.' },
-      { q: 'Which risk remains even in a portfolio of 500 different stocks?',
+      { topic: 'systematic risk', q: 'Which risk remains even in a portfolio of 500 different stocks?',
         opts: ['Business risk', 'Systematic risk', 'Call risk', 'The credit risk of one issuer'], a: 1,
         why: 'Systematic risk, or market risk, affects all stocks together. Diversifying across stocks cannot remove it.' },
-      { q: 'A retiree plans to live for 25 years on the fixed interest from long-term bonds. What is the biggest long-run threat to that plan?',
+      { topic: 'inflation risk', q: 'A retiree plans to live for 25 years on the fixed interest from long-term bonds. What is the biggest long-run threat to that plan?',
         opts: ['Business risk', 'Liquidity risk', 'Purchasing power risk', 'Call risk'], a: 2,
         why: 'The payments stay the same while prices rise, so each check buys less. That is inflation risk, also called purchasing power risk.' },
-      { q: 'Interest rates have fallen. A client\u2019s bonds mature and she can only buy new ones that pay less. Which risk is this?',
+      { topic: 'reinvestment risk', q: 'Interest rates have fallen. A client\u2019s bonds mature and she can only buy new ones that pay less. Which risk is this?',
         opts: ['Reinvestment risk', 'Credit risk', 'Market risk', 'Liquidity risk'], a: 0,
         why: 'Her money came back when rates were low, so it earns less when reinvested. That is reinvestment risk.' },
-      { q: 'Which list runs from lowest risk to highest risk?',
+      { topic: 'ranking investments by risk', q: 'Which list runs from lowest risk to highest risk?',
         opts: ['Common stock, corporate bond, Treasury bill', 'Treasury bill, common stock, corporate bond', 'Treasury bill, corporate bond, common stock', 'Corporate bond, Treasury bill, common stock'], a: 2,
         why: 'Treasury bills sit at the bottom of the ladder, corporate bonds in the middle, and common stock above both.' },
-      { q: 'A client needs her money in 18 months for a house down payment. Which is the most suitable?',
+      { topic: 'short time horizon', q: 'A client needs her money in 18 months for a house down payment. Which is the most suitable?',
         opts: ['Small-company stocks', 'Call options', 'Treasury bills', 'Long-term high-yield bonds'], a: 2,
         why: 'With a short time horizon there is no time to recover from a drop, so safety of principal matters most.' }
     ]);

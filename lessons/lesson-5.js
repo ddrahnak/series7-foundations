@@ -302,22 +302,22 @@ Foundations.register({
     ]);
 
     F.quiz(q('#l5-quiz'), [
-      { q: 'A company is authorized to sell 1,000,000 shares. It has issued 600,000 and bought back 50,000. How many shares are outstanding?',
+      { topic: 'outstanding shares', q: 'A company is authorized to sell 1,000,000 shares. It has issued 600,000 and bought back 50,000. How many shares are outstanding?',
         opts: ['50,000', '550,000', '600,000', '950,000'], a: 1,
         why: 'Outstanding is issued minus treasury stock: 600,000 minus 50,000 is 550,000. The authorized number does not matter here.' },
-      { q: 'A 6% cumulative preferred stock with $100 par has skipped its dividend for two years. How much per share must it pay this year before common gets any dividend?',
+      { topic: 'cumulative preferred', q: 'A 6% cumulative preferred stock with $100 par has skipped its dividend for two years. How much per share must it pay this year before common gets any dividend?',
         opts: ['$6', '$12', '$18', '$24'], a: 2,
         why: 'It owes $6 for each of the two skipped years plus $6 for this year, which is $18.' },
-      { q: 'An investor owns 100 shares and three board seats are open. Under cumulative voting, what is the most she can give one candidate?',
+      { topic: 'cumulative voting', q: 'An investor owns 100 shares and three board seats are open. Under cumulative voting, what is the most she can give one candidate?',
         opts: ['33 votes', '100 votes', '300 votes', '900 votes'], a: 2,
         why: 'She has 100 shares times three seats, or 300 votes, and cumulative voting lets her put all of them on one candidate.' },
-      { q: 'A cash dividend has a record date of Thursday. Every day that week is a business day. What is the last day to buy the stock in a regular trade and still get the dividend?',
+      { topic: 'ex-dividend date', q: 'A cash dividend has a record date of Thursday. Every day that week is a business day. What is the last day to buy the stock in a regular trade and still get the dividend?',
         opts: ['Tuesday', 'Wednesday', 'Thursday', 'Friday'], a: 1,
         why: 'The ex-dividend date is the record date, Thursday. A trade settles one business day later, so she must buy by Wednesday to be an owner on Thursday.' },
-      { q: 'Which statement about rights and warrants is true?',
+      { topic: 'rights and warrants', q: 'Which statement about rights and warrants is true?',
         opts: ['Rights last for years and warrants last a few weeks', 'Both pay dividends until they are used', 'Rights are short-term with a price below the market, and warrants are long-term with a price above it', 'Rights go to bond buyers and warrants go to current stockholders'], a: 2,
         why: 'Rights give current stockholders a few weeks to buy below the market price. Warrants last for years and start with a price above the market.' },
-      { q: 'Interest rates rise. What most likely happens to the price of a preferred stock?',
+      { topic: 'preferred and interest rates', q: 'Interest rates rise. What most likely happens to the price of a preferred stock?',
         opts: ['It rises', 'It falls', 'It does not change', 'It returns to par'], a: 1,
         why: 'A preferred dividend is fixed, like a bond\u2019s interest. When new investments pay more, the old fixed payment is worth less, so the price falls.' }
     ]);
