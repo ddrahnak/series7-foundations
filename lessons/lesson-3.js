@@ -135,7 +135,7 @@ Foundations.register({
     <h3>In your STC course</h3>
     <p>This lesson supports Chapter 5 (Fundamentals of Debt), Chapter 6 (Corporate Debt) and Chapter 8 (U.S. Treasury and Government Agency Debt).</p>
     <p class="muted">Tracker topics: Corporate debt; US government and agency debt.</p>
-    <p class="muted">Lesson 4, The bond families, comes next.</p>
+    <p><a href="#lesson-4">Next: Lesson 4, The bond families</a></p>
   </div>
 </section>
 <footer>A study aid written for this course. It is simplified on purpose. Your STC materials are the authority on exam details.</footer>

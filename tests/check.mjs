@@ -65,6 +65,26 @@ const mathChecks = {
       if (r > 5) ok(5 < cy && cy < r, `L3 at ${r}% discount order: nominal < current < to maturity`);
       if (r < 5) ok(5 > cy && cy > r, `L3 at ${r}% premium order: nominal > current > to maturity`);
     }
+  },
+  'lesson-4': m => {
+    ok(near(m.taxEquivalentYield(3.4, 32), 5, 1e-9), 'L4 a 3.4% muni at a 32% rate equals a 5.0% taxable yield');
+    ok(near(m.taxEquivalentYield(3.5, 24), 4.6053, 0.0001), 'L4 a 3.5% muni at a 24% rate equals a 4.61% taxable yield');
+    ok(m.taxEquivalentYield(3, 0) === 3, 'L4 with no tax, the tax-equivalent yield is the muni yield');
+    ok(near(m.afterTaxYield(5, 32), 3.4, 1e-9), 'L4 a 5.0% taxable yield at a 32% rate leaves 3.4%');
+    ok(near(m.afterTaxYield(4.5, 24), 3.42, 1e-9), 'L4 a 4.5% taxable yield at a 24% rate leaves 3.42%');
+    ok(near(m.breakEvenBracket(3.5, 5), 30, 1e-9), 'L4 a 3.5% muni and a 5.0% taxable bond break even at a 30% rate');
+    ok(near(m.keptPerYear(3.4, 10000), 340, 1e-9), 'L4 3.4% on $10,000 is $340 a year');
+    ok(m.BRACKETS.join() === '10,12,22,24,32,35,37', 'L4 uses the seven federal marginal rates for 2026');
+    ok(m.CORP === 5 && m.TSY === 4.5, 'L4 illustrative yields are 5.0% and 4.5%');
+    for (const b of m.BRACKETS) {
+      ok(m.afterTaxYield(m.TSY, b) < m.afterTaxYield(m.CORP, b), `L4 at ${b}% the corporate keeps more than the Treasury before state tax`);
+      for (let y = 2; y <= 5.0001; y += 0.1) {
+        const tey = m.taxEquivalentYield(y, b);
+        ok(near(m.afterTaxYield(tey, b), y, 1e-9), `L4 at ${b}% a ${y.toFixed(1)}% muni: taxing the tax-equivalent yield gives the muni yield back`);
+        ok(tey > y && y * 20 <= 100.001, `L4 at ${b}% a ${y.toFixed(1)}% muni: tax-equivalent yield is above the muni yield and the bar fits`);
+        ok((y > m.afterTaxYield(m.CORP, b) + 1e-9) === (b > m.breakEvenBracket(y, m.CORP) + 1e-9), `L4 at ${b}% a ${y.toFixed(1)}% muni: the muni wins only above the break-even rate`);
+      }
+    }
   }
 };
 
