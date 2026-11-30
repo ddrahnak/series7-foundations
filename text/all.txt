@@ -1,0 +1,2287 @@
+SERIES 7 FOUNDATIONS - COURSE GUIDE
+Plain-text guide to a set of nine interactive lessons, for a reader that cannot run the pages (for example an AI tutor).
+
+What the course is: nine short visual lessons, about 15 minutes each, on the investment ideas behind the largest part of the FINRA Series 7 exam. They build the concepts underneath practice questions. They are original study aids, simplified on purpose, and do not replace an exam prep course.
+Each lesson has pictures, at least one interactive lab, client examples, a glossary and six check questions.
+
+The course map, to send a learner to: https://ddrahnak.github.io/series7-foundations/#home
+Everything below in one file: https://ddrahnak.github.io/series7-foundations/text/all.txt
+
+## The lessons
+
+Lesson 1 - Owning vs. lending
+About: What stocks and bonds are, and who gets paid first.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-1
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-1.txt
+
+Lesson 2 - Risk and return
+About: Why more return means more risk, and the kinds of risk.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-2
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-2.txt
+
+Lesson 3 - Interest rates and bond prices
+About: The seesaw, yields, premium and discount.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-3
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-3.txt
+
+Lesson 4 - The bond families
+About: Corporates, Treasuries, agencies, and munis with their tax angle.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-4
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-4.txt
+
+Lesson 5 - Stocks in depth
+About: Common vs. preferred, dividends, rights and warrants.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-5
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-5.txt
+
+Lesson 6 - Packaged products
+About: Mutual funds, ETFs and annuities, and what they cost.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-6
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-6.txt
+
+Lesson 7 - Options
+About: Rights vs. obligations. Pairs with the Options Payoff Explorer.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-7
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-7.txt
+
+Lesson 8 - The economy
+About: The business cycle, the Fed, inflation, and what each does to prices.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-8
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-8.txt
+
+Lesson 9 - Matching investments to people
+About: Objectives, time horizon, taxes, and suitable recommendations.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-9
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-9.txt
+
+## The "Copy my results" line
+Under each lesson's six questions is a "Copy my results" button. After at least one answer, it copies one line of plain text that the learner can paste to a tutor. Nothing is saved or sent by the page.
+A finished quiz looks like this:
+Lesson 3, Interest rates and bond prices: 4 of 6. Missed: Q3 yield order at a premium, Q5 coupon interest in dollars.
+How to read it: the lesson number and title, then how many of the six she got right, then each missed question by number with a short topic. The numbers match the Q1 to Q6 in that lesson's plain-text copy, where the answer key and the explanation for each question are given.
+Other forms of the line:
+Lesson 3, Interest rates and bond prices: 6 of 6. No misses.
+Lesson 3, Interest rates and bond prices: 1 of 2 answered so far, out of 6 questions. Missed: Q2 current yield.
+The last form means she copied before finishing.
+
+====================================================================================================
+
+SERIES 7 FOUNDATIONS - LESSON 1 OF 9: OWNING VS. LENDING
+Plain-text copy of an interactive lesson, for a reader that cannot run the page.
+The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-1
+This file is generated from the lesson's source. It is a study aid, simplified on purpose.
+
+Big idea: A company that needs money can borrow it or sell a piece of itself. Almost every investment on the Series 7 is a version of one of those two deals.
+
+## Two ways to put money into a company
+
+### Lend to it: Bond (debt)
+
+[Picture: You lend the company 1,000 dollars. The company pays you interest twice a year, then returns your 1,000 dollars at maturity.]
+
+Caption: A bond is a loan. Your money goes in, interest comes back on schedule, and the loan is repaid at the end.
+
+- You are a creditor. The company owes you.
+- You get interest on a set schedule, and your money back on a set date.
+- Your upside is fixed. A great year pays you the same as an average one.
+- If the company fails, you are paid before the owners.
+
+[Picture: Six equal interest payments, one each period, then one large payment when the loan is repaid.]
+
+What you receive: the same interest each period, then your money back.
+
+### Own part of it: Stock (equity)
+
+[Picture: You pay the company for shares. The company pays you dividends only if the board declares them, and there is no date when your money comes back.]
+
+Caption: A stock is a share of ownership. Dividends are a choice, and the company never owes you your money back. To cash out, you sell your shares to another investor.
+
+- You are an owner. You hold a share of the company.
+- You get a share of the profits, called dividends, when the board decides to pay them.
+- Your upside has no ceiling. If the company grows, so does your share.
+- If the company fails, you are paid last.
+
+[Picture: Dividend payments of different sizes, with one period skipped, and no payment of the money back at the end.]
+
+What you receive: dividends that rise, fall or get skipped. Nothing is promised back.
+
+### Fixed vs. no ceiling
+
+[Picture: As the company does better, the bond investor's payoff rises to a fixed level and stays flat, while the stock investor's payoff starts at nothing and keeps rising with no ceiling.]
+
+Caption: The lender's payoff is capped at what was promised. The owner's payoff keeps rising with the company, and falls to nothing if it fails.
+
+### Where the money goes
+
+[Picture: In the primary market the investor's money goes to the company in exchange for new shares or bonds. In the secondary market two investors trade with each other and the company gets nothing.]
+
+Caption: The company receives money only when it first sells a stock or bond. After that, investors trade with each other.
+
+## One year at Brightside Coffee
+
+Brightside is a made-up company. It raised $1,000,000 to open shops. Drag the slider to change how the year went, and watch who ends up with what.
+
+[Picture: Each year the company's profit pays lenders their fixed interest first. Owners get whatever is left.]
+
+Caption: Every year works the same way. Lenders are paid their fixed interest first, and owners get what remains.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+- Given: Lenders bought bonds $400,000 paying 6% a year
+- Given: Owners bought stock $600,000 with no promised payment
+- Option: Bad year
+- Option: Thin year
+- Option: Good year
+- Option: Great year
+Slider: How did the year go? (from -40,000 to 200,000, starts at 96,000)
+- Always shown: Interest owed to lenders -$24,000
+
+### Return on the money each group put in
+
+- -10%
+- 0%
+- +10%
+- +20%
+- +30%
+
+Taxes are left out to keep the picture clear.
+
+### What to notice
+
+- Interest is a bill. The company owes it in good years and bad.
+- Owners get what is left. That can be a lot, nothing, or a loss.
+- This is why bonds are called fixed income, and why stocks carry more risk and more potential reward.
+
+## If Brightside fails, who gets paid first
+
+Years later Brightside has more kinds of investors, and it goes bankrupt. Everything it owns is sold, and the cash is handed out in a strict order. Each group is paid in full before the next group gets a dollar.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+Slider: Everything is sold for (from 0 to 1,300,000, starts at 500,000)
+
+### What to notice
+
+- Creditors come before owners.
+- Among bondholders, secured comes before unsecured, and unsecured before subordinated.
+- Among owners, preferred comes before common.
+- Common stockholders are last in line. That is the price of having no ceiling on the upside.
+
+## Which deal fits the client
+
+The choice between lending and owning starts with what the client needs the money to do.
+
+- Client: Wants set payments and a date for her money back. What fits: Bonds. Why: A bond promises both. In exchange she gives up the chance of a bigger gain.
+- Client: Wants her money to grow over many years. What fits: Stock. Why: Owners share in the company's growth, with no ceiling. She accepts that nothing is promised.
+- Client: Wants income now and growth later. What fits: Some of each. Why: Bonds supply the steady payments, and stock supplies the growth.
+
+## In your STC course
+
+This lesson supports Chapter 4 (Equity Securities), Chapter 5 (Fundamentals of Debt) and Chapter 6 (Corporate Debt). The liquidation order here follows the one in the STC manual.
+
+Tracker topics: Equity securities; Corporate debt.
+
+Next: Lesson 2, Risk and return
+
+## Worked examples from the lab
+What the page shows at particular settings, worked out by the lesson's own math.
+
+Setting: The starting setting
+- Everything is sold for: $500,000
+- Chosen: Good year
+- Profit before paying lenders: $96,000
+- Left for owners: $72,000
+- Lenders (bondholders): +6.0%
+- Owners (stockholders): +12.0%
+- In words: Lenders got their $24,000. Owners keep the remaining $72,000, a 12.0% return against the lenders' 6.0%.
+- In words: Everyone above them is paid in full. Subordinated debenture holders get 50 cents on the dollar. Everyone below gets nothing.
+- Row: 1 - Secured bondholders - Paid in full - Their bonds are backed by specific property, such as the roasting plant. - $200,000 of $200,000 owed
+- Row: 2 - Employees owed wages - Paid in full - Unpaid payroll. - $25,000 of $25,000 owed
+- Row: 3 - Tax authorities - Paid in full - Unpaid taxes. - $25,000 of $25,000 owed
+- Row: 4 - Debenture holders and general creditors - Paid in full - A debenture is a bond backed only by the company's promise to pay. - $200,000 of $200,000 owed
+- Row: 5 - Subordinated debenture holders - Paid 50% - They agreed to stand behind the other lenders in exchange for a higher interest rate. - $50,000 of $100,000 owed
+- Row: 6 - Preferred stockholders - Gets nothing - Owners who are paid ahead of common stockholders. - $0 of $150,000 owed
+- Row: 7 - Common stockholders - Gets nothing - They put in $600,000 and get whatever is left. - $0 back on $600,000 invested
+
+Setting: "How did the year go?" at its lowest
+- Everything is sold for: $500,000
+- Chosen: Bad year
+- Profit before paying lenders: -$40,000
+- Left for owners: -$64,000
+- Lenders (bondholders): +6.0%
+- Owners (stockholders): -10.7%
+- In words: The company lost $40,000 and still owes lenders $24,000. Owners absorb all of it and end the year $64,000 down.
+- In words: Everyone above them is paid in full. Subordinated debenture holders get 50 cents on the dollar. Everyone below gets nothing.
+- Row: 1 - Secured bondholders - Paid in full - Their bonds are backed by specific property, such as the roasting plant. - $200,000 of $200,000 owed
+- Row: 2 - Employees owed wages - Paid in full - Unpaid payroll. - $25,000 of $25,000 owed
+- Row: 3 - Tax authorities - Paid in full - Unpaid taxes. - $25,000 of $25,000 owed
+- Row: 4 - Debenture holders and general creditors - Paid in full - A debenture is a bond backed only by the company's promise to pay. - $200,000 of $200,000 owed
+- Row: 5 - Subordinated debenture holders - Paid 50% - They agreed to stand behind the other lenders in exchange for a higher interest rate. - $50,000 of $100,000 owed
+- Row: 6 - Preferred stockholders - Gets nothing - Owners who are paid ahead of common stockholders. - $0 of $150,000 owed
+- Row: 7 - Common stockholders - Gets nothing - They put in $600,000 and get whatever is left. - $0 back on $600,000 invested
+
+Setting: "How did the year go?" at its highest
+- Everything is sold for: $500,000
+- Chosen: Great year
+- Profit before paying lenders: $200,000
+- Left for owners: $176,000
+- Lenders (bondholders): +6.0%
+- Owners (stockholders): +29.3%
+- In words: Lenders got their $24,000. Owners keep the remaining $176,000, a 29.3% return against the lenders' 6.0%.
+- In words: Everyone above them is paid in full. Subordinated debenture holders get 50 cents on the dollar. Everyone below gets nothing.
+- Row: 1 - Secured bondholders - Paid in full - Their bonds are backed by specific property, such as the roasting plant. - $200,000 of $200,000 owed
+- Row: 2 - Employees owed wages - Paid in full - Unpaid payroll. - $25,000 of $25,000 owed
+- Row: 3 - Tax authorities - Paid in full - Unpaid taxes. - $25,000 of $25,000 owed
+- Row: 4 - Debenture holders and general creditors - Paid in full - A debenture is a bond backed only by the company's promise to pay. - $200,000 of $200,000 owed
+- Row: 5 - Subordinated debenture holders - Paid 50% - They agreed to stand behind the other lenders in exchange for a higher interest rate. - $50,000 of $100,000 owed
+- Row: 6 - Preferred stockholders - Gets nothing - Owners who are paid ahead of common stockholders. - $0 of $150,000 owed
+- Row: 7 - Common stockholders - Gets nothing - They put in $600,000 and get whatever is left. - $0 back on $600,000 invested
+
+Setting: "Everything is sold for" at its lowest
+- Everything is sold for: $0
+- Chosen: Good year
+- Profit before paying lenders: $96,000
+- Left for owners: $72,000
+- Lenders (bondholders): +6.0%
+- Owners (stockholders): +12.0%
+- In words: Lenders got their $24,000. Owners keep the remaining $72,000, a 12.0% return against the lenders' 6.0%.
+- In words: There is nothing to hand out. Every group gets nothing.
+- Row: 1 - Secured bondholders - Gets nothing - Their bonds are backed by specific property, such as the roasting plant. - $0 of $200,000 owed
+- Row: 2 - Employees owed wages - Gets nothing - Unpaid payroll. - $0 of $25,000 owed
+- Row: 3 - Tax authorities - Gets nothing - Unpaid taxes. - $0 of $25,000 owed
+- Row: 4 - Debenture holders and general creditors - Gets nothing - A debenture is a bond backed only by the company's promise to pay. - $0 of $200,000 owed
+- Row: 5 - Subordinated debenture holders - Gets nothing - They agreed to stand behind the other lenders in exchange for a higher interest rate. - $0 of $100,000 owed
+- Row: 6 - Preferred stockholders - Gets nothing - Owners who are paid ahead of common stockholders. - $0 of $150,000 owed
+- Row: 7 - Common stockholders - Gets nothing - They put in $600,000 and get whatever is left. - $0 back on $600,000 invested
+
+Setting: "Everything is sold for" at its highest
+- Everything is sold for: $1,300,000
+- Chosen: Good year
+- Profit before paying lenders: $96,000
+- Left for owners: $72,000
+- Lenders (bondholders): +6.0%
+- Owners (stockholders): +12.0%
+- In words: Lenders got their $24,000. Owners keep the remaining $72,000, a 12.0% return against the lenders' 6.0%.
+- In words: Every creditor and the preferred stockholders are paid in full. Common stockholders get the remaining $600,000, which is 100% of what they put in.
+- Row: 1 - Secured bondholders - Paid in full - Their bonds are backed by specific property, such as the roasting plant. - $200,000 of $200,000 owed
+- Row: 2 - Employees owed wages - Paid in full - Unpaid payroll. - $25,000 of $25,000 owed
+- Row: 3 - Tax authorities - Paid in full - Unpaid taxes. - $25,000 of $25,000 owed
+- Row: 4 - Debenture holders and general creditors - Paid in full - A debenture is a bond backed only by the company's promise to pay. - $200,000 of $200,000 owed
+- Row: 5 - Subordinated debenture holders - Paid in full - They agreed to stand behind the other lenders in exchange for a higher interest rate. - $100,000 of $100,000 owed
+- Row: 6 - Preferred stockholders - Paid in full - Owners who are paid ahead of common stockholders. - $150,000 of $150,000 owed
+- Row: 7 - Common stockholders - Gets $600,000 - They put in $600,000 and get whatever is left. - $600,000 back on $600,000 invested
+
+Setting: "Thin year" chosen
+- Everything is sold for: $500,000
+- Chosen: Thin year
+- Profit before paying lenders: $24,000
+- Left for owners: $0
+- Lenders (bondholders): +6.0%
+- Owners (stockholders): 0.0%
+- In words: Every dollar of profit went to lenders. Owners earned nothing.
+- In words: Everyone above them is paid in full. Subordinated debenture holders get 50 cents on the dollar. Everyone below gets nothing.
+- Row: 1 - Secured bondholders - Paid in full - Their bonds are backed by specific property, such as the roasting plant. - $200,000 of $200,000 owed
+- Row: 2 - Employees owed wages - Paid in full - Unpaid payroll. - $25,000 of $25,000 owed
+- Row: 3 - Tax authorities - Paid in full - Unpaid taxes. - $25,000 of $25,000 owed
+- Row: 4 - Debenture holders and general creditors - Paid in full - A debenture is a bond backed only by the company's promise to pay. - $200,000 of $200,000 owed
+- Row: 5 - Subordinated debenture holders - Paid 50% - They agreed to stand behind the other lenders in exchange for a higher interest rate. - $50,000 of $100,000 owed
+- Row: 6 - Preferred stockholders - Gets nothing - Owners who are paid ahead of common stockholders. - $0 of $150,000 owed
+- Row: 7 - Common stockholders - Gets nothing - They put in $600,000 and get whatever is left. - $0 back on $600,000 invested
+
+## Numbers behind the lab
+The made-up figures the lab is built on, as named in the lesson's code.
+- INTEREST: 24000. Brightside Coffee, a made-up company: $400,000 of bonds paying 6% a year, and $600,000 of stock
+- DEBT: 400000. Brightside Coffee, a made-up company: $400,000 of bonds paying 6% a year, and $600,000 of stock
+- EQUITY: 600000. Brightside Coffee, a made-up company: $400,000 of bonds paying 6% a year, and $600,000 of stock
+- TIERS, in order:
+1. Secured bondholders, owed $200,000. Their bonds are backed by specific property, such as the roasting plant.
+2. Employees owed wages, owed $25,000. Unpaid payroll.
+3. Tax authorities, owed $25,000. Unpaid taxes.
+4. Debenture holders and general creditors, owed $200,000. A debenture is a bond backed only by the company's promise to pay.
+5. Subordinated debenture holders, owed $100,000. They agreed to stand behind the other lenders in exchange for a higher interest rate.
+6. Preferred stockholders, owed $150,000. Owners who are paid ahead of common stockholders.
+7. Common stockholders, invested $600,000. They put in $600,000 and get whatever is left.
+
+## Words to own (glossary)
+- Issuer: The company or government that sells a security to raise money.
+- Security: An investment you can buy and sell, such as a stock or a bond.
+- Bond: A loan from an investor to an issuer. The issuer pays interest and returns the loan on a set date.
+- Par value (principal): The amount a bond pays back at the end. For most bonds it is $1,000.
+- Coupon: A bond's stated yearly interest rate. A 6% coupon on a $1,000 bond pays $60 a year.
+- Maturity: The date a bond's principal is paid back.
+- Stock (equity): A share of ownership in a company.
+- Dividend: A payment of profits to stockholders. The board of directors decides whether to pay one.
+- Creditor: Someone the company owes money to. Bondholders are creditors.
+- Debenture: A bond backed only by the issuer's promise to pay, with no specific property behind it.
+- Preferred stock: Stock that pays a fixed dividend and ranks ahead of common stock, usually without a vote.
+- Primary market: Where a security is first sold and the issuer receives the money.
+- Secondary market: Where investors trade securities with each other.
+
+## Check yourself (the six questions, with the answer key)
+
+Q1. Brightside has a terrible year and earns no profit. Who is it still legally required to pay?
+Topic: interest is a debt
+A. Common stockholders
+B. Preferred stockholders
+C. Bondholders
+D. No one, because there is no profit
+Answer: C. Bondholders
+Why: Interest is a debt. The company owes it whether or not it made money. Dividends, common or preferred, are paid only when the board declares them.
+
+Q2. A client wants a set payment every six months and her money back in ten years. Which fits best?
+Topic: what a bond promises
+A. Common stock
+B. Preferred stock
+C. A bond
+D. Any of these
+Answer: C. A bond
+Why: Only a bond promises both scheduled interest and the return of principal at maturity. Preferred stock pays a fixed dividend, but it has no maturity date and the dividend is not a debt.
+
+Q3. Brightside's profit triples. Which group gains the most?
+Topic: who gains from growth
+A. Bondholders, because their interest rises with profit
+B. Common stockholders, because they own what is left after interest
+C. Both groups gain equally
+D. Debenture holders
+Answer: B. Common stockholders, because they own what is left after interest
+Why: Bond interest is fixed, so the extra profit flows to the owners.
+
+Q4. Brightside is liquidated. Which order of payment is correct?
+Topic: liquidation order
+A. Common stock, preferred stock, debentures, secured bonds
+B. Secured bonds, debentures, preferred stock, common stock
+C. Debentures, secured bonds, common stock, preferred stock
+D. Preferred stock, secured bonds, debentures, common stock
+Answer: B. Secured bonds, debentures, preferred stock, common stock
+Why: Creditors before owners. Secured before unsecured. Preferred before common.
+
+Q5. A client buys 100 shares of Brightside on the stock exchange from another investor. How much of her money goes to Brightside?
+Topic: secondary market trades
+A. All of it
+B. Half of it
+C. None of it
+D. Only the commission
+Answer: C. None of it
+Why: This is a secondary market trade between two investors. Brightside received its money when it first sold the shares in the primary market.
+
+Q6. Which statement about a bondholder is true?
+Topic: bondholders are creditors
+A. She owns part of the company
+B. She is a creditor of the company
+C. She votes for the board of directors
+D. Her payment depends on the board declaring it
+Answer: B. She is a creditor of the company
+Why: A bondholder has lent money to the company. She is owed interest and principal, and she has no ownership or vote.
+
+====================================================================================================
+
+SERIES 7 FOUNDATIONS - LESSON 2 OF 9: RISK AND RETURN
+Plain-text copy of an interactive lesson, for a reader that cannot run the page.
+The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-2
+This file is generated from the lesson's source. It is a study aid, simplified on purpose.
+
+Big idea: Investments that can earn more can also lose more. Risk is how far the result can swing, and you can shrink part of it by not putting everything in one place.
+
+## More upside comes with more downside
+
+Each bar shows how far one year's result can swing for that kind of investment. The safest is at the bottom, and each step up widens the bar in both directions.
+
+[Picture: Six kinds of investment from Treasury bills at the bottom to options at the top. The range of possible one-year results widens at each step up, on both the loss side and the gain side.]
+
+- Options you buy
+- Common stock
+- High-yield bonds
+- Investment-grade corporate bonds
+- Treasury bonds
+- Treasury bills
+- <- lose more - no change - gain more ->
+
+Caption: The risk ladder. You cannot reach for the wide right side of a bar without accepting its left side too. Widths are illustrative, not measurements.
+
+## Risk has more than one cause
+
+The exam expects you to match what went wrong to the name of the risk. Read each card as cause first, then name.
+
+- When interest rates rise - Interest rate risk - Bond prices fall. Long-term bonds fall the most.
+- When the issuer cannot pay - Credit risk (default risk) - Interest or principal is missed. Highest in low-rated bonds.
+- When prices rise year after year - Inflation risk (purchasing power risk) - A fixed payment buys less. Worst for long-term bonds.
+- When the whole market drops - Market risk (systematic risk) - Nearly every stock falls together. Diversifying does not remove it.
+- When one company stumbles - Business risk (nonsystematic risk) - One stock or industry is hit. Diversifying shrinks it.
+- When you cannot sell quickly - Liquidity risk (marketability risk) - No buyer at a fair price. Common in thinly traded securities.
+- When rates fall and money comes back - Reinvestment risk - Interest and maturing principal are reinvested at lower rates.
+- When the issuer repays early - Call risk - Bonds are usually called after rates fall, so you reinvest for less.
+
+## What spreading your money does
+
+Some risk belongs to one company. Some belongs to the whole market. Drag the slider to hold more stocks and see which kind goes away.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+Slider: Number of different stocks held (from 1 to 30, starts at 1)
+- Your portfolio
+- Market risk, which stays
+- Always shown: From the market as a whole +/-15.0%
+
+Illustrative numbers, chosen to show the shape.
+
+### What to notice
+
+- Company risk falls fast with the first few stocks, then barely moves.
+- Market risk is the floor. Diversifying cannot remove it.
+- The exam calls company risk nonsystematic and market risk systematic.
+
+## The quiet risk in a fixed payment
+
+A bond that pays $50 a year pays exactly $50 every year. Drag the slider to see what that $50 buys later.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+- Option: In 10 years
+- Option: In 20 years
+- Option: In 30 years
+Slider: Inflation each year (from 0 to 8, starts at 3)
+- Always shown: The interest check $50.00
+
+### What to notice
+
+- The payment never changed. Prices did. That is inflation risk, also called purchasing power risk.
+- It hurts most where payments are fixed for a long time, such as long-term bonds.
+- Stocks are the usual defense, because company profits and dividends can grow.
+
+## Matching risk to the client
+
+How much risk suits someone depends on when they need the money and how they would cope with a bad year.
+
+- Client: Needs a down payment in 18 months. What fits: Low on the ladder. Why: There is no time to recover from a drop, so safety of principal comes first.
+- Client: Retired and living on the income. What fits: Middle of the ladder. Why: Needs steady payments, but twenty or more years of inflation means some growth too.
+- Client: Age 30, saving for retirement. What fits: Higher on the ladder. Why: Decades to ride out bad years, so growth matters more than stability.
+
+## In your STC course
+
+This lesson supports Chapter 14 (Investment Risks, Returns and Disclosures) and Chapter 1 (Building an Investor Profile).
+
+Tracker topics: Suitability and recommendations; Economics and securities analysis.
+
+Next: Lesson 3, Interest rates and bond prices
+
+## Worked examples from the lab
+What the page shows at particular settings, worked out by the lesson's own math.
+
+Setting: The starting setting
+- Number of different stocks held: 1
+- Inflation each year: 3.0%
+- Chosen: In 20 years
+- Typical swing in a year: +/-33.5%
+- Added by company risk: +/-18.5%
+- What it buys, in today's dollars: $27.68
+- Picture: Typical yearly swing falls from about 34 percent with one stock toward a floor of 15 percent as more stocks are added. With 1 stocks it is about 33.5 percent.
+- In words: One stock: a typical year swings about +/-33.5%. More than half of that comes from the single company.
+- In words: At 3.0% inflation, the same $50 check buys only what $27.68 buys today after 20 years. It has lost 45% of its buying power.
+
+Setting: "Number of different stocks held" at its highest
+- Number of different stocks held: 30
+- Inflation each year: 3.0%
+- Chosen: In 20 years
+- Typical swing in a year: +/-16.0%
+- Added by company risk: +/-1.0%
+- What it buys, in today's dollars: $27.68
+- Picture: Typical yearly swing falls from about 34 percent with one stock toward a floor of 15 percent as more stocks are added. With 30 stocks it is about 16.0 percent.
+- In words: With 30 stocks, adding more barely changes anything. What is left is market risk, and diversifying cannot remove it.
+- In words: At 3.0% inflation, the same $50 check buys only what $27.68 buys today after 20 years. It has lost 45% of its buying power.
+
+Setting: "Inflation each year" at its lowest
+- Number of different stocks held: 1
+- Inflation each year: 0.0%
+- Chosen: In 20 years
+- Typical swing in a year: +/-33.5%
+- Added by company risk: +/-18.5%
+- What it buys, in today's dollars: $50.00
+- Picture: Typical yearly swing falls from about 34 percent with one stock toward a floor of 15 percent as more stocks are added. With 1 stocks it is about 33.5 percent.
+- In words: One stock: a typical year swings about +/-33.5%. More than half of that comes from the single company.
+- In words: With no inflation, the $50 buys the same amount forever.
+
+Setting: "Inflation each year" at its highest
+- Number of different stocks held: 1
+- Inflation each year: 8.0%
+- Chosen: In 20 years
+- Typical swing in a year: +/-33.5%
+- Added by company risk: +/-18.5%
+- What it buys, in today's dollars: $10.73
+- Picture: Typical yearly swing falls from about 34 percent with one stock toward a floor of 15 percent as more stocks are added. With 1 stocks it is about 33.5 percent.
+- In words: One stock: a typical year swings about +/-33.5%. More than half of that comes from the single company.
+- In words: At 8.0% inflation, the same $50 check buys only what $10.73 buys today after 20 years. It has lost 79% of its buying power.
+
+Setting: "In 10 years" chosen
+- Number of different stocks held: 1
+- Inflation each year: 3.0%
+- Chosen: In 10 years
+- Typical swing in a year: +/-33.5%
+- Added by company risk: +/-18.5%
+- What it buys, in today's dollars: $37.20
+- Picture: Typical yearly swing falls from about 34 percent with one stock toward a floor of 15 percent as more stocks are added. With 1 stocks it is about 33.5 percent.
+- In words: One stock: a typical year swings about +/-33.5%. More than half of that comes from the single company.
+- In words: At 3.0% inflation, the same $50 check buys only what $37.20 buys today after 10 years. It has lost 26% of its buying power.
+
+Setting: "In 30 years" chosen
+- Number of different stocks held: 1
+- Inflation each year: 3.0%
+- Chosen: In 30 years
+- Typical swing in a year: +/-33.5%
+- Added by company risk: +/-18.5%
+- What it buys, in today's dollars: $20.60
+- Picture: Typical yearly swing falls from about 34 percent with one stock toward a floor of 15 percent as more stocks are added. With 1 stocks it is about 33.5 percent.
+- In words: One stock: a typical year swings about +/-33.5%. More than half of that comes from the single company.
+- In words: At 3.0% inflation, the same $50 check buys only what $20.60 buys today after 30 years. It has lost 59% of its buying power.
+
+## Numbers behind the lab
+The made-up figures the lab is built on, as named in the lesson's code.
+- MARKET: 15
+- COMPANY: 30
+
+## Words to own (glossary)
+- Risk: The chance that an investment turns out differently from what you expected, including losing money.
+- Return: What an investment earns: income such as interest or dividends, plus any change in price.
+- Volatility: How widely an investment's price swings up and down.
+- Diversification: Spreading money across many investments so one bad result matters less.
+- Systematic risk: Risk that hits the whole market at once. Also called market risk. Diversifying does not remove it.
+- Nonsystematic risk: Risk tied to one company or industry. Also called business risk. Diversifying shrinks it.
+- Interest rate risk: The risk that rising interest rates push bond prices down.
+- Credit risk: The risk that an issuer fails to pay interest or principal. Also called default risk.
+- Inflation risk: The risk that rising prices shrink what your money buys. Also called purchasing power risk.
+- Liquidity risk: The risk that you cannot sell quickly at a fair price. Also called marketability risk.
+- Reinvestment risk: The risk that money coming back to you can only be reinvested at lower rates.
+- Call risk: The risk that an issuer repays a bond early, usually after rates have fallen.
+- Risk tolerance: How much loss a client can afford and can live with.
+- Time horizon: How long until the client needs the money.
+
+## Check yourself (the six questions, with the answer key)
+
+Q1. A client has all of her savings in one company's stock. Which risk falls the most if she spreads the money across 20 companies?
+Topic: diversification and business risk
+A. Market risk
+B. Business risk
+C. Inflation risk
+D. Interest rate risk
+Answer: B. Business risk
+Why: Business risk, also called nonsystematic risk, belongs to a single company, so owning many companies averages it out.
+
+Q2. Which risk remains even in a portfolio of 500 different stocks?
+Topic: systematic risk
+A. Business risk
+B. Systematic risk
+C. Call risk
+D. The credit risk of one issuer
+Answer: B. Systematic risk
+Why: Systematic risk, or market risk, affects all stocks together. Diversifying across stocks cannot remove it.
+
+Q3. A retiree plans to live for 25 years on the fixed interest from long-term bonds. What is the biggest long-run threat to that plan?
+Topic: inflation risk
+A. Business risk
+B. Liquidity risk
+C. Purchasing power risk
+D. Call risk
+Answer: C. Purchasing power risk
+Why: The payments stay the same while prices rise, so each check buys less. That is inflation risk, also called purchasing power risk.
+
+Q4. Interest rates have fallen. A client's bonds mature and she can only buy new ones that pay less. Which risk is this?
+Topic: reinvestment risk
+A. Reinvestment risk
+B. Credit risk
+C. Market risk
+D. Liquidity risk
+Answer: A. Reinvestment risk
+Why: Her money came back when rates were low, so it earns less when reinvested. That is reinvestment risk.
+
+Q5. Which list runs from lowest risk to highest risk?
+Topic: ranking investments by risk
+A. Common stock, corporate bond, Treasury bill
+B. Treasury bill, common stock, corporate bond
+C. Treasury bill, corporate bond, common stock
+D. Corporate bond, Treasury bill, common stock
+Answer: C. Treasury bill, corporate bond, common stock
+Why: Treasury bills sit at the bottom of the ladder, corporate bonds in the middle, and common stock above both.
+
+Q6. A client needs her money in 18 months for a house down payment. Which is the most suitable?
+Topic: short time horizon
+A. Small-company stocks
+B. Call options
+C. Treasury bills
+D. Long-term high-yield bonds
+Answer: C. Treasury bills
+Why: With a short time horizon there is no time to recover from a drop, so safety of principal matters most.
+
+====================================================================================================
+
+SERIES 7 FOUNDATIONS - LESSON 3 OF 9: INTEREST RATES AND BOND PRICES
+Plain-text copy of an interactive lesson, for a reader that cannot run the page.
+The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-3
+This file is generated from the lesson's source. It is a study aid, simplified on purpose.
+
+Big idea: When interest rates rise, the prices of existing bonds fall. When rates fall, those prices rise. Almost everything about bond pricing follows from that one seesaw.
+
+## Why an old bond's price has to move
+
+A bond's interest payment is fixed on the day it is issued. Rates in the market keep changing, so the price is the only thing left that can adjust.
+
+[Picture: An old bond with a 5 percent coupon pays 50 dollars a year. A new bond with a 7 percent coupon pays 70 dollars a year. Both have a face value of 1,000 dollars.]
+
+Caption: Rates rose from 5% to 7%. Nobody will pay $1,000 for $50 a year when $1,000 now buys $70 a year, so the old bond's price drops until its return matches the new one.
+
+## Move the rate, watch the price
+
+Here are two bonds that are identical except for how long they last. Drag the market rate and compare them.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+- Given: Both bonds pay 5% coupon $50 a year, in two payments
+- Given: Both repay $1,000 par at maturity
+- Option: Fall to 3%
+- Option: Level at 5%
+- Option: Rise to 7%
+Slider: Market interest rate (from 1 to 9, starts at 7)
+
+[Picture: Price line from discount on the left through par at 1,000 dollars to premium on the right, with a marker for each bond.]
+
+- Discount
+- Premium
+- Par $1,000
+- 2-year bond
+- 20-year bond
+
+### Three yields on the 20-year bond
+
+- Always shown: Nominal yield (the coupon) 5.00%
+
+### What to notice
+
+- Rates and prices move in opposite directions. The exam calls this an inverse relationship.
+- The longer the maturity, the bigger the price swing.
+- Bonds with low coupons swing more than bonds with high coupons.
+- Price swings only matter if she sells. Held to maturity, the bond still repays $1,000.
+
+## Which yield is biggest
+
+Once a bond's price leaves $1,000, its yields separate, and they always line up in the same order.
+
+[Picture: For a discount bond the yields rise in this order: nominal yield, current yield, yield to maturity, yield to call. For a premium bond the order is reversed.]
+
+Caption: NY is nominal yield, CY is current yield, YTM is yield to maturity and YTC is yield to call. Bought at a discount, the yields climb in that order. Bought at a premium, they fall. At par, all of them are equal.
+
+- Nominal yield is the coupon. It never changes.
+- Current yield is the yearly interest divided by today's price.
+- Yield to maturity also counts the gain or loss when the bond returns to $1,000 at the end.
+- Yield to call does the same, measured to the date the issuer can first repay it early.
+
+## Matching maturity to the client
+
+The same seesaw leads to different choices for different people.
+
+- Client: May need to sell before maturity. What fits: Shorter maturities. Why: Short bonds move little when rates change, so an early sale costs less.
+- Client: Expects rates to fall. What fits: Longer maturities. Why: Long bonds gain the most when rates drop, and they lock in today's higher income.
+- Client: Will hold to maturity. What fits: Either, by need. Why: Price swings along the way do not change what she is paid, as long as the issuer pays.
+
+## In your STC course
+
+This lesson supports Chapter 5 (Fundamentals of Debt), Chapter 6 (Corporate Debt) and Chapter 8 (U.S. Treasury and Government Agency Debt).
+
+Tracker topics: Corporate debt; US government and agency debt.
+
+Next: Lesson 4, The bond families
+
+## Worked examples from the lab
+What the page shows at particular settings, worked out by the lesson's own math.
+
+Setting: The starting setting
+- Market interest rate: 7.00%
+- Chosen: Rise to 7%
+- Current yield: 6.36%
+- Yield to maturity: 7.00%
+- 2-year bond: $963, Discount, $37 below par
+- 20-year bond: $786, Discount, $214 below par
+- Picture: A seesaw with interest rates on the left and bond prices on the right. Rates are up, so prices are down.
+- In words: Rates are above the 5% coupon, so both bonds trade at a discount. The 20-year bond is down $214 and the 2-year bond only $37. The yields climb: nominal, current, to maturity.
+
+Setting: "Market interest rate" at its lowest
+- Market interest rate: 1.00%
+- Current yield: 2.90%
+- Yield to maturity: 1.00%
+- 2-year bond: $1,079, Premium, $79 above par
+- 20-year bond: $1,723, Premium, $723 above par
+- Picture: A seesaw with interest rates on the left and bond prices on the right. Rates are down, so prices are up.
+- In words: Rates are below the 5% coupon, so both bonds trade at a premium. The 20-year bond is up $723 and the 2-year bond only $79. The yields fall: nominal, current, to maturity.
+
+Setting: "Market interest rate" at its highest
+- Market interest rate: 9.00%
+- Current yield: 7.91%
+- Yield to maturity: 9.00%
+- 2-year bond: $928, Discount, $72 below par
+- 20-year bond: $632, Discount, $368 below par
+- Picture: A seesaw with interest rates on the left and bond prices on the right. Rates are up, so prices are down.
+- In words: Rates are above the 5% coupon, so both bonds trade at a discount. The 20-year bond is down $368 and the 2-year bond only $72. The yields climb: nominal, current, to maturity.
+
+Setting: "Fall to 3%" chosen
+- Market interest rate: 3.00%
+- Chosen: Fall to 3%
+- Current yield: 3.85%
+- Yield to maturity: 3.00%
+- 2-year bond: $1,039, Premium, $39 above par
+- 20-year bond: $1,299, Premium, $299 above par
+- Picture: A seesaw with interest rates on the left and bond prices on the right. Rates are down, so prices are up.
+- In words: Rates are below the 5% coupon, so both bonds trade at a premium. The 20-year bond is up $299 and the 2-year bond only $39. The yields fall: nominal, current, to maturity.
+
+Setting: "Level at 5%" chosen
+- Market interest rate: 5.00%
+- Chosen: Level at 5%
+- Current yield: 5.00%
+- Yield to maturity: 5.00%
+- 2-year bond: $1,000, At par, No change from par
+- 20-year bond: $1,000, At par, No change from par
+- Picture: A seesaw with interest rates on the left and bond prices on the right. It is level, because the market rate equals the coupon.
+- In words: The market rate equals the coupon, so both bonds trade at par. All three yields are 5%.
+
+## Words to own (glossary)
+- Par value: The face amount a bond repays at maturity, usually $1,000.
+- Coupon (nominal yield): The fixed yearly interest rate set when the bond is issued, as a percentage of par.
+- Market rate: What new bonds of similar quality and length are paying right now.
+- Discount: A bond priced below par.
+- Premium: A bond priced above par.
+- Current yield: Yearly interest divided by the bond's market price.
+- Yield to maturity (YTM): The yearly return from buying at today's price and holding to maturity, counting the gain or loss back to par.
+- Yield to call (YTC): The same measure, taken to the date the issuer can first repay the bond early.
+- Basis point: One hundredth of one percent. Fifty basis points is 0.50%.
+- Point: One percent of par, which is $10 on a $1,000 bond.
+- Interest rate risk: The risk that rising rates push a bond's price down.
+- Inverse relationship: When one thing goes up, the other goes down, like rates and bond prices.
+
+## Check yourself (the six questions, with the answer key)
+
+Q1. Market interest rates rise. What happens to the prices of bonds that were already issued?
+Topic: rates up, prices down
+A. They rise
+B. They fall
+C. They stay at par
+D. Only their coupons change
+Answer: B. They fall
+Why: New bonds now pay more, so older bonds with lower coupons must get cheaper to compete.
+
+Q2. A bond with a 5% coupon and a $1,000 par value is trading at $900. What is its current yield?
+Topic: current yield
+A. 4.50%
+B. 5.00%
+C. 5.56%
+D. 9.00%
+Answer: C. 5.56%
+Why: Current yield is yearly interest divided by price: $50 divided by $900 is 5.56%.
+
+Q3. A bond is trading at a premium. Which list runs from lowest to highest?
+Topic: yield order at a premium
+A. Nominal yield, current yield, yield to maturity
+B. Yield to maturity, current yield, nominal yield
+C. Current yield, nominal yield, yield to maturity
+D. All three are equal
+Answer: B. Yield to maturity, current yield, nominal yield
+Why: Above par, the same interest is a smaller share of the price, so current yield is below the coupon. Yield to maturity is lower still because the premium is lost by maturity.
+
+Q4. Rates fall by one percentage point. Which bond gains the most in price?
+Topic: maturity and price swings
+A. A 2-year bond with a 5% coupon
+B. A 20-year bond with a 5% coupon
+C. Both gain the same amount
+D. Neither changes
+Answer: B. A 20-year bond with a 5% coupon
+Why: The longer the maturity, the more a rate change moves the price.
+
+Q5. A client pays $1,100 for a bond with a 6% coupon and a $1,000 par value. How much interest does she receive each year?
+Topic: coupon interest in dollars
+A. $55
+B. $60
+C. $66
+D. $110
+Answer: B. $60
+Why: Interest is the coupon times par, whatever she paid: 6% of $1,000 is $60.
+
+Q6. New bonds like it are paying 4%. A bond with a 6% coupon most likely trades:
+Topic: premium bonds
+A. At a discount
+B. At par
+C. At a premium
+D. It cannot be sold
+Answer: C. At a premium
+Why: Its coupon is higher than the market rate, so buyers pay more than par to get it.
+
+====================================================================================================
+
+SERIES 7 FOUNDATIONS - LESSON 4 OF 9: THE BOND FAMILIES
+Plain-text copy of an interactive lesson, for a reader that cannot run the page.
+The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-4
+This file is generated from the lesson's source. It is a study aid, simplified on purpose.
+
+Big idea: Every bond is a loan, but the borrower changes two things: who stands behind the promise to repay, and who taxes the interest. Safer backing and lighter taxes both mean a lower stated yield, so bonds can only be compared fairly after tax.
+
+## Four families, four borrowers
+
+Bonds are grouped by who borrows the money. Start by asking what stands behind each promise.
+
+[Picture: Four bond families. Corporate bonds: a company borrows, backed by its assets or only its promise. Treasury securities: the US government borrows, backed by its full faith and credit. Agency securities: federal agencies and sponsored firms borrow, and the backing varies. Municipal bonds: states, cities and districts borrow, backed by taxes or fees.]
+
+Caption: Full faith and credit means the US government pledges its power to tax and borrow. Treasuries are treated as having almost no credit risk, so they usually pay the lowest yield for a given length.
+
+### Look closely at agencies
+
+- Ginnie Mae (GNMA) is part of the government. Its securities carry the direct US guarantee, like Treasuries.
+- Fannie Mae (FNMA) and Freddie Mac (FHLMC) are government-sponsored companies. They have been in federal conservatorship since 2008 and lack the direct US guarantee.
+- All three are known for pass-through certificates: pools of home loans that pass the homeowners' monthly payments of interest and principal on to investors.
+- Homeowners pay off early when rates fall, so the investor gets money back sooner and must reinvest it at lower rates. This is prepayment risk.
+
+## Treasuries come in three lengths
+
+The name tells you how long the loan lasts. The longer the name runs on this chart, the more the price moves when rates change.
+
+[Picture: Treasury bills last one year or less and pay no coupon. Treasury notes last 2 to 10 years. Treasury bonds last more than 10 years, up to 30. Notes and bonds pay interest every six months.]
+
+Caption: A bill pays no interest along the way. The investor buys it below par and is repaid par, and the difference is the interest. TIPS are a fourth kind: the principal rises with inflation, so the interest payments rise too.
+
+## Who taxes the interest
+
+Interest can be taxed twice: once by the federal government and once by the state or city. Each family gets a different deal.
+
+[Picture: A table of who taxes bond interest. Corporate: taxed federally, taxed by states. Treasury: taxed federally, exempt from state and local tax. Municipal: exempt federally, and usually exempt from state tax if you live in the issuing state. Mortgage agencies Ginnie Mae, Fannie Mae and Freddie Mac: taxed at both levels. Other agencies such as the Home Loan Banks and Farm Credit: taxed federally, exempt from state and local tax.]
+
+Caption: Governments mostly leave each other's bonds alone: states do not tax Treasury interest, and the federal government does not tax municipal interest. Corporate interest is taxed by both.
+
+- A municipal bond is usually free of state tax only for people who live in the state that issued it.
+- Bonds from US territories (Puerto Rico, Guam and the US Virgin Islands) are tax-exempt in every state.
+- The exemption covers interest only. If she sells a muni for more than she paid, the capital gain is taxable.
+- There are exceptions. Some municipal interest counts under the alternative minimum tax, and some municipal bonds are fully taxable. Your STC course covers them.
+
+## What do you keep after tax?
+
+A client has $10,000 to lend. Pick her tax rate, set the muni's yield, and see which bond leaves her the most.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+- Given: Corporate bond pays 5.0% taxed federally
+- Given: Treasury note pays 4.5% taxed federally
+
+These yields are made up for the example. The tax rates are the real federal marginal rates for 2026. A marginal rate is the rate on her last dollar of income.
+
+Choice: Her federal marginal tax rate
+- Option: 10%
+- Option: 12%
+- Option: 22%
+- Option: 24%
+- Option: 32%
+- Option: 35%
+- Option: 37%
+Slider: Municipal bond yield, tax-free (from 2 to 5, starts at 3.5)
+
+### Yield she keeps after federal tax
+
+This lab counts federal tax only. State tax would help the Treasury note and an in-state muni, and hurt the corporate bond.
+
+### What to notice
+
+- A lower yield is not always a worse deal. Compare what is left after tax.
+- The muni's tax break is worth more as the tax rate climbs. At low rates the taxable bond wins.
+- Tax-equivalent yield is the muni yield divided by (100% minus the tax rate).
+- A muni inside an IRA wastes its tax break. The account is already sheltered, so she gives up yield for nothing.
+
+## Two kinds of municipal bond
+
+A muni is repaid from one of two places: taxes, or the money a project earns.
+
+[Picture: Two kinds of municipal bond. A general obligation bond is repaid from taxes, pays for things like schools and parks, and often needs voter approval. A revenue bond is repaid from the money a project earns, such as tolls and fees from toll roads and airports, and not from taxes.]
+
+Caption: A general obligation bond, or GO, is backed by the issuer's full faith, credit and taxing power. A revenue bond depends on one project earning enough, so it usually carries more risk and pays a little more.
+
+## The credit ladder for corporates
+
+Companies can fail, so rating agencies grade how likely each one is to pay. The lower the grade, the more yield buyers demand.
+
+[Picture: A rating scale. The top row shows Standard and Poor's grades and the bottom row shows Moody's grades. AAA, AA, A and BBB, or Aaa, Aa, A and Baa, are investment grade. BB, B and CCC, or Ba, B and Caa, and anything lower are high yield. Risk and yield rise from left to right.]
+
+Caption: The top row is the S&P scale and the bottom row is Moody's. BBB and Baa are the lowest investment grades. BB or Ba and anything below is high yield, also called speculative or junk, and the scales keep going down past the ones shown.
+
+- A secured bond is backed by something the company owns, such as buildings (a mortgage bond) or planes and railcars (an equipment trust certificate).
+- A debenture is backed only by the company's promise to pay.
+- A subordinated debenture stands in line behind the other debentures, so it pays more.
+
+## Matching the family to the client
+
+The right family depends on her taxes, her need for safety and the risk she can take.
+
+- Client: High tax rate, taxable account. What fits: Municipal bonds. Why: The tax-free interest beats what a taxable bond leaves her, most of all with bonds from her own state.
+- Client: Safety comes first. What fits: Treasuries. Why: She cannot accept a default. The direct US backing fits, and the interest escapes state tax.
+- Client: Wants more income, accepts credit risk. What fits: Corporate bonds. Why: Investment grade suits most. High yield is only for someone who can afford to lose money.
+
+## In your STC course
+
+This lesson supports Chapter 6 (Corporate Debt), Chapter 7 (Municipal Debt) and Chapter 8 (U.S. Treasury and Government Agency Debt).
+
+Tracker topics: Corporate debt; Municipal securities; US government and agency debt; Taxation.
+
+Next: Lesson 5, Stocks in depth
+
+## Worked examples from the lab
+What the page shows at particular settings, worked out by the lesson's own math.
+
+Setting: The starting setting
+- Municipal bond yield, tax-free: 3.5%
+- Her federal marginal tax rate: 24%
+- Corporate bond: 3.80%
+- Treasury note: 3.42%
+- Municipal bond: 3.50%
+- Muni tax-equivalent yield: 4.61%, What a taxable bond must pay to match the muni
+- Keeps the most: Corporate, $380 a year on $10,000, against $350 from the muni
+- In words: At a 24% tax rate the 5.0% corporate still keeps more than the 3.5% muni. The muni only wins once her tax rate is above 30.0%.
+
+Setting: "Municipal bond yield, tax-free" at its lowest
+- Municipal bond yield, tax-free: 2.0%
+- Her federal marginal tax rate: 24%
+- Corporate bond: 3.80%
+- Treasury note: 3.42%
+- Municipal bond: 2.00%
+- Muni tax-equivalent yield: 2.63%, What a taxable bond must pay to match the muni
+- Keeps the most: Corporate, $380 a year on $10,000, against $200 from the muni
+- In words: At a 24% tax rate the 5.0% corporate still keeps more than the 2.0% muni. The muni only wins once her tax rate is above 60.0%.
+
+Setting: "Municipal bond yield, tax-free" at its highest
+- Municipal bond yield, tax-free: 5.0%
+- Her federal marginal tax rate: 24%
+- Corporate bond: 3.80%
+- Treasury note: 3.42%
+- Municipal bond: 5.00%
+- Muni tax-equivalent yield: 6.58%, What a taxable bond must pay to match the muni
+- Keeps the most: Municipal, $500 a year on $10,000, against $380 from the corporate
+- In words: At a 24% tax rate the 5.0% muni keeps more than the 5.0% corporate. A taxable bond would have to pay 6.58% to match it.
+
+Setting: "10%" chosen
+- Municipal bond yield, tax-free: 3.5%
+- Her federal marginal tax rate: 10%
+- Corporate bond: 4.50%
+- Treasury note: 4.05%
+- Municipal bond: 3.50%
+- Muni tax-equivalent yield: 3.89%, What a taxable bond must pay to match the muni
+- Keeps the most: Corporate, $450 a year on $10,000, against $350 from the muni
+- In words: At a 10% tax rate the 5.0% corporate still keeps more than the 3.5% muni. The muni only wins once her tax rate is above 30.0%.
+
+Setting: "12%" chosen
+- Municipal bond yield, tax-free: 3.5%
+- Her federal marginal tax rate: 12%
+- Corporate bond: 4.40%
+- Treasury note: 3.96%
+- Municipal bond: 3.50%
+- Muni tax-equivalent yield: 3.98%, What a taxable bond must pay to match the muni
+- Keeps the most: Corporate, $440 a year on $10,000, against $350 from the muni
+- In words: At a 12% tax rate the 5.0% corporate still keeps more than the 3.5% muni. The muni only wins once her tax rate is above 30.0%.
+
+Setting: "22%" chosen
+- Municipal bond yield, tax-free: 3.5%
+- Her federal marginal tax rate: 22%
+- Corporate bond: 3.90%
+- Treasury note: 3.51%
+- Municipal bond: 3.50%
+- Muni tax-equivalent yield: 4.49%, What a taxable bond must pay to match the muni
+- Keeps the most: Corporate, $390 a year on $10,000, against $350 from the muni
+- In words: At a 22% tax rate the 5.0% corporate still keeps more than the 3.5% muni. The muni only wins once her tax rate is above 30.0%.
+
+Setting: "32%" chosen
+- Municipal bond yield, tax-free: 3.5%
+- Her federal marginal tax rate: 32%
+- Corporate bond: 3.40%
+- Treasury note: 3.06%
+- Municipal bond: 3.50%
+- Muni tax-equivalent yield: 5.15%, What a taxable bond must pay to match the muni
+- Keeps the most: Municipal, $350 a year on $10,000, against $340 from the corporate
+- In words: At a 32% tax rate the 3.5% muni keeps more than the 5.0% corporate. A taxable bond would have to pay 5.15% to match it.
+
+Setting: "35%" chosen
+- Municipal bond yield, tax-free: 3.5%
+- Her federal marginal tax rate: 35%
+- Corporate bond: 3.25%
+- Treasury note: 2.93%
+- Municipal bond: 3.50%
+- Muni tax-equivalent yield: 5.38%, What a taxable bond must pay to match the muni
+- Keeps the most: Municipal, $350 a year on $10,000, against $325 from the corporate
+- In words: At a 35% tax rate the 3.5% muni keeps more than the 5.0% corporate. A taxable bond would have to pay 5.38% to match it.
+
+Setting: "37%" chosen
+- Municipal bond yield, tax-free: 3.5%
+- Her federal marginal tax rate: 37%
+- Corporate bond: 3.15%
+- Treasury note: 2.83%
+- Municipal bond: 3.50%
+- Muni tax-equivalent yield: 5.56%, What a taxable bond must pay to match the muni
+- Keeps the most: Municipal, $350 a year on $10,000, against $315 from the corporate
+- In words: At a 37% tax rate the 3.5% muni keeps more than the 5.0% corporate. A taxable bond would have to pay 5.56% to match it.
+
+## Numbers behind the lab
+The made-up figures the lab is built on, as named in the lesson's code.
+- BRACKETS: [10,12,22,24,32,35,37]. Federal marginal income tax rates for 2026, in percent
+- CORP: 5. Illustrative yields for the two taxable bonds in the lab, in percent
+- TSY: 4.5. Illustrative yields for the two taxable bonds in the lab, in percent
+
+## Words to own (glossary)
+- Full faith and credit: A government's pledge to use its power to tax and borrow to repay a debt.
+- Treasury bill: A US government loan of one year or less that pays no coupon and is bought below par.
+- Treasury note: A US government loan of 2 to 10 years that pays interest every six months.
+- Treasury bond: A US government loan of more than 10 years, up to 30, that pays interest every six months.
+- TIPS: A Treasury security whose principal rises and falls with inflation.
+- Agency security: A bond issued by a federal agency or a government-sponsored company.
+- Pass-through certificate: A share of a pool of home loans that passes the monthly interest and principal payments on to investors.
+- Prepayment risk: The risk that homeowners repay their loans early, usually when rates fall, and return the investor's money sooner than planned.
+- General obligation bond: A municipal bond backed by the issuer's full faith, credit and taxing power.
+- Revenue bond: A municipal bond repaid only from the money a project earns, such as tolls or fees.
+- Secured bond: A corporate bond backed by specific property the company owns.
+- Debenture: A corporate bond backed only by the company's promise to pay.
+- Investment grade: A rating of BBB or Baa and above, which marks a bond as lower in credit risk.
+- Tax-equivalent yield: The taxable yield that leaves the same amount after tax as a tax-free municipal yield.
+
+## Check yourself (the six questions, with the answer key)
+
+Q1. Which of these is backed by the full faith and credit of the US government?
+Topic: Ginnie Mae guarantee
+A. A Fannie Mae bond
+B. A Ginnie Mae pass-through certificate
+C. A Freddie Mac bond
+D. A corporate bond rated AAA
+Answer: B. A Ginnie Mae pass-through certificate
+Why: Ginnie Mae is part of the government, so its securities carry the direct US guarantee. Fannie Mae and Freddie Mac are government-sponsored companies and do not.
+
+Q2. A client with a 32% federal tax rate is offered a municipal bond that yields 3.4%. What taxable yield would leave her the same amount?
+Topic: tax-equivalent yield
+A. 2.3%
+B. 3.4%
+C. 4.5%
+D. 5.0%
+Answer: D. 5.0%
+Why: Divide the muni yield by 100% minus the tax rate: 3.4% divided by 0.68 is 5.0%.
+
+Q3. How is the interest on a Treasury note taxed?
+Topic: Treasury interest taxes
+A. It is free of all income tax
+B. Taxed by the federal government, exempt from state and local tax
+C. Exempt from federal tax, taxed by the state
+D. Taxed by the federal government and by the state
+Answer: B. Taxed by the federal government, exempt from state and local tax
+Why: Treasury interest is taxed federally, but states and cities may not tax it.
+
+Q4. What backs a general obligation bond?
+Topic: general obligation bonds
+A. The tolls or fees from one project
+B. A pool of home loans
+C. The issuer's full faith, credit and taxing power
+D. A guarantee from the US Treasury
+Answer: C. The issuer's full faith, credit and taxing power
+Why: A GO is repaid from taxes. A bond repaid from the tolls or fees of one project is a revenue bond.
+
+Q5. Which bond is the least suitable to hold inside an IRA?
+Topic: munis in an IRA
+A. A corporate bond
+B. A Treasury note
+C. A Ginnie Mae pass-through certificate
+D. A municipal bond
+Answer: D. A municipal bond
+Why: An IRA already shelters interest from tax each year, so the muni's tax break is wasted and she is left with its lower yield.
+
+Q6. A corporate bond is rated BB by S&P. How is it classed?
+Topic: bond ratings
+A. Investment grade
+B. High yield, below investment grade
+C. In default
+D. The highest grade
+Answer: B. High yield, below investment grade
+Why: BBB is the lowest investment grade on the S&P scale. BB and below is high yield, also called speculative or junk.
+
+====================================================================================================
+
+SERIES 7 FOUNDATIONS - LESSON 5 OF 9: STOCKS IN DEPTH
+Plain-text copy of an interactive lesson, for a reader that cannot run the page.
+The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-5
+This file is generated from the lesson's source. It is a study aid, simplified on purpose.
+
+Big idea: Common stock is the owner's share: a vote, no promises and no ceiling. Preferred stock gives up the vote and the upside for a fixed dividend that is paid first, so it acts more like a bond than a stock.
+
+## Counting the shares
+
+A company's shares are counted three ways. Here is an example company.
+
+[Picture: An example company. Authorized shares: 1,000,000, the most it may ever sell. Issued shares: 600,000, sold to investors so far. Outstanding shares: 550,000, still held by investors. The 50,000 share gap between issued and outstanding is treasury stock.]
+
+Caption: Treasury stock is stock the company sold and later bought back. Issued minus treasury equals outstanding. Treasury shares get no vote and no dividend. These numbers are made up.
+
+## Common and preferred, side by side
+
+Both are ownership, but they make very different deals.
+
+[Picture: A table comparing common and preferred stock. Vote: common votes and elects the board, preferred usually has no vote. Dividend: common varies and can be skipped, preferred is fixed and paid before common. If the company fails: common is paid last, preferred is paid ahead of common but behind all lenders. Price follows: company profits for common, interest rates for preferred.]
+
+Caption: A preferred dividend is stated as a percentage of par, which is often $100. A 6% preferred with $100 par pays $6 a share each year, in good years and great ones alike.
+
+### Kinds of preferred
+
+- Cumulative: skipped dividends pile up, and all of them must be paid before common gets anything.
+- Convertible: the holder can swap each share for a set number of common shares. With $100 par and a $25 conversion price, that is 4 common shares.
+- Callable: the company can buy the shares back at a set price. It tends to do so after rates fall, so callable preferred pays a higher dividend to make up for it.
+- Participating: the holder can receive an extra dividend in a very good year.
+
+## What happens after a skipped dividend
+
+A company with preferred stock has had some lean years. Choose the kind of preferred, the number of years skipped and the cash the board pays out this year.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+- Given: Preferred stock 10,000 shares 6% dividend on $100 par
+- Given: Preferred dividend $60,000 each year
+
+This company and its numbers are made up for the example.
+
+Choice: Kind of preferred
+- Option: Cumulative
+- Option: Non-cumulative
+Choice: Years of dividends skipped before this one
+- Option: None
+- Option: 1 year
+- Option: 2 years
+- Option: 3 years
+Slider: Dividends the board pays this year (from 0 to 400,000, starts at 100,000)
+
+### Who gets the cash
+
+### What to notice
+
+- A skipped preferred dividend is not a default. A skipped bond interest payment is.
+- Cumulative preferred must be caught up in full before common gets a cent.
+- Preferred prices fall when interest rates rise, the same way bond prices do.
+- Stockholders elect the board. The board decides whether to pay a dividend. Stockholders never vote on dividends.
+
+## How the vote is counted
+
+One share gives one vote for each open seat on the board. An investor owns 100 shares and three seats are open. There are two ways to count her votes.
+
+[Picture: An investor with 100 shares votes for three board seats. Under statutory voting she can give at most 100 votes to each seat. Under cumulative voting she has 300 votes in total and can place them anywhere, including all 300 on one seat.]
+
+Caption: Both methods give her 300 votes in total. Cumulative voting lets her stack them on one candidate, which gives small stockholders a better chance of winning a seat.
+
+## The four dividend dates
+
+A cash dividend has four dates. The one that matters to a buyer is the ex-dividend date: the first day the stock trades without the dividend.
+
+[Picture: A timeline of a cash dividend. First the declaration date, when the board announces the dividend. Then the ex-dividend date and the record date, which fall on the same day. To get the dividend, buy by the business day before. Last, the payable date, when the cash goes out.]
+
+Caption: A stock trade settles one business day after it is made. Buy the day before the record date and she is an owner on the record date. Buy on the ex-dividend date or later and the seller keeps the dividend.
+
+- The board sets the declaration, record and payable dates. The ex-dividend date is set by market rules, not by the company.
+- For a normal cash dividend, the ex-dividend date is the record date itself when that is a business day. Older study material puts it one business day earlier, from when trades took two days to settle.
+- On the ex-dividend date the stock usually opens lower by about the amount of the dividend.
+- Cash dividends are taxed in the year they are paid. Qualified dividends, which cover most dividends from US companies held long enough, are taxed at the lower capital gains rates.
+
+## Rights and warrants
+
+Both let the holder buy new stock from the company at a set price. They differ in who gets them, how long they last and where the price is set.
+
+[Picture: Rights go to current stockholders, last a few weeks, and have a price below the market price. Warrants come attached to a new bond or preferred stock, last for years, and have a price above the market price when issued.]
+
+Caption: The price for a warrant is above the market price on the day it is issued. It only becomes worth using if the stock climbs past it.
+
+- When a company sells more shares, each current stockholder's slice gets smaller. A preemptive right lets her buy enough new shares to keep the same slice.
+- A warrant is a sweetener. Adding it to a new bond or preferred stock lets the company pay a lower rate.
+- Neither one votes or receives dividends. Both can be sold to another investor.
+
+## Matching the stock to the client
+
+The right kind of stock depends on whether she wants growth, income or some of each.
+
+- Client: Wants growth, has many years. What fits: Common stock. Why: She can live with big price swings in exchange for the chance of a much higher return.
+- Client: Wants steady income. What fits: Preferred stock. Why: She accepts little growth, and a price that falls when interest rates rise, for a fixed dividend.
+- Client: Wants income now and some growth. What fits: Convertible preferred. Why: She takes a lower dividend in exchange for the choice to swap into common stock if it climbs.
+
+## In your STC course
+
+This lesson supports Chapter 4 (Equity Securities).
+
+Tracker topics: Equity securities.
+
+Not covered here: stock splits, American depositary receipts (ADRs) and restricted stock. Chapter 4 teaches them.
+
+Next: Lesson 6, Packaged products
+
+## Worked examples from the lab
+What the page shows at particular settings, worked out by the lesson's own math.
+
+Setting: The starting setting
+- Dividends the board pays this year: $100,000
+- Kind of preferred: Cumulative
+- Years of dividends skipped before this one: 2 years
+- Preferred stockholders: $100,000
+- Common stockholders: $0
+- Preferred comes first for: $180,000, This year's $60,000 plus $120,000 from 2 skipped years
+- Still owed to preferred: $80,000, Carried forward to next year
+- In words: Preferred comes first for $180,000, so all $100,000 goes to preferred and common gets nothing. The other $80,000 carries forward.
+
+Setting: "Dividends the board pays this year" at its lowest
+- Dividends the board pays this year: $0
+- Kind of preferred: Cumulative
+- Years of dividends skipped before this one: 2 years
+- Preferred stockholders: $0
+- Common stockholders: $0
+- Preferred comes first for: $180,000, This year's $60,000 plus $120,000 from 2 skipped years
+- Still owed to preferred: $180,000, Carried forward to next year
+- In words: The board pays nothing. This is not a default, but the full $180,000 carries forward and stays ahead of common.
+
+Setting: "Dividends the board pays this year" at its highest
+- Dividends the board pays this year: $400,000
+- Kind of preferred: Cumulative
+- Years of dividends skipped before this one: 2 years
+- Preferred stockholders: $180,000
+- Common stockholders: $220,000
+- Preferred comes first for: $180,000, This year's $60,000 plus $120,000 from 2 skipped years
+- Still owed to preferred: $0, Preferred is paid in full
+- In words: Preferred is caught up in full: $180,000, counting 2 skipped years. Common gets the remaining $220,000.
+
+Setting: "Non-cumulative" chosen
+- Dividends the board pays this year: $100,000
+- Kind of preferred: Non-cumulative
+- Years of dividends skipped before this one: 2 years
+- Preferred stockholders: $60,000
+- Common stockholders: $40,000
+- Preferred comes first for: $60,000, This year's dividend only. The skipped years are not owed.
+- Preferred goes without: $0, Preferred is paid in full
+- In words: The 2 skipped years are gone. Preferred gets only this year's $60,000. Common gets the remaining $40,000.
+
+Setting: "None" chosen
+- Dividends the board pays this year: $100,000
+- Kind of preferred: Cumulative
+- Years of dividends skipped before this one: None
+- Preferred stockholders: $60,000
+- Common stockholders: $40,000
+- Preferred comes first for: $60,000, This year's dividend only
+- Still owed to preferred: $0, Preferred is paid in full
+- In words: No dividends were skipped. Preferred gets its $60,000 first. Common gets the remaining $40,000.
+
+Setting: "1 year" chosen
+- Dividends the board pays this year: $100,000
+- Kind of preferred: Cumulative
+- Years of dividends skipped before this one: 1 year
+- Preferred stockholders: $100,000
+- Common stockholders: $0
+- Preferred comes first for: $120,000, This year's $60,000 plus $60,000 from 1 skipped year
+- Still owed to preferred: $20,000, Carried forward to next year
+- In words: Preferred comes first for $120,000, so all $100,000 goes to preferred and common gets nothing. The other $20,000 carries forward.
+
+Setting: "3 years" chosen
+- Dividends the board pays this year: $100,000
+- Kind of preferred: Cumulative
+- Years of dividends skipped before this one: 3 years
+- Preferred stockholders: $100,000
+- Common stockholders: $0
+- Preferred comes first for: $240,000, This year's $60,000 plus $180,000 from 3 skipped years
+- Still owed to preferred: $140,000, Carried forward to next year
+- In words: Preferred comes first for $240,000, so all $100,000 goes to preferred and common gets nothing. The other $140,000 carries forward.
+
+## Numbers behind the lab
+The made-up figures the lab is built on, as named in the lesson's code.
+- SHARES: 10000. The made-up preferred stock in the lab: 10,000 shares, $100 par, 6% dividend
+- PAR: 100. The made-up preferred stock in the lab: 10,000 shares, $100 par, 6% dividend
+- RATE: 6. The made-up preferred stock in the lab: 10,000 shares, $100 par, 6% dividend
+
+## Words to own (glossary)
+- Authorized shares: The most shares a company is allowed to sell.
+- Issued shares: Shares the company has sold to investors at some point.
+- Outstanding shares: Issued shares that investors still hold: issued minus treasury stock.
+- Treasury stock: Shares the company sold and later bought back, which get no vote and no dividend.
+- Cumulative preferred: Preferred stock whose skipped dividends must all be paid before common gets any dividend.
+- Convertible preferred: Preferred stock the holder can swap for a set number of common shares.
+- Callable preferred: Preferred stock the company can buy back at a set price.
+- Statutory voting: A voting method that limits a holder to one vote per share for each open seat.
+- Cumulative voting: A voting method that lets a holder place all of her votes on one candidate or spread them out.
+- Ex-dividend date: The first day a stock trades without its coming dividend.
+- Record date: The day a company checks its list of owners to see who gets the dividend.
+- Preemptive right: A current stockholder's right to buy new shares first and keep the same slice of the company.
+- Right: A short-term chance for current stockholders to buy new shares below the market price.
+- Warrant: A long-term chance to buy stock from the company at a price set above the market price when issued.
+
+## Check yourself (the six questions, with the answer key)
+
+Q1. A company is authorized to sell 1,000,000 shares. It has issued 600,000 and bought back 50,000. How many shares are outstanding?
+Topic: outstanding shares
+A. 50,000
+B. 550,000
+C. 600,000
+D. 950,000
+Answer: B. 550,000
+Why: Outstanding is issued minus treasury stock: 600,000 minus 50,000 is 550,000. The authorized number does not matter here.
+
+Q2. A 6% cumulative preferred stock with $100 par has skipped its dividend for two years. How much per share must it pay this year before common gets any dividend?
+Topic: cumulative preferred
+A. $6
+B. $12
+C. $18
+D. $24
+Answer: C. $18
+Why: It owes $6 for each of the two skipped years plus $6 for this year, which is $18.
+
+Q3. An investor owns 100 shares and three board seats are open. Under cumulative voting, what is the most she can give one candidate?
+Topic: cumulative voting
+A. 33 votes
+B. 100 votes
+C. 300 votes
+D. 900 votes
+Answer: C. 300 votes
+Why: She has 100 shares times three seats, or 300 votes, and cumulative voting lets her put all of them on one candidate.
+
+Q4. A cash dividend has a record date of Thursday. Every day that week is a business day. What is the last day to buy the stock in a regular trade and still get the dividend?
+Topic: ex-dividend date
+A. Tuesday
+B. Wednesday
+C. Thursday
+D. Friday
+Answer: B. Wednesday
+Why: The ex-dividend date is the record date, Thursday. A trade settles one business day later, so she must buy by Wednesday to be an owner on Thursday.
+
+Q5. Which statement about rights and warrants is true?
+Topic: rights and warrants
+A. Rights last for years and warrants last a few weeks
+B. Both pay dividends until they are used
+C. Rights are short-term with a price below the market, and warrants are long-term with a price above it
+D. Rights go to bond buyers and warrants go to current stockholders
+Answer: C. Rights are short-term with a price below the market, and warrants are long-term with a price above it
+Why: Rights give current stockholders a few weeks to buy below the market price. Warrants last for years and start with a price above the market.
+
+Q6. Interest rates rise. What most likely happens to the price of a preferred stock?
+Topic: preferred and interest rates
+A. It rises
+B. It falls
+C. It does not change
+D. It returns to par
+Answer: B. It falls
+Why: A preferred dividend is fixed, like a bond's interest. When new investments pay more, the old fixed payment is worth less, so the price falls.
+
+====================================================================================================
+
+SERIES 7 FOUNDATIONS - LESSON 6 OF 9: PACKAGED PRODUCTS
+Plain-text copy of an interactive lesson, for a reader that cannot run the page.
+The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-6
+This file is generated from the lesson's source. It is a study aid, simplified on purpose.
+
+Big idea: A packaged product pools many investors' money into one portfolio that a professional runs. Mutual funds, exchange-traded funds and variable annuities differ in how you buy them, what they cost and how they are taxed, and every cost comes straight out of the return.
+
+## What a fund is
+
+One investor with a small amount cannot buy hundreds of stocks. A fund lets many investors do it together.
+
+[Picture: Three investors each put money into one fund. The fund is one shared pool, and it holds many different stocks and bonds.]
+
+Caption: Each investor owns shares of the pool, not the stocks and bonds inside it. Net asset value, or NAV, is what one share of the pool is worth: everything the fund holds, minus what it owes, divided by the number of shares.
+
+## Three ways a fund trades
+
+Funds look alike on the inside. The difference is who you buy from and what price you get.
+
+[Picture: A table of three kinds of fund. A mutual fund, also called an open-end fund, is bought from the fund itself at net asset value plus any sales charge, and is priced once a day. A closed-end fund is bought on an exchange at a market price that can move away from net asset value, and is priced all day. An exchange-traded fund is bought on an exchange at a market price close to net asset value, and is priced all day.]
+
+Caption: ETF stands for exchange-traded fund. On an exchange she buys from another investor at whatever price the market sets. A closed-end fund's price can sit well above or below its NAV.
+
+- A mutual fund makes new shares when she buys and takes them back when she sells. Taking them back is called redeeming.
+- Her mutual fund order gets the next NAV worked out after it arrives, which happens after the market closes. This is forward pricing. Nobody can buy at an earlier price.
+- A closed-end fund sells a set number of shares once. After that, the shares trade between investors.
+- Most ETFs follow an index and have low yearly fees. An ETF can be bought on margin and sold short. A mutual fund cannot.
+- A unit investment trust, or UIT, buys a fixed set of holdings and keeps it until a set end date.
+
+## When you pay
+
+A mutual fund can charge in three places: when she buys, every year she holds, and when she sells. Share classes mix those differently.
+
+[Picture: Three mutual fund share classes over time. Class A has a sales charge up front and then low yearly fees. Class B has no charge up front, higher yearly fees, and a charge for selling early that shrinks to zero. Class C has no charge up front and higher yearly fees for as long as she holds.]
+
+Caption: Time runs left to right, and a thicker band means higher yearly fees. Class A tends to suit a large amount held for many years. Class C tends to suit a short stay.
+
+- The expense ratio is the fund's yearly costs as a percentage of its assets. It is taken out of the fund before she sees her return.
+- A 12b-1 fee is the part of the expense ratio that pays for selling the fund. It is capped at 0.75% a year, plus up to 0.25% for service.
+- The most a fund may take as a sales charge is 8.5% of the price paid.
+- A fund can call itself no-load only if it has no sales charge and its 12b-1 and service fees total 0.25% or less.
+
+## The sales charge and the breakpoint
+
+A client is buying Class A shares. The more she invests, the lower the sales charge. Each step down is called a breakpoint.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+- Given: Fund NAV $19.00 per share
+- Given: Sales charge 5% to 1% by size of purchase
+
+This fund and its breakpoint schedule are made up for the example. Every fund sets its own.
+
+- Option: $10,000
+- Option: $48,000
+- Option: $50,000
+- Option: $250,000
+Slider: Amount she invests (from 5,000 to 300,000, starts at 48,000)
+
+### The fund's breakpoint schedule
+
+### What to notice
+
+- The sales charge is a percentage of the price she pays, not of the NAV. The price she pays is called the public offering price, or POP.
+- A bigger purchase earns a lower sales charge, and the client must be told about it.
+- A letter of intent lets her reach a breakpoint with purchases spread over 13 months.
+- Selling an amount just under a breakpoint to earn the bigger sales charge is a violation called a breakpoint sale.
+
+## A variable annuity has two phases
+
+An annuity is a contract with an insurance company. She pays in now, and it pays her an income later, often for the rest of her life.
+
+[Picture: An annuity has two phases. In the accumulation phase, during the working years, she pays in and the money grows tax-deferred. In the payout phase, in retirement, it pays her income for life. Below, two kinds are compared. With a fixed annuity the insurer takes the investment risk, the rate is guaranteed and the money sits in the insurer's general account. With a variable annuity the investor takes the risk, the value moves with markets and the money sits in a separate account.]
+
+Caption: Tax-deferred means no tax is due on the growth until money comes out. In a variable annuity her money goes into fund-like choices held in a separate account, apart from the insurance company's own money.
+
+- Because the investor takes the risk, a variable annuity is a security as well as an insurance product. It is sold with a prospectus, by someone licensed for both.
+- When earnings come out, they are taxed as ordinary income, not at the lower capital gains rates.
+- Earnings taken out before age 59 1/2 usually also owe a 10% federal tax penalty.
+- Leaving in the early years usually costs a surrender charge, which typically fades away over six to eight years.
+- An IRA is already tax-deferred, so a variable annuity inside one adds no tax benefit.
+
+## Matching the package to the client
+
+The right package depends on how long she will hold it, how much cost matters and what she needs it to do.
+
+- Client: Invests for many years. What fits: Mutual fund, Class A. Why: She wants a diversified, managed portfolio. A long holding period spreads the up-front charge thin, and larger amounts earn breakpoints.
+- Client: Watches every cost. What fits: ETF. Why: She wants low yearly fees and the freedom to buy or sell at any time during the day.
+- Client: Has filled her retirement plans. What fits: Variable annuity. Why: She has many years before she needs the money and wants income for life. It does not fit someone who may need the money soon.
+
+## In your STC course
+
+This lesson supports Chapter 9 (Investment Companies) and Chapter 10 (Variable Products).
+
+Tracker topics: Mutual funds, ETFs and other investment companies; Variable annuities and insurance products.
+
+Not covered here: the assumed interest rate, the ways an annuity can pay out, and variable life insurance. Chapter 10 teaches them.
+
+Next: Lesson 7, Options
+
+## Worked examples from the lab
+What the page shows at particular settings, worked out by the lesson's own math.
+
+Setting: The starting setting
+- Amount she invests: $48,000
+- Chosen: $48,000
+- Sales charge: 4%, $1,920 of her $48,000
+- Price per share: $19.79, NAV of $19.00 plus the sales charge
+- Put to work: $46,080, What is left to buy shares
+- Shares bought: 2,425, Amount divided by price
+- In words: At $48,000 she pays 4% and gets 2,425 shares. Just $2,000 more reaches the $50,000 breakpoint, where the charge drops to 3% and she would get 2,553 shares. She must be told.
+
+Setting: "Amount she invests" at its lowest
+- Amount she invests: $5,000
+- Sales charge: 5%, $250 of her $5,000
+- Price per share: $20.00, NAV of $19.00 plus the sales charge
+- Put to work: $4,750, What is left to buy shares
+- Shares bought: 250, Amount divided by price
+- In words: At $5,000 she pays 5%: $250 goes to the sales charge and the rest buys 250 shares. The next breakpoint is $25,000, where the charge drops to 4%.
+
+Setting: "Amount she invests" at its highest
+- Amount she invests: $300,000
+- Sales charge: 1%, $3,000 of her $300,000
+- Price per share: $19.19, NAV of $19.00 plus the sales charge
+- Put to work: $297,000, What is left to buy shares
+- Shares bought: 15,632, Amount divided by price
+- In words: At $300,000 she pays 1%, the lowest rate on this schedule. Of her money, $3,000 goes to the sales charge and the rest buys 15,632 shares.
+
+Setting: "$10,000" chosen
+- Amount she invests: $10,000
+- Chosen: $10,000
+- Sales charge: 5%, $500 of her $10,000
+- Price per share: $20.00, NAV of $19.00 plus the sales charge
+- Put to work: $9,500, What is left to buy shares
+- Shares bought: 500, Amount divided by price
+- In words: At $10,000 she pays 5%: $500 goes to the sales charge and the rest buys 500 shares. The next breakpoint is $25,000, where the charge drops to 4%.
+
+Setting: "$50,000" chosen
+- Amount she invests: $50,000
+- Chosen: $50,000
+- Sales charge: 3%, $1,500 of her $50,000
+- Price per share: $19.59, NAV of $19.00 plus the sales charge
+- Put to work: $48,500, What is left to buy shares
+- Shares bought: 2,553, Amount divided by price
+- In words: At $50,000 she pays 3%: $1,500 goes to the sales charge and the rest buys 2,553 shares. The next breakpoint is $100,000, where the charge drops to 2%.
+
+Setting: "$250,000" chosen
+- Amount she invests: $250,000
+- Chosen: $250,000
+- Sales charge: 1%, $2,500 of her $250,000
+- Price per share: $19.19, NAV of $19.00 plus the sales charge
+- Put to work: $247,500, What is left to buy shares
+- Shares bought: 13,026, Amount divided by price
+- In words: At $250,000 she pays 1%, the lowest rate on this schedule. Of her money, $2,500 goes to the sales charge and the rest buys 13,026 shares.
+
+## Numbers behind the lab
+The made-up figures the lab is built on, as named in the lesson's code.
+- NAV: 19. The made-up Class A fund in the lab: net asset value per share, in dollars
+- SCHEDULE: [[0,5],[25000,4],[50000,3],[100000,2],[250000,1]]. Its made-up breakpoint schedule: [smallest amount for the step, sales charge in percent]
+
+## Words to own (glossary)
+- Net asset value (NAV): What one share of a fund is worth: its holdings minus what it owes, divided by its shares.
+- Public offering price (POP): What a buyer pays for a mutual fund share: the NAV plus any sales charge.
+- Sales charge: A fee for buying or selling a fund, also called a load, that pays the firm and person who sold it.
+- Breakpoint: A purchase size at which a fund's sales charge steps down.
+- Letter of intent: A promise to invest enough over 13 months to reach a breakpoint, which earns the lower charge from the first purchase.
+- Expense ratio: A fund's yearly costs as a percentage of its assets.
+- 12b-1 fee: A yearly fee inside the expense ratio that pays for selling and marketing the fund.
+- Forward pricing: The rule that a mutual fund order gets the next NAV calculated after the order arrives.
+- Closed-end fund: A fund that sells a set number of shares once, which then trade on an exchange at a market price.
+- Exchange-traded fund (ETF): A fund whose shares trade on an exchange all day, usually built to follow an index.
+- Variable annuity: An insurance contract whose value and payments rise and fall with investments the owner chooses.
+- Separate account: The pool that holds variable annuity investments apart from the insurance company's own money.
+- Accumulation phase: The years when the owner pays into an annuity and it grows tax-deferred.
+- Surrender charge: A fee for taking money out of an annuity in its early years.
+
+## Check yourself (the six questions, with the answer key)
+
+Q1. A mutual fund has a NAV of $19.00 and a sales charge of 5%. What is its public offering price?
+Topic: public offering price
+A. $18.05
+B. $19.95
+C. $20.00
+D. $20.95
+Answer: C. $20.00
+Why: Divide the NAV by 100% minus the sales charge: $19.00 divided by 0.95 is $20.00. The $1.00 charge is 5% of the $20.00 price.
+
+Q2. A client enters an order to buy a mutual fund at 11 a.m. What price does she pay?
+Topic: forward pricing
+A. The NAV from the previous close
+B. The fund's market price at 11 a.m.
+C. The next NAV calculated after her order, plus any sales charge
+D. The lowest NAV of that day
+Answer: C. The next NAV calculated after her order, plus any sales charge
+Why: This is forward pricing. A mutual fund works out its NAV once a day after the market closes, and every order that day gets that price.
+
+Q3. Which of these can trade at a price well below its net asset value?
+Topic: closed-end funds
+A. A mutual fund bought from the fund
+B. A closed-end fund
+C. A mutual fund redeemed with the fund
+D. A fixed annuity
+Answer: B. A closed-end fund
+Why: A closed-end fund trades between investors on an exchange, so its price is whatever buyers will pay. Mutual fund shares are bought and redeemed at NAV.
+
+Q4. A client wants to put $48,000 into a fund that has a breakpoint at $50,000. What should her representative do?
+Topic: breakpoint sales
+A. Enter the order for $48,000 without comment
+B. Tell her about the breakpoint and the letter of intent
+C. Split the money between two fund companies
+D. Suggest she invest a little less
+Answer: B. Tell her about the breakpoint and the letter of intent
+Why: She is close to a lower sales charge and must be told. Keeping quiet to earn the bigger charge is a breakpoint sale, which is a violation.
+
+Q5. In a variable annuity, who bears the investment risk?
+Topic: variable annuity risk
+A. The insurance company
+B. The investor
+C. The fund manager
+D. The federal government
+Answer: B. The investor
+Why: Her money sits in a separate account and its value moves with the investments she picked. In a fixed annuity, the insurance company takes the risk.
+
+Q6. A 50-year-old takes earnings out of a variable annuity she bought with after-tax money. How are those earnings taxed?
+Topic: annuity withdrawal taxes
+A. They are tax-free, because she paid in after-tax money
+B. As a capital gain
+C. As ordinary income, plus a 10% penalty
+D. As ordinary income, with no penalty
+Answer: C. As ordinary income, plus a 10% penalty
+Why: Annuity earnings are taxed as ordinary income when they come out, and before age 59 1/2 they usually owe a 10% federal penalty as well.
+
+====================================================================================================
+
+SERIES 7 FOUNDATIONS - LESSON 7 OF 9: OPTIONS
+Plain-text copy of an interactive lesson, for a reader that cannot run the page.
+The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-7
+This file is generated from the lesson's source. It is a study aid, simplified on purpose.
+
+Big idea: An option is a contract about a stock, not the stock itself. The buyer pays a price, called the premium, for a right and can lose only that. The seller is paid the premium and takes on an obligation, and that is where the large losses are.
+
+## The four corners
+
+There are two kinds of option, a call and a put, and each one has a buyer and a seller. Everything else in options is built from these four positions.
+
+[Picture: Four option positions. Buy a call: the right to buy, wants the stock up, pays the premium. Buy a put: the right to sell, wants the stock down, pays the premium. Sell a call: must sell if assigned, wants the stock flat or down, keeps the premium. Sell a put: must buy if assigned, wants the stock flat or up, keeps the premium.]
+
+Caption: The top row holds the buyers, who have rights. The bottom row holds the sellers, who have obligations. A buyer is also called a holder, and a seller is also called a writer. Being assigned means a buyer has used the option and the seller must now do her part.
+
+## Reading a contract
+
+An option is written as one short line. Each piece answers a question.
+
+[Picture: The option 1 ABC Jan 50 call at 3, read piece by piece. 1 means one contract, which covers 100 shares. ABC is the stock. Jan means it expires in January. 50 is the strike price. Call means the right to buy. At 3 means the premium is 3 dollars a share.]
+
+Caption: The strike price is the price at which the stock changes hands if the option is used. The premium is quoted per share and one contract covers 100 shares, so this call costs $300.
+
+- Using an option is called exercising it. The holder of a stock option can exercise on any business day up to expiration.
+- Monthly options expire on the third Friday of the month. After that the option no longer exists.
+- The Options Clearing Corporation issues every listed option and stands behind it, so a buyer does not depend on one seller keeping her word.
+
+## In the money and out of the money
+
+An option is in the money when using it right now would be worth something. Calls and puts are opposites.
+
+[Picture: A price line with a strike price of 50 in the middle. A 50 call is out of the money when the stock is below 50 and in the money when the stock is above 50. A 50 put is the reverse: in the money when the stock is below 50 and out of the money when it is above 50.]
+
+Caption: A call is in the money when the stock is above the strike price: the right to buy at 50 is worth something when the stock costs more. A put is in the money when the stock is below it. When the stock is exactly at the strike price, the option is at the money.
+
+- Intrinsic value is how far an option is in the money. It is never less than zero.
+- Time value is the rest of the premium. Buyers pay it for the chance that the stock moves their way before expiration.
+- Premium equals intrinsic value plus time value. With the stock at 57, a 50 call priced at 9 has 7 of intrinsic value and 2 of time value.
+- Time value shrinks as expiration gets closer and is gone on the last day.
+
+## Profit and loss at expiration
+
+Pick one of the four positions, then drag the stock price to where it ends up on the last day.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+- Given: The option ABC 50 call or put, one contract
+- Given: Premium $3 a share $300 for the contract
+
+This option and its premium are made up for the example.
+
+- Option: Buy a call
+- Option: Sell a call
+- Option: Buy a put
+- Option: Sell a put
+Slider: Stock price at expiration (from 30 to 70, starts at 58)
+
+### What to notice
+
+- A buyer's loss stops at the premium, whatever the stock does.
+- A seller's gain stops at the premium. The seller of a call who does not own the stock has no limit on her loss.
+- For breakeven, think "call up, put down": add the premium to a call's strike price, and subtract it from a put's.
+- Buyer and seller are mirror images. Every dollar one makes, the other loses.
+
+## Options with stock she already owns
+
+Options are not only for betting on a price. Two common uses start with stock already in the account.
+
+[Picture: Two ways to use an option with stock she owns. A protective put: own the stock and buy a put, which sets a floor under her losses and costs the premium. A covered call: own the stock and sell a call, which brings in the premium and caps her gain at the strike price.]
+
+Caption: A protective put works like insurance: she pays a premium, and if the stock falls she can still sell at the strike price. A covered call trades away gains above the strike price in exchange for income today.
+
+- A call is covered when the seller owns the shares she may have to deliver. Without the shares it is uncovered, also called naked.
+- A covered call gives only a little protection. If the stock falls, the premium is all that softens the loss.
+
+## Matching the option to the client
+
+The right position depends on what she expects and how much she can afford to lose.
+
+- Client: Expects the stock to rise. What fits: Buy a call. Why: She wants to risk a small, known amount. If she is wrong, she loses the premium and nothing more.
+- Client: Has a large gain and fears a drop. What fits: Buy a put on stock she owns. Why: She wants a floor under the price without selling her shares.
+- Client: Expects the stock to stay flat. What fits: Sell a call on stock she owns. Why: She wants extra income and accepts giving up gains above the strike price.
+
+## In your STC course
+
+This lesson supports Chapter 12 (Options).
+
+Tracker topics: Options.
+
+Not covered here: spreads, straddles and other two-option positions, index options, opening an options account, margin and taxes. Chapter 12 teaches them.
+
+Next: Lesson 8, The economy
+
+## Worked examples from the lab
+What the page shows at particular settings, worked out by the lesson's own math.
+
+Setting: The starting setting
+- Stock price at expiration: $58
+- Chosen: Buy a call
+- Profit or loss: +$500, A profit
+- Option is worth: $800, Intrinsic value of the contract
+- Most she can make: No limit, The stock has no ceiling
+- Most she can lose: $300, The premium she paid
+- Picture: Buying the 50 call: profit and loss at expiration for stock prices from 30 to 70 dollars. With the stock at 58 dollars the result is a profit of $500. Breakeven is 53 dollars.
+- In words: The right to buy at $50 a stock worth $58 is worth $800. After the $300 premium she is ahead $500.
+
+Setting: "Stock price at expiration" at its lowest
+- Stock price at expiration: $30
+- Chosen: Buy a call
+- Profit or loss: -$300, A loss
+- Option is worth: $0, Intrinsic value of the contract
+- Most she can make: No limit, The stock has no ceiling
+- Most she can lose: $300, The premium she paid
+- Picture: Buying the 50 call: profit and loss at expiration for stock prices from 30 to 70 dollars. With the stock at 30 dollars the result is a loss of $300. Breakeven is 53 dollars.
+- In words: The stock ended at $30, so the right to buy at $50 is worth nothing and she lets it expire. She loses the $300 she paid, and no more.
+
+Setting: "Stock price at expiration" at its highest
+- Stock price at expiration: $70
+- Chosen: Buy a call
+- Profit or loss: +$1,700, A profit
+- Option is worth: $2,000, Intrinsic value of the contract
+- Most she can make: No limit, The stock has no ceiling
+- Most she can lose: $300, The premium she paid
+- Picture: Buying the 50 call: profit and loss at expiration for stock prices from 30 to 70 dollars. With the stock at 70 dollars the result is a profit of $1,700. Breakeven is 53 dollars.
+- In words: The right to buy at $50 a stock worth $70 is worth $2,000. After the $300 premium she is ahead $1,700.
+
+Setting: "Sell a call" chosen
+- Stock price at expiration: $58
+- Chosen: Sell a call
+- Profit or loss: -$500, A loss
+- Option is worth: $800, Intrinsic value of the contract
+- Most she can make: $300, The premium she was paid
+- Most she can lose: No limit, The stock has no ceiling
+- Picture: Selling the 50 call: profit and loss at expiration for stock prices from 30 to 70 dollars. With the stock at 58 dollars the result is a loss of $500. Breakeven is 53 dollars.
+- In words: She must sell at $50 a stock worth $58, which costs her $800. The $300 premium does not cover it, so she is down $500, and every dollar higher adds $100.
+
+Setting: "Buy a put" chosen
+- Stock price at expiration: $58
+- Chosen: Buy a put
+- Profit or loss: -$300, A loss
+- Option is worth: $0, Intrinsic value of the contract
+- Most she can make: $4,700, If the stock falls to zero
+- Most she can lose: $300, The premium she paid
+- Picture: Buying the 50 put: profit and loss at expiration for stock prices from 30 to 70 dollars. With the stock at 58 dollars the result is a loss of $300. Breakeven is 47 dollars.
+- In words: The stock ended at $58, so the right to sell at $50 is worth nothing and she lets it expire. She loses the $300 she paid, and no more.
+
+Setting: "Sell a put" chosen
+- Stock price at expiration: $58
+- Chosen: Sell a put
+- Profit or loss: +$300, A profit
+- Option is worth: $0, Intrinsic value of the contract
+- Most she can make: $300, The premium she was paid
+- Most she can lose: $4,700, If the stock falls to zero
+- Picture: Selling the 50 put: profit and loss at expiration for stock prices from 30 to 70 dollars. With the stock at 58 dollars the result is a profit of $300. Breakeven is 47 dollars.
+- In words: The stock ended at $58, so the put expires unused. She keeps the whole $300 premium, which is the most she can ever make.
+
+## Numbers behind the lab
+The made-up figures the lab is built on, as named in the lesson's code.
+- STRIKE: 50. The made-up option in the lab: strike price and premium in dollars per share, and shares per contract
+- PREMIUM: 3. The made-up option in the lab: strike price and premium in dollars per share, and shares per contract
+- SIZE: 100. The made-up option in the lab: strike price and premium in dollars per share, and shares per contract
+
+## Words to own (glossary)
+- Call: An option that gives its buyer the right to buy a stock at a set price.
+- Put: An option that gives its buyer the right to sell a stock at a set price.
+- Holder: The buyer of an option, who has a right and no obligation.
+- Writer: The seller of an option, who is paid the premium and takes on an obligation.
+- Premium: The price of an option, quoted per share and paid by the buyer to the seller.
+- Strike price: The set price at which the stock changes hands if the option is used. Also called the exercise price.
+- Expiration: The last day an option can be used.
+- Exercise: To use an option: the holder of a call buys the stock, and the holder of a put sells it.
+- In the money: Worth something if used now: the stock is above a call's strike price or below a put's.
+- Intrinsic value: The amount an option is in the money, which is never less than zero.
+- Time value: The part of the premium above intrinsic value, paid for the time left until expiration.
+- Breakeven: The stock price at which a position neither makes nor loses money.
+- Covered call: A call sold by someone who owns the shares she may have to deliver.
+- Protective put: A put bought on stock the buyer owns, to limit the loss if the price falls.
+
+## Check yourself (the six questions, with the answer key)
+
+Q1. Who is obligated to buy the stock if the option is exercised?
+Topic: who must buy
+A. The buyer of a call
+B. The seller of a call
+C. The buyer of a put
+D. The seller of a put
+Answer: D. The seller of a put
+Why: The buyer of a put has the right to sell, so the seller of that put must buy. Buyers have rights. Sellers have obligations.
+
+Q2. An investor buys 1 XYZ Jan 50 call at 3. What is her breakeven price at expiration?
+Topic: call breakeven
+A. 47
+B. 50
+C. 53
+D. 56
+Answer: C. 53
+Why: Call up: add the premium to the strike price. At 53 the call is worth 3, exactly what she paid.
+
+Q3. She buys 1 XYZ Jan 50 call at 3. What is the most she can lose?
+Topic: buyer maximum loss
+A. $3
+B. $300
+C. $5,000
+D. There is no limit
+Answer: B. $300
+Why: A buyer can lose only the premium. The premium is $3 a share and one contract covers 100 shares, so $300.
+
+Q4. A stock is trading at 46. A 50 put on it has a premium of 6. How does the premium split?
+Topic: intrinsic and time value
+A. 6 of intrinsic value and no time value
+B. 4 of intrinsic value and 2 of time value
+C. 2 of intrinsic value and 4 of time value
+D. No intrinsic value and 6 of time value
+Answer: B. 4 of intrinsic value and 2 of time value
+Why: The put is in the money by 4, because the right to sell at 50 beats the market price of 46. The other 2 is time value.
+
+Q5. Which position has no limit on its possible loss?
+Topic: unlimited loss
+A. Buying a call
+B. Buying a put
+C. Selling a put
+D. Selling a call without owning the stock
+Answer: D. Selling a call without owning the stock
+Why: The seller must deliver stock at the strike price, and a stock has no ceiling. A put seller's loss stops when the stock reaches zero.
+
+Q6. A client owns 100 shares with a large gain. She fears a drop but wants to keep the stock. Which fits best?
+Topic: protective put
+A. Sell a put
+B. Buy a put
+C. Sell a call
+D. Buy a call
+Answer: B. Buy a put
+Why: A put lets her sell at the strike price however far the stock falls. Selling a call would bring in only the premium as protection.
+
+====================================================================================================
+
+SERIES 7 FOUNDATIONS - LESSON 8 OF 9: THE ECONOMY
+Plain-text copy of an interactive lesson, for a reader that cannot run the page.
+The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-8
+This file is generated from the lesson's source. It is a study aid, simplified on purpose.
+
+Big idea: The economy moves in a cycle of growth and slowdown. The Federal Reserve leans against that cycle by pushing interest rates up or down, and those rates, along with inflation, move the price of every investment in this course.
+
+## The business cycle
+
+The economy does not grow in a straight line. It speeds up, tops out, shrinks and bottoms out, again and again.
+
+[Picture: The business cycle drawn as a wave. It starts at a trough, rises through an expansion while output grows, reaches a peak, falls through a contraction while output shrinks, and ends at the next trough.]
+
+Caption: Output is measured by gross domestic product, or GDP: the value of the final goods and services produced in the country. The exam's rule of thumb for a recession is two quarters in a row of falling GDP.
+
+## Three kinds of signal
+
+Economists watch numbers called indicators. Some change direction before the economy does, some with it, and some after.
+
+[Picture: Three groups of economic indicators. Leading indicators turn before the economy: stock prices, building permits, new orders and new jobless claims. Coincident indicators turn with the economy: payroll jobs, factory output and personal income. Lagging indicators turn after the economy: the prime rate, time spent unemployed, and inventory compared with sales.]
+
+Caption: Leading indicators are about plans and expectations, so they move first. Investors buy and sell on what they expect, which is why stock prices tend to turn before the economy does.
+
+## The Fed's levers
+
+The Federal Reserve, or the Fed, is the central bank of the United States. It cools an economy that is running too hot and boosts one that is too slow, mostly by moving interest rates.
+
+[Picture: What the Fed does. To cool the economy it sells Treasuries, raises the discount rate and raises its federal funds target, which makes money scarcer and pushes rates up. To boost the economy it buys Treasuries, lowers the discount rate and lowers its federal funds target, which makes money plentiful and pushes rates down.]
+
+Caption: Cooling the economy is called tightening, and boosting it is called easing. Buying and selling Treasuries is called open market operations. When the Fed sells, buyers pay with money that leaves the banking system. When it buys, money flows in.
+
+### Four rates to know
+
+- Federal funds rate: what banks charge each other for overnight loans. The Fed sets a target for it, and the banks' own lending sets the actual rate.
+- Discount rate: what the Fed charges banks that borrow from it. The Fed sets this one itself.
+- Prime rate: what banks charge their most creditworthy business customers. Banks set it, and it tends to follow the federal funds rate.
+- Broker call rate: what banks charge brokerage firms on the loans behind customers' margin accounts.
+
+### Two more things
+
+- The reserve requirement is the share of deposits a bank must keep on hand. Raising it tightens and lowering it eases. The Fed has kept it at zero since March 2020, but it is still taught as a lever.
+- What the Fed does is monetary policy. Fiscal policy is taxing and spending, and it belongs to Congress and the President.
+
+## Inflation takes its share
+
+Inflation is a general rise in prices. It quietly reduces what every dollar of interest can buy.
+
+[Picture: A bond yield of 5 percent, minus inflation of 3 percent, leaves a real return of 2 percent.]
+
+Caption: Real return is the return after inflation. A bond that yields 5% while prices rise 3% leaves its owner only 2% better off. These numbers are made up.
+
+- The consumer price index, or CPI, is the usual measure of inflation. It tracks the price of a basket of things households buy.
+- Inflation hurts most where payments are fixed for a long time, such as long-term bonds.
+- Deflation is a general fall in prices. It is rare and tends to come with a deep slump.
+- Stagflation is high inflation in a weak economy with high unemployment.
+
+## Walk through the cycle
+
+Move through one full cycle and watch how the pieces fit together.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+- Option: Expansion
+- Option: Peak
+- Option: Contraction
+- Option: Trough
+Slider: Where the economy is (from 0 to 100, starts at 25)
+
+This is a made-up, tidy cycle that shows the typical pattern. Real cycles are uneven, and no two are alike.
+
+### What to notice
+
+- The Fed raises rates to cool inflation and cuts them to fight a slowdown.
+- Rising rates push the prices of existing bonds down, and falling rates lift them, as in Lesson 3.
+- Stock prices are a leading indicator. The market tends to turn before the economy does.
+- Selling Treasuries pulls money out of the banking system. Buying them puts money in.
+
+## Who does well when
+
+Companies do not all feel the cycle the same way. It depends on whether people can put off buying what they sell.
+
+[Picture: Two kinds of stock. Cyclical stocks follow the economy: cars, homebuilding, airlines and machinery. Defensive stocks stay steady in any economy: food, utilities and medicine.]
+
+Caption: A family can wait a year to buy a car. It cannot wait a year to buy food or keep the lights on. Cyclical companies swing with the economy, and defensive companies sell about the same in good times and bad.
+
+## Matching the outlook to the client
+
+What a client expects from the economy changes what suits her.
+
+- Client: Expects rates to keep rising. What fits: Shorter-term bonds. Why: Short bonds lose the least when rates climb, and her money comes back sooner to reinvest at the higher rates.
+- Client: Fears a recession. What fits: Defensive stocks, high-quality bonds. Why: She wants holdings that keep their sales, and their payments, when the economy shrinks.
+- Client: Worries about inflation over decades. What fits: Stocks or TIPS. Why: A long fixed payment loses buying power every year. Stocks can grow, and TIPS rise with prices.
+
+## In your STC course
+
+This lesson supports Chapter 15 (Portfolio and Market Analysis) and Chapter 16 (Fundamental Analysis).
+
+Tracker topics: Economics and securities analysis.
+
+Not covered here: financial statements and ratios, reading price charts, the yield curve and exchange rates. Chapters 15 and 16 teach them.
+
+Next: Lesson 9, Matching investments to people
+
+## Worked examples from the lab
+What the page shows at particular settings, worked out by the lesson's own math.
+
+Setting: The starting setting
+- Where the economy is: Expansion
+- Chosen: Expansion
+- Output: Rising, Businesses are growing
+- Unemployment: Falling, Firms are hiring
+- Inflation: Rising, Demand pushes prices up
+- The Fed: Raises, rates, to cool inflation
+- Existing bond prices: Falling, as rates rise
+- Stocks that tend to lead: Cyclical, Sales grow with the economy
+- Picture: One business cycle drawn as a wave from trough to peak to trough. The marker is in the expansion phase, where output is growing.
+- In words: Businesses are hiring and people are spending. Prices start to climb, so the Fed raises rates to keep inflation in check, and that pushes the prices of existing bonds down.
+
+Setting: "Where the economy is" at its lowest
+- Where the economy is: Trough
+- Chosen: Trough
+- Output: Low, About to turn up
+- Unemployment: Highest, Hiring has not restarted
+- Inflation: Lowest, Little pressure on prices
+- The Fed: Holds low, rates, until growth returns
+- Existing bond prices: Highest, because rates are lowest
+- Stocks that tend to lead: Cyclical, They start to take the lead
+- Picture: One business cycle drawn as a wave from trough to peak to trough. The marker is in the trough phase, where output is at its low.
+- In words: The economy has hit bottom. Rates and inflation are low. Stock prices often start to rise here, before the economy itself turns, which is why they are a leading indicator.
+
+Setting: "Peak" chosen
+- Where the economy is: Peak
+- Chosen: Peak
+- Output: High, Growth is slowing
+- Unemployment: Lowest, Nearly everyone is working
+- Inflation: Highest, The economy is stretched
+- The Fed: Holds high, rates, until inflation cools
+- Existing bond prices: Lowest, because rates are highest
+- Stocks that tend to lead: Defensive, They start to take the lead
+- Picture: One business cycle drawn as a wave from trough to peak to trough. The marker is in the peak phase, where output is at its high.
+- In words: The economy is running as fast as it can. Inflation and interest rates are at their highest, which leaves existing bond prices at their lowest. Growth is about to stall.
+
+Setting: "Contraction" chosen
+- Where the economy is: Contraction
+- Chosen: Contraction
+- Output: Falling, Businesses are cutting back
+- Unemployment: Rising, Firms are laying off
+- Inflation: Easing, Demand is weak
+- The Fed: Cuts, rates, to revive spending
+- Existing bond prices: Rising, as rates fall
+- Stocks that tend to lead: Defensive, Their sales hold up
+- Picture: One business cycle drawn as a wave from trough to peak to trough. The marker is in the contraction phase, where output is shrinking.
+- In words: Spending and hiring are shrinking. Two quarters in a row of falling output is the rule of thumb for a recession. The Fed cuts rates to revive spending, which lifts the prices of existing bonds.
+
+## Words to own (glossary)
+- Gross domestic product (GDP): The value of the final goods and services produced in a country.
+- Business cycle: The repeating pattern of expansion, peak, contraction and trough in the economy.
+- Recession: A period when the economy shrinks, by rule of thumb two quarters in a row of falling GDP.
+- Inflation: A general rise in prices, which reduces what each dollar buys.
+- Deflation: A general fall in prices.
+- Consumer price index (CPI): The usual measure of inflation, based on the price of a basket of things households buy.
+- Real return: A return after subtracting inflation.
+- Monetary policy: The Fed's actions to change the supply of money and the level of interest rates.
+- Fiscal policy: Taxing and spending decisions made by Congress and the President.
+- Federal funds rate: The rate banks charge each other for overnight loans, which the Fed steers with a target.
+- Discount rate: The rate the Fed charges banks that borrow from it.
+- Open market operations: The Fed's buying and selling of Treasury securities to add or remove money from the banking system.
+- Leading indicator: A measure that tends to change direction before the economy does.
+- Defensive stock: Stock in a company whose sales hold steady in good times and bad, such as a food maker or a utility.
+
+## Check yourself (the six questions, with the answer key)
+
+Q1. The Fed wants to slow inflation. Which action fits?
+Topic: Fed tightening
+A. Buy Treasury securities in the open market
+B. Sell Treasury securities in the open market
+C. Lower the discount rate
+D. Lower its target for the federal funds rate
+Answer: B. Sell Treasury securities in the open market
+Why: Selling Treasuries pulls money out of the banking system, which pushes rates up and cools spending. The other three all ease.
+
+Q2. Which of these is a leading indicator?
+Topic: leading indicators
+A. The prime rate
+B. Payroll jobs
+C. Building permits for new homes
+D. How long people stay unemployed
+Answer: C. Building permits for new homes
+Why: A permit is a plan to build, so it moves before the economy does. Payroll jobs move with the economy, and the other two move after it.
+
+Q3. Which is an example of fiscal policy?
+Topic: fiscal policy
+A. The Fed raises the discount rate
+B. The Fed sells Treasury securities
+C. Congress cuts income tax rates
+D. Banks raise the prime rate
+Answer: C. Congress cuts income tax rates
+Why: Fiscal policy is taxing and spending by Congress and the President. What the Fed does is monetary policy.
+
+Q4. A recession is expected. Which stocks tend to hold up best?
+Topic: defensive stocks
+A. Carmakers and homebuilders
+B. Airlines and hotels
+C. Utilities and food companies
+D. Makers of heavy machinery
+Answer: C. Utilities and food companies
+Why: People keep buying food and electricity in any economy, so these defensive companies hold their sales. The others are cyclical.
+
+Q5. A bond yields 5% and inflation is running at 3%. What is the real return?
+Topic: real return
+A. 2%
+B. 3%
+C. 5%
+D. 8%
+Answer: A. 2%
+Why: Real return is the yield minus inflation: 5% minus 3% is 2%.
+
+Q6. Which of these rates does the Federal Reserve set itself?
+Topic: discount rate
+A. The prime rate
+B. The discount rate
+C. The broker call rate
+D. The rate on a 30-year mortgage
+Answer: B. The discount rate
+Why: The discount rate is what the Fed charges banks that borrow from it. Banks set the prime rate and the broker call rate.
+
+====================================================================================================
+
+SERIES 7 FOUNDATIONS - LESSON 9 OF 9: MATCHING INVESTMENTS TO PEOPLE
+Plain-text copy of an interactive lesson, for a reader that cannot run the page.
+The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-9
+This file is generated from the lesson's source. It is a study aid, simplified on purpose.
+
+Big idea: A recommendation starts with the person, not the product. Her goal, her time, her comfort with risk and her taxes narrow the choices, and everything in the first eight lessons is the menu she chooses from.
+
+## Know the customer first
+
+Before recommending anything, a representative has to learn who the customer is. These nine facts make up her investment profile.
+
+[Picture: The nine facts in a customer's investment profile: age, other investments, financial situation, tax status, investment objectives, investment experience, time horizon, liquidity needs and risk tolerance.]
+
+Caption: This lesson spends most of its time on the four in bold: what she wants the money to do, when she needs it, how much risk she can live with and how she is taxed. Liquidity needs means how quickly she may need cash.
+
+- A firm must make a real effort to learn the essential facts about every customer. This is the know-your-customer rule.
+- If a customer will not answer a question, the representative may not guess the answer. She has to decide whether she knows enough to recommend anything.
+
+## What is the money for?
+
+An investment objective is the job the money has to do. Each step up this ladder accepts more risk for the chance of a higher return.
+
+[Picture: A ladder of five investment objectives, from least risk to most. Preservation of capital: Treasury bills and insured deposits. Income: bonds and preferred stock. Growth and income: dividend-paying stocks. Growth: common stock and stock funds. Speculation: options and high-yield bonds.]
+
+Caption: A longer bar means more risk. Preservation of capital means not losing what she has. Growth means a rising price, also called capital appreciation. Speculation means taking a large risk for a large possible gain.
+
+## When does she need it?
+
+Time horizon is how long until the money is needed. The shorter it is, the less risk the money can take, because there is no time to wait out a fall.
+
+[Picture: What suits each time horizon. Under 3 years: cash, Treasury bills and short-term bonds, to keep the money safe. 3 to 10 years: bonds with some stock, a mix. Over 10 years: mostly stocks, because there is time to recover from a fall.]
+
+Caption: These year marks are a rough guide, not a rule. The idea is what matters: money needed soon belongs in things that hold their value.
+
+## Time and comfort, together
+
+Two things limit how much stock a client should hold: the time she has, and the risk she can live with. Set both and see which one is the limit.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+Choice: Her risk tolerance
+- Option: Low
+- Option: Medium
+- Option: High
+Slider: Years until she needs the money (from 1 to 30, starts at 4)
+
+### A mix that fits
+
+The rule behind this mix is made up to show the idea. Firms use their own methods, and the exam does not test a formula.
+
+### What to notice
+
+- The lower of the two limits wins. A bold client with one year gets a safe mix. A cautious client with thirty years still gets a cautious one.
+- What she says she can stomach and what she can afford to lose are different things. A recommendation has to respect both.
+- Spreading money across stocks, bonds and cash is called asset allocation.
+- On the exam, read the client's facts first. The right answer is the one that fits her, not the one with the highest return.
+
+## What taxes do to the choice
+
+Two investments with the same return can leave different amounts after tax. It depends on what kind of return it is and how long she held the investment.
+
+[Picture: How investment returns are taxed by the federal government. Bond and bank interest: ordinary income rates. Municipal bond interest: no federal tax. Qualified dividends: lower rates. A gain on something held over one year: lower rates. A gain on something held one year or less: ordinary income rates.]
+
+Caption: A capital gain is the profit from selling something for more than it cost. Held for more than one year, the gain is long-term and taxed at lower rates. Held one year or less, it is short-term and taxed like her pay.
+
+- Losses offset gains. If losses are bigger, up to $3,000 of the extra can reduce her other income each year, and the rest carries forward.
+- In a traditional IRA, contributions may be deductible and tax waits until money comes out. In a Roth IRA there is no deduction, but qualified withdrawals are tax-free.
+- Tax-free investments such as municipal bonds belong in a taxable account. Inside an IRA their tax break is wasted.
+- A higher tax rate makes tax-free and tax-deferred choices more valuable.
+
+## Her interest comes first
+
+When a representative recommends something to an ordinary investor, a federal rule called Regulation Best Interest applies. The recommendation must be in her best interest, and the firm may not put its own interest ahead of hers.
+
+[Picture: The four duties under Regulation Best Interest. Disclosure: tell her the costs and conflicts. Care: know the product and the client. Conflict of interest: find and manage conflicts. Compliance: keep written firm procedures.]
+
+Caption: The care duty is the heart of this lesson: understand the investment, understand the customer, and have a sound reason to believe the one fits the other. A conflict of interest is anything that could tempt the firm to favor itself, such as a higher sales charge.
+
+- Best interest does not mean the cheapest product or the highest return. It means the recommendation fits her and is not made for the firm's benefit.
+- For customers the regulation does not cover, such as large institutions, FINRA's suitability rule applies instead. It asks three things: does the investment suit anyone, does it suit this customer, and is the amount of trading reasonable.
+- Trading a customer's account too often to earn commissions is called churning, and it is a violation.
+
+## Three people, three answers
+
+The same menu gives a different answer for each person.
+
+- Client: Retired, needs income, cannot afford losses. What fits: Treasuries and high-grade bonds. Why: Her objective is income with safety. Steady interest from strong borrowers fits, and speculation does not.
+- Client: Thirty years from retirement, comfortable with swings. What fits: Stock funds. Why: Her objective is growth. She has the time to ride out bad years, so most of her money can be in stocks.
+- Client: Needs the money in 18 months for a home. What fits: Treasury bills or short-term bonds. Why: Time is the limit. Whatever her comfort with risk, this money has to be there when she needs it.
+
+## In your STC course
+
+This lesson supports Chapter 1 (Building an Investor Profile), Chapter 2 (Customer Accounts) and Chapter 14 (Investment Risks, Returns and Disclosures).
+
+Tracker topics: Suitability and recommendations; Taxation.
+
+Not covered here: the kinds of customer account, retirement plan rules and limits, education accounts, and the wash sale rule. Chapters 1 and 2 teach them.
+
+This is the last lesson in the course.
+
+## Worked examples from the lab
+What the page shows at particular settings, worked out by the lesson's own math.
+
+Setting: The starting setting
+- Years until she needs the money: 4 years
+- Her risk tolerance: High
+- Stocks: 16%
+- Bonds: 64%
+- Cash and Treasury bills: 20%
+- Time allows: 16%, in stocks, at most
+- Comfort allows: 90%, in stocks, at most
+- In words: With 4 years, time is the limit. Her high tolerance would accept 90% in stocks, but there is not enough time to recover from a bad market, so stocks stay at 16%.
+
+Setting: "Years until she needs the money" at its lowest
+- Years until she needs the money: 1 year
+- Her risk tolerance: High
+- Stocks: 0%
+- Bonds: 40%
+- Cash and Treasury bills: 60%
+- Time allows: 0%, in stocks, at most
+- Comfort allows: 90%, in stocks, at most
+- In words: With only 1 year, time is the limit. Her high tolerance would accept 90% in stocks, but there is no time to recover from a fall, so none of this money goes into stocks.
+
+Setting: "Years until she needs the money" at its highest
+- Years until she needs the money: 30 years
+- Her risk tolerance: High
+- Stocks: 90%
+- Bonds: 5%
+- Cash and Treasury bills: 5%
+- Time allows: 100%, in stocks, at most
+- Comfort allows: 90%, in stocks, at most
+- In words: She has 30 years, enough time for 100% in stocks. Her high tolerance is the limit, so stocks stay at 90%.
+
+Setting: "Low" chosen
+- Years until she needs the money: 4 years
+- Her risk tolerance: Low
+- Stocks: 16%
+- Bonds: 64%
+- Cash and Treasury bills: 20%
+- Time allows: 16%, in stocks, at most
+- Comfort allows: 30%, in stocks, at most
+- In words: With 4 years, time is the limit. Her low tolerance would accept 30% in stocks, but there is not enough time to recover from a bad market, so stocks stay at 16%.
+
+Setting: "Medium" chosen
+- Years until she needs the money: 4 years
+- Her risk tolerance: Medium
+- Stocks: 16%
+- Bonds: 64%
+- Cash and Treasury bills: 20%
+- Time allows: 16%, in stocks, at most
+- Comfort allows: 60%, in stocks, at most
+- In words: With 4 years, time is the limit. Her medium tolerance would accept 60% in stocks, but there is not enough time to recover from a bad market, so stocks stay at 16%.
+
+## Numbers behind the lab
+The made-up figures the lab is built on, as named in the lesson's code.
+- CAPS: {"low":30,"medium":60,"high":90}. A made-up rule for the lab. The most stock each comfort level accepts, in percent.
+
+## Words to own (glossary)
+- Customer profile: The facts a firm must learn about a customer, such as her age, finances, objectives, time horizon and risk tolerance.
+- Investment objective: The job the customer wants her money to do.
+- Preservation of capital: The objective of not losing the money she already has.
+- Current income: The objective of receiving regular payments, such as interest or dividends.
+- Growth: The objective of a rising price over time, also called capital appreciation.
+- Speculation: The objective of a large gain, accepting a high chance of loss.
+- Time horizon: How long until the customer needs the money.
+- Liquidity: How quickly an investment can be turned into cash at a fair price.
+- Risk tolerance: How much loss a customer is willing and able to accept.
+- Asset allocation: How a customer's money is divided among stocks, bonds and cash.
+- Regulation Best Interest: The federal rule that a recommendation to a retail customer must be in her best interest, not the firm's.
+- Suitability: The requirement that a recommendation fit the customer it is made to.
+- Long-term capital gain: A profit on something held more than one year, which is taxed at lower rates.
+- Tax-deferred: Not taxed until the money is taken out, as in a traditional IRA or an annuity.
+
+## Check yourself (the six questions, with the answer key)
+
+Q1. A 68-year-old retiree needs steady income and cannot afford to lose her savings. Which recommendation fits best?
+Topic: income with safety
+A. Growth stocks of small companies
+B. Treasury notes and high-grade corporate bonds
+C. Buying call options
+D. High-yield bonds
+Answer: B. Treasury notes and high-grade corporate bonds
+Why: Her objective is income with safety. Strong borrowers paying steady interest fit. The other three risk the savings she cannot afford to lose.
+
+Q2. A client says she is comfortable with a lot of risk. She needs this money in one year to pay tuition. Which fits best?
+Topic: short time horizon
+A. Stock funds, because she accepts risk
+B. Treasury bills, because the time is short
+C. Long-term bonds, for the higher yield
+D. Call options, for a quick gain
+Answer: B. Treasury bills, because the time is short
+Why: The lower limit wins. With one year there is no time to recover from a fall, whatever her comfort with risk.
+
+Q3. A client sells stock at a profit after holding it for 14 months. How is the profit taxed?
+Topic: long-term capital gains
+A. As a short-term gain, at ordinary income rates
+B. As a long-term gain, at lower rates
+C. It is not taxed
+D. At ordinary income rates plus a 10% penalty
+Answer: B. As a long-term gain, at lower rates
+Why: She held it for more than one year, so the gain is long-term and taxed at the lower capital gains rates.
+
+Q4. Under Regulation Best Interest, a recommendation to a retail customer must be:
+Topic: Regulation Best Interest
+A. The lowest-cost product available
+B. In her best interest, without putting the firm's interest ahead of hers
+C. Approved by her in writing beforehand
+D. The one with the highest expected return
+Answer: B. In her best interest, without putting the firm's interest ahead of hers
+Why: The rule is about whose interest comes first. It does not require the cheapest product or the highest return.
+
+Q5. A client's objective is preservation of capital. Which investment fits?
+Topic: preservation of capital
+A. Treasury bills
+B. Common stock
+C. High-yield bonds
+D. Call options
+Answer: A. Treasury bills
+Why: Preservation of capital means not losing what she has. Treasury bills are short and backed by the US government.
+
+Q6. A client may need her money on short notice. Which is the least suitable?
+Topic: liquidity needs
+A. Treasury bills
+B. A variable annuity
+C. A short-term bond fund
+D. An ETF that follows a broad index
+Answer: B. A variable annuity
+Why: A variable annuity is built for the long term. Leaving early can mean a surrender charge, and before age 59 1/2 a tax penalty too.

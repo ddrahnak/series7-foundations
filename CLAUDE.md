@@ -21,6 +21,7 @@ One learner who has passed the SIE, is new to financial markets, learns best fro
 | `npm test` | Checks every lesson's math and structure. Run it before every commit. |
 | `npm run serve` | Serves the site at http://localhost:4173 for a look in the browser. |
 | `npm run build:drive` | Writes one self-contained HTML file per lesson module to `dist/standalone/`. |
+| `npm run build:text` | Writes a plain-text copy of every lesson to `text/`, for readers that cannot run the page, such as an AI tutor fetching a web address. These files are committed. `npm test` fails if they are out of date. |
 | `npm run test:browser` | Clicks through every lab, glossary and quiz in a headless browser at phone width, on the site and on the standalone copies. Needs `npm run serve` running, Edge or Chrome installed, and Node 22 or later. |
 
 There is nothing to install. Node 18 or later is the only requirement for everything except `npm run test:browser`.
@@ -34,8 +35,10 @@ lessons/lesson-N.js   One module per lesson. Each registers itself with the shel
 sw.js                 Service worker. Network first, cache as the offline fallback. SHELL lists every file.
 manifest.webmanifest  Makes the site installable. Relative paths only.
 fonts/  icons/        Self-hosted fonts (SIL Open Font License) and app icons
+text/                 Generated plain-text copies: index.txt (a guide), lesson-N.txt and all.txt. Do not edit by hand.
 tests/check.mjs       Math and structure checks
-tools/                Local preview server, the standalone-lesson builder and the browser click-through
+tools/                Local preview server, the standalone-lesson builder, the plain-text builder
+                      and the browser click-through
 ```
 
 ## How a lesson module works
@@ -87,9 +90,9 @@ Every lesson has these parts, in this order:
 4. Check the title against the `LESSONS` list in the `core` script in `index.html`.
 5. Turn the previous lesson's "comes next" line into a link: `<a href="#lesson-N">`.
 6. Add known-value checks for the new `math` functions to `mathChecks` in `tests/check.mjs`.
-7. Run `npm test`. Then run `npm run serve` and, in a second terminal, `npm run test:browser`, which moves every control through every setting and answers every question in a real browser. Look at the lesson yourself at 390px in light and dark as well: the script checks that things work, not that they read well.
+7. Run `npm run build:text` to refresh the plain-text copies, then `npm test`. Then run `npm run serve` and, in a second terminal, `npm run test:browser`, which moves every control through every setting and answers every question in a real browser. Look at the lesson yourself at 390px in light and dark as well: the script checks that things work, not that they read well.
 8. Commit. A push to `main` deploys the site through GitHub Pages.
-9. Run `npm run build:drive` and tell the user the new file is in `dist/standalone/` to add to the tutor's folder.
+9. Give the user the lesson's two addresses for the tutor: the interactive lesson (`#lesson-N`) and its plain-text copy (`text/lesson-N.txt`). Both go live with the push. `npm run build:drive` still makes single-file copies in `dist/standalone/` for anyone who wants a lesson as one file.
 
 ## Course plan
 

@@ -3,11 +3,13 @@
   "version": "0.3.0",
   "private": true,
   "description": "Nine visual lessons on the investment ideas behind the Series 7 exam. A static site with no build step.",
+  "homepage": "https://ddrahnak.github.io/series7-foundations/",
   "type": "module",
   "scripts": {
     "test": "node tests/check.mjs",
     "test:browser": "node tools/click-through.mjs",
     "serve": "node tools/serve.mjs",
-    "build:drive": "node tools/build-standalone.mjs"
+    "build:drive": "node tools/build-standalone.mjs",
+    "build:text": "node tools/build-text.mjs"
   }
 }

@@ -1,0 +1,65 @@
+SERIES 7 FOUNDATIONS - COURSE GUIDE
+Plain-text guide to a set of nine interactive lessons, for a reader that cannot run the pages (for example an AI tutor).
+
+What the course is: nine short visual lessons, about 15 minutes each, on the investment ideas behind the largest part of the FINRA Series 7 exam. They build the concepts underneath practice questions. They are original study aids, simplified on purpose, and do not replace an exam prep course.
+Each lesson has pictures, at least one interactive lab, client examples, a glossary and six check questions.
+
+The course map, to send a learner to: https://ddrahnak.github.io/series7-foundations/#home
+Everything below in one file: https://ddrahnak.github.io/series7-foundations/text/all.txt
+
+## The lessons
+
+Lesson 1 - Owning vs. lending
+About: What stocks and bonds are, and who gets paid first.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-1
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-1.txt
+
+Lesson 2 - Risk and return
+About: Why more return means more risk, and the kinds of risk.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-2
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-2.txt
+
+Lesson 3 - Interest rates and bond prices
+About: The seesaw, yields, premium and discount.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-3
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-3.txt
+
+Lesson 4 - The bond families
+About: Corporates, Treasuries, agencies, and munis with their tax angle.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-4
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-4.txt
+
+Lesson 5 - Stocks in depth
+About: Common vs. preferred, dividends, rights and warrants.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-5
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-5.txt
+
+Lesson 6 - Packaged products
+About: Mutual funds, ETFs and annuities, and what they cost.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-6
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-6.txt
+
+Lesson 7 - Options
+About: Rights vs. obligations. Pairs with the Options Payoff Explorer.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-7
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-7.txt
+
+Lesson 8 - The economy
+About: The business cycle, the Fed, inflation, and what each does to prices.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-8
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-8.txt
+
+Lesson 9 - Matching investments to people
+About: Objectives, time horizon, taxes, and suitable recommendations.
+Interactive lesson: https://ddrahnak.github.io/series7-foundations/#lesson-9
+Plain-text copy: https://ddrahnak.github.io/series7-foundations/text/lesson-9.txt
+
+## The "Copy my results" line
+Under each lesson's six questions is a "Copy my results" button. After at least one answer, it copies one line of plain text that the learner can paste to a tutor. Nothing is saved or sent by the page.
+A finished quiz looks like this:
+Lesson 3, Interest rates and bond prices: 4 of 6. Missed: Q3 yield order at a premium, Q5 coupon interest in dollars.
+How to read it: the lesson number and title, then how many of the six she got right, then each missed question by number with a short topic. The numbers match the Q1 to Q6 in that lesson's plain-text copy, where the answer key and the explanation for each question are given.
+Other forms of the line:
+Lesson 3, Interest rates and bond prices: 6 of 6. No misses.
+Lesson 3, Interest rates and bond prices: 1 of 2 answered so far, out of 6 questions. Missed: Q2 current yield.
+The last form means she copied before finishing.

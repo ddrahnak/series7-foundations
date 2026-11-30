@@ -1,0 +1,234 @@
+SERIES 7 FOUNDATIONS - LESSON 2 OF 9: RISK AND RETURN
+Plain-text copy of an interactive lesson, for a reader that cannot run the page.
+The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-2
+This file is generated from the lesson's source. It is a study aid, simplified on purpose.
+
+Big idea: Investments that can earn more can also lose more. Risk is how far the result can swing, and you can shrink part of it by not putting everything in one place.
+
+## More upside comes with more downside
+
+Each bar shows how far one year's result can swing for that kind of investment. The safest is at the bottom, and each step up widens the bar in both directions.
+
+[Picture: Six kinds of investment from Treasury bills at the bottom to options at the top. The range of possible one-year results widens at each step up, on both the loss side and the gain side.]
+
+- Options you buy
+- Common stock
+- High-yield bonds
+- Investment-grade corporate bonds
+- Treasury bonds
+- Treasury bills
+- <- lose more - no change - gain more ->
+
+Caption: The risk ladder. You cannot reach for the wide right side of a bar without accepting its left side too. Widths are illustrative, not measurements.
+
+## Risk has more than one cause
+
+The exam expects you to match what went wrong to the name of the risk. Read each card as cause first, then name.
+
+- When interest rates rise - Interest rate risk - Bond prices fall. Long-term bonds fall the most.
+- When the issuer cannot pay - Credit risk (default risk) - Interest or principal is missed. Highest in low-rated bonds.
+- When prices rise year after year - Inflation risk (purchasing power risk) - A fixed payment buys less. Worst for long-term bonds.
+- When the whole market drops - Market risk (systematic risk) - Nearly every stock falls together. Diversifying does not remove it.
+- When one company stumbles - Business risk (nonsystematic risk) - One stock or industry is hit. Diversifying shrinks it.
+- When you cannot sell quickly - Liquidity risk (marketability risk) - No buyer at a fair price. Common in thinly traded securities.
+- When rates fall and money comes back - Reinvestment risk - Interest and maturing principal are reinvested at lower rates.
+- When the issuer repays early - Call risk - Bonds are usually called after rates fall, so you reinvest for less.
+
+## What spreading your money does
+
+Some risk belongs to one company. Some belongs to the whole market. Drag the slider to hold more stocks and see which kind goes away.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+Slider: Number of different stocks held (from 1 to 30, starts at 1)
+- Your portfolio
+- Market risk, which stays
+- Always shown: From the market as a whole +/-15.0%
+
+Illustrative numbers, chosen to show the shape.
+
+### What to notice
+
+- Company risk falls fast with the first few stocks, then barely moves.
+- Market risk is the floor. Diversifying cannot remove it.
+- The exam calls company risk nonsystematic and market risk systematic.
+
+## The quiet risk in a fixed payment
+
+A bond that pays $50 a year pays exactly $50 every year. Drag the slider to see what that $50 buys later.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+- Option: In 10 years
+- Option: In 20 years
+- Option: In 30 years
+Slider: Inflation each year (from 0 to 8, starts at 3)
+- Always shown: The interest check $50.00
+
+### What to notice
+
+- The payment never changed. Prices did. That is inflation risk, also called purchasing power risk.
+- It hurts most where payments are fixed for a long time, such as long-term bonds.
+- Stocks are the usual defense, because company profits and dividends can grow.
+
+## Matching risk to the client
+
+How much risk suits someone depends on when they need the money and how they would cope with a bad year.
+
+- Client: Needs a down payment in 18 months. What fits: Low on the ladder. Why: There is no time to recover from a drop, so safety of principal comes first.
+- Client: Retired and living on the income. What fits: Middle of the ladder. Why: Needs steady payments, but twenty or more years of inflation means some growth too.
+- Client: Age 30, saving for retirement. What fits: Higher on the ladder. Why: Decades to ride out bad years, so growth matters more than stability.
+
+## In your STC course
+
+This lesson supports Chapter 14 (Investment Risks, Returns and Disclosures) and Chapter 1 (Building an Investor Profile).
+
+Tracker topics: Suitability and recommendations; Economics and securities analysis.
+
+Next: Lesson 3, Interest rates and bond prices
+
+## Worked examples from the lab
+What the page shows at particular settings, worked out by the lesson's own math.
+
+Setting: The starting setting
+- Number of different stocks held: 1
+- Inflation each year: 3.0%
+- Chosen: In 20 years
+- Typical swing in a year: +/-33.5%
+- Added by company risk: +/-18.5%
+- What it buys, in today's dollars: $27.68
+- Picture: Typical yearly swing falls from about 34 percent with one stock toward a floor of 15 percent as more stocks are added. With 1 stocks it is about 33.5 percent.
+- In words: One stock: a typical year swings about +/-33.5%. More than half of that comes from the single company.
+- In words: At 3.0% inflation, the same $50 check buys only what $27.68 buys today after 20 years. It has lost 45% of its buying power.
+
+Setting: "Number of different stocks held" at its highest
+- Number of different stocks held: 30
+- Inflation each year: 3.0%
+- Chosen: In 20 years
+- Typical swing in a year: +/-16.0%
+- Added by company risk: +/-1.0%
+- What it buys, in today's dollars: $27.68
+- Picture: Typical yearly swing falls from about 34 percent with one stock toward a floor of 15 percent as more stocks are added. With 30 stocks it is about 16.0 percent.
+- In words: With 30 stocks, adding more barely changes anything. What is left is market risk, and diversifying cannot remove it.
+- In words: At 3.0% inflation, the same $50 check buys only what $27.68 buys today after 20 years. It has lost 45% of its buying power.
+
+Setting: "Inflation each year" at its lowest
+- Number of different stocks held: 1
+- Inflation each year: 0.0%
+- Chosen: In 20 years
+- Typical swing in a year: +/-33.5%
+- Added by company risk: +/-18.5%
+- What it buys, in today's dollars: $50.00
+- Picture: Typical yearly swing falls from about 34 percent with one stock toward a floor of 15 percent as more stocks are added. With 1 stocks it is about 33.5 percent.
+- In words: One stock: a typical year swings about +/-33.5%. More than half of that comes from the single company.
+- In words: With no inflation, the $50 buys the same amount forever.
+
+Setting: "Inflation each year" at its highest
+- Number of different stocks held: 1
+- Inflation each year: 8.0%
+- Chosen: In 20 years
+- Typical swing in a year: +/-33.5%
+- Added by company risk: +/-18.5%
+- What it buys, in today's dollars: $10.73
+- Picture: Typical yearly swing falls from about 34 percent with one stock toward a floor of 15 percent as more stocks are added. With 1 stocks it is about 33.5 percent.
+- In words: One stock: a typical year swings about +/-33.5%. More than half of that comes from the single company.
+- In words: At 8.0% inflation, the same $50 check buys only what $10.73 buys today after 20 years. It has lost 79% of its buying power.
+
+Setting: "In 10 years" chosen
+- Number of different stocks held: 1
+- Inflation each year: 3.0%
+- Chosen: In 10 years
+- Typical swing in a year: +/-33.5%
+- Added by company risk: +/-18.5%
+- What it buys, in today's dollars: $37.20
+- Picture: Typical yearly swing falls from about 34 percent with one stock toward a floor of 15 percent as more stocks are added. With 1 stocks it is about 33.5 percent.
+- In words: One stock: a typical year swings about +/-33.5%. More than half of that comes from the single company.
+- In words: At 3.0% inflation, the same $50 check buys only what $37.20 buys today after 10 years. It has lost 26% of its buying power.
+
+Setting: "In 30 years" chosen
+- Number of different stocks held: 1
+- Inflation each year: 3.0%
+- Chosen: In 30 years
+- Typical swing in a year: +/-33.5%
+- Added by company risk: +/-18.5%
+- What it buys, in today's dollars: $20.60
+- Picture: Typical yearly swing falls from about 34 percent with one stock toward a floor of 15 percent as more stocks are added. With 1 stocks it is about 33.5 percent.
+- In words: One stock: a typical year swings about +/-33.5%. More than half of that comes from the single company.
+- In words: At 3.0% inflation, the same $50 check buys only what $20.60 buys today after 30 years. It has lost 59% of its buying power.
+
+## Numbers behind the lab
+The made-up figures the lab is built on, as named in the lesson's code.
+- MARKET: 15
+- COMPANY: 30
+
+## Words to own (glossary)
+- Risk: The chance that an investment turns out differently from what you expected, including losing money.
+- Return: What an investment earns: income such as interest or dividends, plus any change in price.
+- Volatility: How widely an investment's price swings up and down.
+- Diversification: Spreading money across many investments so one bad result matters less.
+- Systematic risk: Risk that hits the whole market at once. Also called market risk. Diversifying does not remove it.
+- Nonsystematic risk: Risk tied to one company or industry. Also called business risk. Diversifying shrinks it.
+- Interest rate risk: The risk that rising interest rates push bond prices down.
+- Credit risk: The risk that an issuer fails to pay interest or principal. Also called default risk.
+- Inflation risk: The risk that rising prices shrink what your money buys. Also called purchasing power risk.
+- Liquidity risk: The risk that you cannot sell quickly at a fair price. Also called marketability risk.
+- Reinvestment risk: The risk that money coming back to you can only be reinvested at lower rates.
+- Call risk: The risk that an issuer repays a bond early, usually after rates have fallen.
+- Risk tolerance: How much loss a client can afford and can live with.
+- Time horizon: How long until the client needs the money.
+
+## Check yourself (the six questions, with the answer key)
+
+Q1. A client has all of her savings in one company's stock. Which risk falls the most if she spreads the money across 20 companies?
+Topic: diversification and business risk
+A. Market risk
+B. Business risk
+C. Inflation risk
+D. Interest rate risk
+Answer: B. Business risk
+Why: Business risk, also called nonsystematic risk, belongs to a single company, so owning many companies averages it out.
+
+Q2. Which risk remains even in a portfolio of 500 different stocks?
+Topic: systematic risk
+A. Business risk
+B. Systematic risk
+C. Call risk
+D. The credit risk of one issuer
+Answer: B. Systematic risk
+Why: Systematic risk, or market risk, affects all stocks together. Diversifying across stocks cannot remove it.
+
+Q3. A retiree plans to live for 25 years on the fixed interest from long-term bonds. What is the biggest long-run threat to that plan?
+Topic: inflation risk
+A. Business risk
+B. Liquidity risk
+C. Purchasing power risk
+D. Call risk
+Answer: C. Purchasing power risk
+Why: The payments stay the same while prices rise, so each check buys less. That is inflation risk, also called purchasing power risk.
+
+Q4. Interest rates have fallen. A client's bonds mature and she can only buy new ones that pay less. Which risk is this?
+Topic: reinvestment risk
+A. Reinvestment risk
+B. Credit risk
+C. Market risk
+D. Liquidity risk
+Answer: A. Reinvestment risk
+Why: Her money came back when rates were low, so it earns less when reinvested. That is reinvestment risk.
+
+Q5. Which list runs from lowest risk to highest risk?
+Topic: ranking investments by risk
+A. Common stock, corporate bond, Treasury bill
+B. Treasury bill, common stock, corporate bond
+C. Treasury bill, corporate bond, common stock
+D. Corporate bond, Treasury bill, common stock
+Answer: C. Treasury bill, corporate bond, common stock
+Why: Treasury bills sit at the bottom of the ladder, corporate bonds in the middle, and common stock above both.
+
+Q6. A client needs her money in 18 months for a house down payment. Which is the most suitable?
+Topic: short time horizon
+A. Small-company stocks
+B. Call options
+C. Treasury bills
+D. Long-term high-yield bonds
+Answer: C. Treasury bills
+Why: With a short time horizon there is no time to recover from a drop, so safety of principal matters most.

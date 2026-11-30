@@ -1,0 +1,196 @@
+SERIES 7 FOUNDATIONS - LESSON 3 OF 9: INTEREST RATES AND BOND PRICES
+Plain-text copy of an interactive lesson, for a reader that cannot run the page.
+The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-3
+This file is generated from the lesson's source. It is a study aid, simplified on purpose.
+
+Big idea: When interest rates rise, the prices of existing bonds fall. When rates fall, those prices rise. Almost everything about bond pricing follows from that one seesaw.
+
+## Why an old bond's price has to move
+
+A bond's interest payment is fixed on the day it is issued. Rates in the market keep changing, so the price is the only thing left that can adjust.
+
+[Picture: An old bond with a 5 percent coupon pays 50 dollars a year. A new bond with a 7 percent coupon pays 70 dollars a year. Both have a face value of 1,000 dollars.]
+
+Caption: Rates rose from 5% to 7%. Nobody will pay $1,000 for $50 a year when $1,000 now buys $70 a year, so the old bond's price drops until its return matches the new one.
+
+## Move the rate, watch the price
+
+Here are two bonds that are identical except for how long they last. Drag the market rate and compare them.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+- Given: Both bonds pay 5% coupon $50 a year, in two payments
+- Given: Both repay $1,000 par at maturity
+- Option: Fall to 3%
+- Option: Level at 5%
+- Option: Rise to 7%
+Slider: Market interest rate (from 1 to 9, starts at 7)
+
+[Picture: Price line from discount on the left through par at 1,000 dollars to premium on the right, with a marker for each bond.]
+
+- Discount
+- Premium
+- Par $1,000
+- 2-year bond
+- 20-year bond
+
+### Three yields on the 20-year bond
+
+- Always shown: Nominal yield (the coupon) 5.00%
+
+### What to notice
+
+- Rates and prices move in opposite directions. The exam calls this an inverse relationship.
+- The longer the maturity, the bigger the price swing.
+- Bonds with low coupons swing more than bonds with high coupons.
+- Price swings only matter if she sells. Held to maturity, the bond still repays $1,000.
+
+## Which yield is biggest
+
+Once a bond's price leaves $1,000, its yields separate, and they always line up in the same order.
+
+[Picture: For a discount bond the yields rise in this order: nominal yield, current yield, yield to maturity, yield to call. For a premium bond the order is reversed.]
+
+Caption: NY is nominal yield, CY is current yield, YTM is yield to maturity and YTC is yield to call. Bought at a discount, the yields climb in that order. Bought at a premium, they fall. At par, all of them are equal.
+
+- Nominal yield is the coupon. It never changes.
+- Current yield is the yearly interest divided by today's price.
+- Yield to maturity also counts the gain or loss when the bond returns to $1,000 at the end.
+- Yield to call does the same, measured to the date the issuer can first repay it early.
+
+## Matching maturity to the client
+
+The same seesaw leads to different choices for different people.
+
+- Client: May need to sell before maturity. What fits: Shorter maturities. Why: Short bonds move little when rates change, so an early sale costs less.
+- Client: Expects rates to fall. What fits: Longer maturities. Why: Long bonds gain the most when rates drop, and they lock in today's higher income.
+- Client: Will hold to maturity. What fits: Either, by need. Why: Price swings along the way do not change what she is paid, as long as the issuer pays.
+
+## In your STC course
+
+This lesson supports Chapter 5 (Fundamentals of Debt), Chapter 6 (Corporate Debt) and Chapter 8 (U.S. Treasury and Government Agency Debt).
+
+Tracker topics: Corporate debt; US government and agency debt.
+
+Next: Lesson 4, The bond families
+
+## Worked examples from the lab
+What the page shows at particular settings, worked out by the lesson's own math.
+
+Setting: The starting setting
+- Market interest rate: 7.00%
+- Chosen: Rise to 7%
+- Current yield: 6.36%
+- Yield to maturity: 7.00%
+- 2-year bond: $963, Discount, $37 below par
+- 20-year bond: $786, Discount, $214 below par
+- Picture: A seesaw with interest rates on the left and bond prices on the right. Rates are up, so prices are down.
+- In words: Rates are above the 5% coupon, so both bonds trade at a discount. The 20-year bond is down $214 and the 2-year bond only $37. The yields climb: nominal, current, to maturity.
+
+Setting: "Market interest rate" at its lowest
+- Market interest rate: 1.00%
+- Current yield: 2.90%
+- Yield to maturity: 1.00%
+- 2-year bond: $1,079, Premium, $79 above par
+- 20-year bond: $1,723, Premium, $723 above par
+- Picture: A seesaw with interest rates on the left and bond prices on the right. Rates are down, so prices are up.
+- In words: Rates are below the 5% coupon, so both bonds trade at a premium. The 20-year bond is up $723 and the 2-year bond only $79. The yields fall: nominal, current, to maturity.
+
+Setting: "Market interest rate" at its highest
+- Market interest rate: 9.00%
+- Current yield: 7.91%
+- Yield to maturity: 9.00%
+- 2-year bond: $928, Discount, $72 below par
+- 20-year bond: $632, Discount, $368 below par
+- Picture: A seesaw with interest rates on the left and bond prices on the right. Rates are up, so prices are down.
+- In words: Rates are above the 5% coupon, so both bonds trade at a discount. The 20-year bond is down $368 and the 2-year bond only $72. The yields climb: nominal, current, to maturity.
+
+Setting: "Fall to 3%" chosen
+- Market interest rate: 3.00%
+- Chosen: Fall to 3%
+- Current yield: 3.85%
+- Yield to maturity: 3.00%
+- 2-year bond: $1,039, Premium, $39 above par
+- 20-year bond: $1,299, Premium, $299 above par
+- Picture: A seesaw with interest rates on the left and bond prices on the right. Rates are down, so prices are up.
+- In words: Rates are below the 5% coupon, so both bonds trade at a premium. The 20-year bond is up $299 and the 2-year bond only $39. The yields fall: nominal, current, to maturity.
+
+Setting: "Level at 5%" chosen
+- Market interest rate: 5.00%
+- Chosen: Level at 5%
+- Current yield: 5.00%
+- Yield to maturity: 5.00%
+- 2-year bond: $1,000, At par, No change from par
+- 20-year bond: $1,000, At par, No change from par
+- Picture: A seesaw with interest rates on the left and bond prices on the right. It is level, because the market rate equals the coupon.
+- In words: The market rate equals the coupon, so both bonds trade at par. All three yields are 5%.
+
+## Words to own (glossary)
+- Par value: The face amount a bond repays at maturity, usually $1,000.
+- Coupon (nominal yield): The fixed yearly interest rate set when the bond is issued, as a percentage of par.
+- Market rate: What new bonds of similar quality and length are paying right now.
+- Discount: A bond priced below par.
+- Premium: A bond priced above par.
+- Current yield: Yearly interest divided by the bond's market price.
+- Yield to maturity (YTM): The yearly return from buying at today's price and holding to maturity, counting the gain or loss back to par.
+- Yield to call (YTC): The same measure, taken to the date the issuer can first repay the bond early.
+- Basis point: One hundredth of one percent. Fifty basis points is 0.50%.
+- Point: One percent of par, which is $10 on a $1,000 bond.
+- Interest rate risk: The risk that rising rates push a bond's price down.
+- Inverse relationship: When one thing goes up, the other goes down, like rates and bond prices.
+
+## Check yourself (the six questions, with the answer key)
+
+Q1. Market interest rates rise. What happens to the prices of bonds that were already issued?
+Topic: rates up, prices down
+A. They rise
+B. They fall
+C. They stay at par
+D. Only their coupons change
+Answer: B. They fall
+Why: New bonds now pay more, so older bonds with lower coupons must get cheaper to compete.
+
+Q2. A bond with a 5% coupon and a $1,000 par value is trading at $900. What is its current yield?
+Topic: current yield
+A. 4.50%
+B. 5.00%
+C. 5.56%
+D. 9.00%
+Answer: C. 5.56%
+Why: Current yield is yearly interest divided by price: $50 divided by $900 is 5.56%.
+
+Q3. A bond is trading at a premium. Which list runs from lowest to highest?
+Topic: yield order at a premium
+A. Nominal yield, current yield, yield to maturity
+B. Yield to maturity, current yield, nominal yield
+C. Current yield, nominal yield, yield to maturity
+D. All three are equal
+Answer: B. Yield to maturity, current yield, nominal yield
+Why: Above par, the same interest is a smaller share of the price, so current yield is below the coupon. Yield to maturity is lower still because the premium is lost by maturity.
+
+Q4. Rates fall by one percentage point. Which bond gains the most in price?
+Topic: maturity and price swings
+A. A 2-year bond with a 5% coupon
+B. A 20-year bond with a 5% coupon
+C. Both gain the same amount
+D. Neither changes
+Answer: B. A 20-year bond with a 5% coupon
+Why: The longer the maturity, the more a rate change moves the price.
+
+Q5. A client pays $1,100 for a bond with a 6% coupon and a $1,000 par value. How much interest does she receive each year?
+Topic: coupon interest in dollars
+A. $55
+B. $60
+C. $66
+D. $110
+Answer: B. $60
+Why: Interest is the coupon times par, whatever she paid: 6% of $1,000 is $60.
+
+Q6. New bonds like it are paying 4%. A bond with a 6% coupon most likely trades:
+Topic: premium bonds
+A. At a discount
+B. At par
+C. At a premium
+D. It cannot be sold
+Answer: C. At a premium
+Why: Its coupon is higher than the market rate, so buyers pay more than par to get it.

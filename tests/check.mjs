@@ -284,6 +284,25 @@ for (const file of files) {
   }
 }
 
+/* ---------- Plain-text copies of the lessons, for readers that cannot run the page ---------- */
+const { buildText } = await import('../tools/build-text.mjs');
+const textFiles = await buildText();
+ok(Object.keys(textFiles).sort().join() === ['text/all.txt', 'text/index.txt', ...files.map(f => 'text/' + f.replace('.js', '.txt'))].sort().join(), 'text/ has a guide, one copy per lesson and an all-in-one file');
+for (const [path, body] of Object.entries(textFiles)) {
+  const onDisk = await read(path).then(t => t.replace(/\r\n/g, '\n'), () => null);
+  ok(onDisk === body, `${path} is up to date with the lessons (run npm run build:text)`);
+  ok(!/[^\x00-\x7F]/.test(body), `${path} is plain ASCII`);
+  ok(!/<\/?[a-z][^>]*>|&[a-z0-9]+;|\bundefined\b|\bNaN\b|\[object/.test(body), `${path} has no leftover markup or broken values`);
+}
+for (const file of files) {
+  const n = Number(file.match(/\d+/)[0]), body = textFiles[`text/lesson-${n}.txt`] || '';
+  ok(body.startsWith(`SERIES 7 FOUNDATIONS - LESSON ${n} OF 9: `) && body.includes(`#lesson-${n}\n`), `text/lesson-${n}.txt names its lesson and links to it`);
+  ok((body.match(/^Q\d\. /gm) || []).length === 6 && (body.match(/^Answer: [ABCD]\. /gm) || []).length === 6 && (body.match(/^Why: /gm) || []).length === 6, `text/lesson-${n}.txt has all six questions with answers and explanations`);
+  ok((body.match(/^\[Picture: .{20,}\]$/gm) || []).length >= 1 && body.includes('## Words to own (glossary)') && /^Setting: /m.test(body) && /^- In words: /m.test(body), `text/lesson-${n}.txt describes the pictures, the glossary and worked examples from the lab`);
+  ok(/^- Client: .+ What fits: .+ Why: .+$/m.test(body) && body.includes('Tracker topics:'), `text/lesson-${n}.txt has the client cards and the endcard`);
+}
+ok(Core.LESSONS.every(l => textFiles['text/index.txt'].includes(`Lesson ${l.n} - `) && textFiles['text/index.txt'].includes(`text/lesson-${l.n}.txt`)), 'text/index.txt lists every lesson with both of its addresses');
+
 /* ---------- Site wiring ---------- */
 ok(!/https?:\/\//.test(html), 'index.html loads nothing from another website');
 for (const dir of ['fonts', 'icons']) {

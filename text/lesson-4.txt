@@ -1,0 +1,281 @@
+SERIES 7 FOUNDATIONS - LESSON 4 OF 9: THE BOND FAMILIES
+Plain-text copy of an interactive lesson, for a reader that cannot run the page.
+The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-4
+This file is generated from the lesson's source. It is a study aid, simplified on purpose.
+
+Big idea: Every bond is a loan, but the borrower changes two things: who stands behind the promise to repay, and who taxes the interest. Safer backing and lighter taxes both mean a lower stated yield, so bonds can only be compared fairly after tax.
+
+## Four families, four borrowers
+
+Bonds are grouped by who borrows the money. Start by asking what stands behind each promise.
+
+[Picture: Four bond families. Corporate bonds: a company borrows, backed by its assets or only its promise. Treasury securities: the US government borrows, backed by its full faith and credit. Agency securities: federal agencies and sponsored firms borrow, and the backing varies. Municipal bonds: states, cities and districts borrow, backed by taxes or fees.]
+
+Caption: Full faith and credit means the US government pledges its power to tax and borrow. Treasuries are treated as having almost no credit risk, so they usually pay the lowest yield for a given length.
+
+### Look closely at agencies
+
+- Ginnie Mae (GNMA) is part of the government. Its securities carry the direct US guarantee, like Treasuries.
+- Fannie Mae (FNMA) and Freddie Mac (FHLMC) are government-sponsored companies. They have been in federal conservatorship since 2008 and lack the direct US guarantee.
+- All three are known for pass-through certificates: pools of home loans that pass the homeowners' monthly payments of interest and principal on to investors.
+- Homeowners pay off early when rates fall, so the investor gets money back sooner and must reinvest it at lower rates. This is prepayment risk.
+
+## Treasuries come in three lengths
+
+The name tells you how long the loan lasts. The longer the name runs on this chart, the more the price moves when rates change.
+
+[Picture: Treasury bills last one year or less and pay no coupon. Treasury notes last 2 to 10 years. Treasury bonds last more than 10 years, up to 30. Notes and bonds pay interest every six months.]
+
+Caption: A bill pays no interest along the way. The investor buys it below par and is repaid par, and the difference is the interest. TIPS are a fourth kind: the principal rises with inflation, so the interest payments rise too.
+
+## Who taxes the interest
+
+Interest can be taxed twice: once by the federal government and once by the state or city. Each family gets a different deal.
+
+[Picture: A table of who taxes bond interest. Corporate: taxed federally, taxed by states. Treasury: taxed federally, exempt from state and local tax. Municipal: exempt federally, and usually exempt from state tax if you live in the issuing state. Mortgage agencies Ginnie Mae, Fannie Mae and Freddie Mac: taxed at both levels. Other agencies such as the Home Loan Banks and Farm Credit: taxed federally, exempt from state and local tax.]
+
+Caption: Governments mostly leave each other's bonds alone: states do not tax Treasury interest, and the federal government does not tax municipal interest. Corporate interest is taxed by both.
+
+- A municipal bond is usually free of state tax only for people who live in the state that issued it.
+- Bonds from US territories (Puerto Rico, Guam and the US Virgin Islands) are tax-exempt in every state.
+- The exemption covers interest only. If she sells a muni for more than she paid, the capital gain is taxable.
+- There are exceptions. Some municipal interest counts under the alternative minimum tax, and some municipal bonds are fully taxable. Your STC course covers them.
+
+## What do you keep after tax?
+
+A client has $10,000 to lend. Pick her tax rate, set the muni's yield, and see which bond leaves her the most.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+- Given: Corporate bond pays 5.0% taxed federally
+- Given: Treasury note pays 4.5% taxed federally
+
+These yields are made up for the example. The tax rates are the real federal marginal rates for 2026. A marginal rate is the rate on her last dollar of income.
+
+Choice: Her federal marginal tax rate
+- Option: 10%
+- Option: 12%
+- Option: 22%
+- Option: 24%
+- Option: 32%
+- Option: 35%
+- Option: 37%
+Slider: Municipal bond yield, tax-free (from 2 to 5, starts at 3.5)
+
+### Yield she keeps after federal tax
+
+This lab counts federal tax only. State tax would help the Treasury note and an in-state muni, and hurt the corporate bond.
+
+### What to notice
+
+- A lower yield is not always a worse deal. Compare what is left after tax.
+- The muni's tax break is worth more as the tax rate climbs. At low rates the taxable bond wins.
+- Tax-equivalent yield is the muni yield divided by (100% minus the tax rate).
+- A muni inside an IRA wastes its tax break. The account is already sheltered, so she gives up yield for nothing.
+
+## Two kinds of municipal bond
+
+A muni is repaid from one of two places: taxes, or the money a project earns.
+
+[Picture: Two kinds of municipal bond. A general obligation bond is repaid from taxes, pays for things like schools and parks, and often needs voter approval. A revenue bond is repaid from the money a project earns, such as tolls and fees from toll roads and airports, and not from taxes.]
+
+Caption: A general obligation bond, or GO, is backed by the issuer's full faith, credit and taxing power. A revenue bond depends on one project earning enough, so it usually carries more risk and pays a little more.
+
+## The credit ladder for corporates
+
+Companies can fail, so rating agencies grade how likely each one is to pay. The lower the grade, the more yield buyers demand.
+
+[Picture: A rating scale. The top row shows Standard and Poor's grades and the bottom row shows Moody's grades. AAA, AA, A and BBB, or Aaa, Aa, A and Baa, are investment grade. BB, B and CCC, or Ba, B and Caa, and anything lower are high yield. Risk and yield rise from left to right.]
+
+Caption: The top row is the S&P scale and the bottom row is Moody's. BBB and Baa are the lowest investment grades. BB or Ba and anything below is high yield, also called speculative or junk, and the scales keep going down past the ones shown.
+
+- A secured bond is backed by something the company owns, such as buildings (a mortgage bond) or planes and railcars (an equipment trust certificate).
+- A debenture is backed only by the company's promise to pay.
+- A subordinated debenture stands in line behind the other debentures, so it pays more.
+
+## Matching the family to the client
+
+The right family depends on her taxes, her need for safety and the risk she can take.
+
+- Client: High tax rate, taxable account. What fits: Municipal bonds. Why: The tax-free interest beats what a taxable bond leaves her, most of all with bonds from her own state.
+- Client: Safety comes first. What fits: Treasuries. Why: She cannot accept a default. The direct US backing fits, and the interest escapes state tax.
+- Client: Wants more income, accepts credit risk. What fits: Corporate bonds. Why: Investment grade suits most. High yield is only for someone who can afford to lose money.
+
+## In your STC course
+
+This lesson supports Chapter 6 (Corporate Debt), Chapter 7 (Municipal Debt) and Chapter 8 (U.S. Treasury and Government Agency Debt).
+
+Tracker topics: Corporate debt; Municipal securities; US government and agency debt; Taxation.
+
+Next: Lesson 5, Stocks in depth
+
+## Worked examples from the lab
+What the page shows at particular settings, worked out by the lesson's own math.
+
+Setting: The starting setting
+- Municipal bond yield, tax-free: 3.5%
+- Her federal marginal tax rate: 24%
+- Corporate bond: 3.80%
+- Treasury note: 3.42%
+- Municipal bond: 3.50%
+- Muni tax-equivalent yield: 4.61%, What a taxable bond must pay to match the muni
+- Keeps the most: Corporate, $380 a year on $10,000, against $350 from the muni
+- In words: At a 24% tax rate the 5.0% corporate still keeps more than the 3.5% muni. The muni only wins once her tax rate is above 30.0%.
+
+Setting: "Municipal bond yield, tax-free" at its lowest
+- Municipal bond yield, tax-free: 2.0%
+- Her federal marginal tax rate: 24%
+- Corporate bond: 3.80%
+- Treasury note: 3.42%
+- Municipal bond: 2.00%
+- Muni tax-equivalent yield: 2.63%, What a taxable bond must pay to match the muni
+- Keeps the most: Corporate, $380 a year on $10,000, against $200 from the muni
+- In words: At a 24% tax rate the 5.0% corporate still keeps more than the 2.0% muni. The muni only wins once her tax rate is above 60.0%.
+
+Setting: "Municipal bond yield, tax-free" at its highest
+- Municipal bond yield, tax-free: 5.0%
+- Her federal marginal tax rate: 24%
+- Corporate bond: 3.80%
+- Treasury note: 3.42%
+- Municipal bond: 5.00%
+- Muni tax-equivalent yield: 6.58%, What a taxable bond must pay to match the muni
+- Keeps the most: Municipal, $500 a year on $10,000, against $380 from the corporate
+- In words: At a 24% tax rate the 5.0% muni keeps more than the 5.0% corporate. A taxable bond would have to pay 6.58% to match it.
+
+Setting: "10%" chosen
+- Municipal bond yield, tax-free: 3.5%
+- Her federal marginal tax rate: 10%
+- Corporate bond: 4.50%
+- Treasury note: 4.05%
+- Municipal bond: 3.50%
+- Muni tax-equivalent yield: 3.89%, What a taxable bond must pay to match the muni
+- Keeps the most: Corporate, $450 a year on $10,000, against $350 from the muni
+- In words: At a 10% tax rate the 5.0% corporate still keeps more than the 3.5% muni. The muni only wins once her tax rate is above 30.0%.
+
+Setting: "12%" chosen
+- Municipal bond yield, tax-free: 3.5%
+- Her federal marginal tax rate: 12%
+- Corporate bond: 4.40%
+- Treasury note: 3.96%
+- Municipal bond: 3.50%
+- Muni tax-equivalent yield: 3.98%, What a taxable bond must pay to match the muni
+- Keeps the most: Corporate, $440 a year on $10,000, against $350 from the muni
+- In words: At a 12% tax rate the 5.0% corporate still keeps more than the 3.5% muni. The muni only wins once her tax rate is above 30.0%.
+
+Setting: "22%" chosen
+- Municipal bond yield, tax-free: 3.5%
+- Her federal marginal tax rate: 22%
+- Corporate bond: 3.90%
+- Treasury note: 3.51%
+- Municipal bond: 3.50%
+- Muni tax-equivalent yield: 4.49%, What a taxable bond must pay to match the muni
+- Keeps the most: Corporate, $390 a year on $10,000, against $350 from the muni
+- In words: At a 22% tax rate the 5.0% corporate still keeps more than the 3.5% muni. The muni only wins once her tax rate is above 30.0%.
+
+Setting: "32%" chosen
+- Municipal bond yield, tax-free: 3.5%
+- Her federal marginal tax rate: 32%
+- Corporate bond: 3.40%
+- Treasury note: 3.06%
+- Municipal bond: 3.50%
+- Muni tax-equivalent yield: 5.15%, What a taxable bond must pay to match the muni
+- Keeps the most: Municipal, $350 a year on $10,000, against $340 from the corporate
+- In words: At a 32% tax rate the 3.5% muni keeps more than the 5.0% corporate. A taxable bond would have to pay 5.15% to match it.
+
+Setting: "35%" chosen
+- Municipal bond yield, tax-free: 3.5%
+- Her federal marginal tax rate: 35%
+- Corporate bond: 3.25%
+- Treasury note: 2.93%
+- Municipal bond: 3.50%
+- Muni tax-equivalent yield: 5.38%, What a taxable bond must pay to match the muni
+- Keeps the most: Municipal, $350 a year on $10,000, against $325 from the corporate
+- In words: At a 35% tax rate the 3.5% muni keeps more than the 5.0% corporate. A taxable bond would have to pay 5.38% to match it.
+
+Setting: "37%" chosen
+- Municipal bond yield, tax-free: 3.5%
+- Her federal marginal tax rate: 37%
+- Corporate bond: 3.15%
+- Treasury note: 2.83%
+- Municipal bond: 3.50%
+- Muni tax-equivalent yield: 5.56%, What a taxable bond must pay to match the muni
+- Keeps the most: Municipal, $350 a year on $10,000, against $315 from the corporate
+- In words: At a 37% tax rate the 3.5% muni keeps more than the 5.0% corporate. A taxable bond would have to pay 5.56% to match it.
+
+## Numbers behind the lab
+The made-up figures the lab is built on, as named in the lesson's code.
+- BRACKETS: [10,12,22,24,32,35,37]. Federal marginal income tax rates for 2026, in percent
+- CORP: 5. Illustrative yields for the two taxable bonds in the lab, in percent
+- TSY: 4.5. Illustrative yields for the two taxable bonds in the lab, in percent
+
+## Words to own (glossary)
+- Full faith and credit: A government's pledge to use its power to tax and borrow to repay a debt.
+- Treasury bill: A US government loan of one year or less that pays no coupon and is bought below par.
+- Treasury note: A US government loan of 2 to 10 years that pays interest every six months.
+- Treasury bond: A US government loan of more than 10 years, up to 30, that pays interest every six months.
+- TIPS: A Treasury security whose principal rises and falls with inflation.
+- Agency security: A bond issued by a federal agency or a government-sponsored company.
+- Pass-through certificate: A share of a pool of home loans that passes the monthly interest and principal payments on to investors.
+- Prepayment risk: The risk that homeowners repay their loans early, usually when rates fall, and return the investor's money sooner than planned.
+- General obligation bond: A municipal bond backed by the issuer's full faith, credit and taxing power.
+- Revenue bond: A municipal bond repaid only from the money a project earns, such as tolls or fees.
+- Secured bond: A corporate bond backed by specific property the company owns.
+- Debenture: A corporate bond backed only by the company's promise to pay.
+- Investment grade: A rating of BBB or Baa and above, which marks a bond as lower in credit risk.
+- Tax-equivalent yield: The taxable yield that leaves the same amount after tax as a tax-free municipal yield.
+
+## Check yourself (the six questions, with the answer key)
+
+Q1. Which of these is backed by the full faith and credit of the US government?
+Topic: Ginnie Mae guarantee
+A. A Fannie Mae bond
+B. A Ginnie Mae pass-through certificate
+C. A Freddie Mac bond
+D. A corporate bond rated AAA
+Answer: B. A Ginnie Mae pass-through certificate
+Why: Ginnie Mae is part of the government, so its securities carry the direct US guarantee. Fannie Mae and Freddie Mac are government-sponsored companies and do not.
+
+Q2. A client with a 32% federal tax rate is offered a municipal bond that yields 3.4%. What taxable yield would leave her the same amount?
+Topic: tax-equivalent yield
+A. 2.3%
+B. 3.4%
+C. 4.5%
+D. 5.0%
+Answer: D. 5.0%
+Why: Divide the muni yield by 100% minus the tax rate: 3.4% divided by 0.68 is 5.0%.
+
+Q3. How is the interest on a Treasury note taxed?
+Topic: Treasury interest taxes
+A. It is free of all income tax
+B. Taxed by the federal government, exempt from state and local tax
+C. Exempt from federal tax, taxed by the state
+D. Taxed by the federal government and by the state
+Answer: B. Taxed by the federal government, exempt from state and local tax
+Why: Treasury interest is taxed federally, but states and cities may not tax it.
+
+Q4. What backs a general obligation bond?
+Topic: general obligation bonds
+A. The tolls or fees from one project
+B. A pool of home loans
+C. The issuer's full faith, credit and taxing power
+D. A guarantee from the US Treasury
+Answer: C. The issuer's full faith, credit and taxing power
+Why: A GO is repaid from taxes. A bond repaid from the tolls or fees of one project is a revenue bond.
+
+Q5. Which bond is the least suitable to hold inside an IRA?
+Topic: munis in an IRA
+A. A corporate bond
+B. A Treasury note
+C. A Ginnie Mae pass-through certificate
+D. A municipal bond
+Answer: D. A municipal bond
+Why: An IRA already shelters interest from tax each year, so the muni's tax break is wasted and she is left with its lower yield.
+
+Q6. A corporate bond is rated BB by S&P. How is it classed?
+Topic: bond ratings
+A. Investment grade
+B. High yield, below investment grade
+C. In default
+D. The highest grade
+Answer: B. High yield, below investment grade
+Why: BBB is the lowest investment grade on the S&P scale. BB and below is high yield, also called speculative or junk.

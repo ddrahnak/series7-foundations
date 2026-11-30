@@ -1,0 +1,306 @@
+SERIES 7 FOUNDATIONS - LESSON 1 OF 9: OWNING VS. LENDING
+Plain-text copy of an interactive lesson, for a reader that cannot run the page.
+The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-1
+This file is generated from the lesson's source. It is a study aid, simplified on purpose.
+
+Big idea: A company that needs money can borrow it or sell a piece of itself. Almost every investment on the Series 7 is a version of one of those two deals.
+
+## Two ways to put money into a company
+
+### Lend to it: Bond (debt)
+
+[Picture: You lend the company 1,000 dollars. The company pays you interest twice a year, then returns your 1,000 dollars at maturity.]
+
+Caption: A bond is a loan. Your money goes in, interest comes back on schedule, and the loan is repaid at the end.
+
+- You are a creditor. The company owes you.
+- You get interest on a set schedule, and your money back on a set date.
+- Your upside is fixed. A great year pays you the same as an average one.
+- If the company fails, you are paid before the owners.
+
+[Picture: Six equal interest payments, one each period, then one large payment when the loan is repaid.]
+
+What you receive: the same interest each period, then your money back.
+
+### Own part of it: Stock (equity)
+
+[Picture: You pay the company for shares. The company pays you dividends only if the board declares them, and there is no date when your money comes back.]
+
+Caption: A stock is a share of ownership. Dividends are a choice, and the company never owes you your money back. To cash out, you sell your shares to another investor.
+
+- You are an owner. You hold a share of the company.
+- You get a share of the profits, called dividends, when the board decides to pay them.
+- Your upside has no ceiling. If the company grows, so does your share.
+- If the company fails, you are paid last.
+
+[Picture: Dividend payments of different sizes, with one period skipped, and no payment of the money back at the end.]
+
+What you receive: dividends that rise, fall or get skipped. Nothing is promised back.
+
+### Fixed vs. no ceiling
+
+[Picture: As the company does better, the bond investor's payoff rises to a fixed level and stays flat, while the stock investor's payoff starts at nothing and keeps rising with no ceiling.]
+
+Caption: The lender's payoff is capped at what was promised. The owner's payoff keeps rising with the company, and falls to nothing if it fails.
+
+### Where the money goes
+
+[Picture: In the primary market the investor's money goes to the company in exchange for new shares or bonds. In the secondary market two investors trade with each other and the company gets nothing.]
+
+Caption: The company receives money only when it first sells a stock or bond. After that, investors trade with each other.
+
+## One year at Brightside Coffee
+
+Brightside is a made-up company. It raised $1,000,000 to open shops. Drag the slider to change how the year went, and watch who ends up with what.
+
+[Picture: Each year the company's profit pays lenders their fixed interest first. Owners get whatever is left.]
+
+Caption: Every year works the same way. Lenders are paid their fixed interest first, and owners get what remains.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+- Given: Lenders bought bonds $400,000 paying 6% a year
+- Given: Owners bought stock $600,000 with no promised payment
+- Option: Bad year
+- Option: Thin year
+- Option: Good year
+- Option: Great year
+Slider: How did the year go? (from -40,000 to 200,000, starts at 96,000)
+- Always shown: Interest owed to lenders -$24,000
+
+### Return on the money each group put in
+
+- -10%
+- 0%
+- +10%
+- +20%
+- +30%
+
+Taxes are left out to keep the picture clear.
+
+### What to notice
+
+- Interest is a bill. The company owes it in good years and bad.
+- Owners get what is left. That can be a lot, nothing, or a loss.
+- This is why bonds are called fixed income, and why stocks carry more risk and more potential reward.
+
+## If Brightside fails, who gets paid first
+
+Years later Brightside has more kinds of investors, and it goes bankrupt. Everything it owns is sold, and the cash is handed out in a strict order. Each group is paid in full before the next group gets a dollar.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+Slider: Everything is sold for (from 0 to 1,300,000, starts at 500,000)
+
+### What to notice
+
+- Creditors come before owners.
+- Among bondholders, secured comes before unsecured, and unsecured before subordinated.
+- Among owners, preferred comes before common.
+- Common stockholders are last in line. That is the price of having no ceiling on the upside.
+
+## Which deal fits the client
+
+The choice between lending and owning starts with what the client needs the money to do.
+
+- Client: Wants set payments and a date for her money back. What fits: Bonds. Why: A bond promises both. In exchange she gives up the chance of a bigger gain.
+- Client: Wants her money to grow over many years. What fits: Stock. Why: Owners share in the company's growth, with no ceiling. She accepts that nothing is promised.
+- Client: Wants income now and growth later. What fits: Some of each. Why: Bonds supply the steady payments, and stock supplies the growth.
+
+## In your STC course
+
+This lesson supports Chapter 4 (Equity Securities), Chapter 5 (Fundamentals of Debt) and Chapter 6 (Corporate Debt). The liquidation order here follows the one in the STC manual.
+
+Tracker topics: Equity securities; Corporate debt.
+
+Next: Lesson 2, Risk and return
+
+## Worked examples from the lab
+What the page shows at particular settings, worked out by the lesson's own math.
+
+Setting: The starting setting
+- Everything is sold for: $500,000
+- Chosen: Good year
+- Profit before paying lenders: $96,000
+- Left for owners: $72,000
+- Lenders (bondholders): +6.0%
+- Owners (stockholders): +12.0%
+- In words: Lenders got their $24,000. Owners keep the remaining $72,000, a 12.0% return against the lenders' 6.0%.
+- In words: Everyone above them is paid in full. Subordinated debenture holders get 50 cents on the dollar. Everyone below gets nothing.
+- Row: 1 - Secured bondholders - Paid in full - Their bonds are backed by specific property, such as the roasting plant. - $200,000 of $200,000 owed
+- Row: 2 - Employees owed wages - Paid in full - Unpaid payroll. - $25,000 of $25,000 owed
+- Row: 3 - Tax authorities - Paid in full - Unpaid taxes. - $25,000 of $25,000 owed
+- Row: 4 - Debenture holders and general creditors - Paid in full - A debenture is a bond backed only by the company's promise to pay. - $200,000 of $200,000 owed
+- Row: 5 - Subordinated debenture holders - Paid 50% - They agreed to stand behind the other lenders in exchange for a higher interest rate. - $50,000 of $100,000 owed
+- Row: 6 - Preferred stockholders - Gets nothing - Owners who are paid ahead of common stockholders. - $0 of $150,000 owed
+- Row: 7 - Common stockholders - Gets nothing - They put in $600,000 and get whatever is left. - $0 back on $600,000 invested
+
+Setting: "How did the year go?" at its lowest
+- Everything is sold for: $500,000
+- Chosen: Bad year
+- Profit before paying lenders: -$40,000
+- Left for owners: -$64,000
+- Lenders (bondholders): +6.0%
+- Owners (stockholders): -10.7%
+- In words: The company lost $40,000 and still owes lenders $24,000. Owners absorb all of it and end the year $64,000 down.
+- In words: Everyone above them is paid in full. Subordinated debenture holders get 50 cents on the dollar. Everyone below gets nothing.
+- Row: 1 - Secured bondholders - Paid in full - Their bonds are backed by specific property, such as the roasting plant. - $200,000 of $200,000 owed
+- Row: 2 - Employees owed wages - Paid in full - Unpaid payroll. - $25,000 of $25,000 owed
+- Row: 3 - Tax authorities - Paid in full - Unpaid taxes. - $25,000 of $25,000 owed
+- Row: 4 - Debenture holders and general creditors - Paid in full - A debenture is a bond backed only by the company's promise to pay. - $200,000 of $200,000 owed
+- Row: 5 - Subordinated debenture holders - Paid 50% - They agreed to stand behind the other lenders in exchange for a higher interest rate. - $50,000 of $100,000 owed
+- Row: 6 - Preferred stockholders - Gets nothing - Owners who are paid ahead of common stockholders. - $0 of $150,000 owed
+- Row: 7 - Common stockholders - Gets nothing - They put in $600,000 and get whatever is left. - $0 back on $600,000 invested
+
+Setting: "How did the year go?" at its highest
+- Everything is sold for: $500,000
+- Chosen: Great year
+- Profit before paying lenders: $200,000
+- Left for owners: $176,000
+- Lenders (bondholders): +6.0%
+- Owners (stockholders): +29.3%
+- In words: Lenders got their $24,000. Owners keep the remaining $176,000, a 29.3% return against the lenders' 6.0%.
+- In words: Everyone above them is paid in full. Subordinated debenture holders get 50 cents on the dollar. Everyone below gets nothing.
+- Row: 1 - Secured bondholders - Paid in full - Their bonds are backed by specific property, such as the roasting plant. - $200,000 of $200,000 owed
+- Row: 2 - Employees owed wages - Paid in full - Unpaid payroll. - $25,000 of $25,000 owed
+- Row: 3 - Tax authorities - Paid in full - Unpaid taxes. - $25,000 of $25,000 owed
+- Row: 4 - Debenture holders and general creditors - Paid in full - A debenture is a bond backed only by the company's promise to pay. - $200,000 of $200,000 owed
+- Row: 5 - Subordinated debenture holders - Paid 50% - They agreed to stand behind the other lenders in exchange for a higher interest rate. - $50,000 of $100,000 owed
+- Row: 6 - Preferred stockholders - Gets nothing - Owners who are paid ahead of common stockholders. - $0 of $150,000 owed
+- Row: 7 - Common stockholders - Gets nothing - They put in $600,000 and get whatever is left. - $0 back on $600,000 invested
+
+Setting: "Everything is sold for" at its lowest
+- Everything is sold for: $0
+- Chosen: Good year
+- Profit before paying lenders: $96,000
+- Left for owners: $72,000
+- Lenders (bondholders): +6.0%
+- Owners (stockholders): +12.0%
+- In words: Lenders got their $24,000. Owners keep the remaining $72,000, a 12.0% return against the lenders' 6.0%.
+- In words: There is nothing to hand out. Every group gets nothing.
+- Row: 1 - Secured bondholders - Gets nothing - Their bonds are backed by specific property, such as the roasting plant. - $0 of $200,000 owed
+- Row: 2 - Employees owed wages - Gets nothing - Unpaid payroll. - $0 of $25,000 owed
+- Row: 3 - Tax authorities - Gets nothing - Unpaid taxes. - $0 of $25,000 owed
+- Row: 4 - Debenture holders and general creditors - Gets nothing - A debenture is a bond backed only by the company's promise to pay. - $0 of $200,000 owed
+- Row: 5 - Subordinated debenture holders - Gets nothing - They agreed to stand behind the other lenders in exchange for a higher interest rate. - $0 of $100,000 owed
+- Row: 6 - Preferred stockholders - Gets nothing - Owners who are paid ahead of common stockholders. - $0 of $150,000 owed
+- Row: 7 - Common stockholders - Gets nothing - They put in $600,000 and get whatever is left. - $0 back on $600,000 invested
+
+Setting: "Everything is sold for" at its highest
+- Everything is sold for: $1,300,000
+- Chosen: Good year
+- Profit before paying lenders: $96,000
+- Left for owners: $72,000
+- Lenders (bondholders): +6.0%
+- Owners (stockholders): +12.0%
+- In words: Lenders got their $24,000. Owners keep the remaining $72,000, a 12.0% return against the lenders' 6.0%.
+- In words: Every creditor and the preferred stockholders are paid in full. Common stockholders get the remaining $600,000, which is 100% of what they put in.
+- Row: 1 - Secured bondholders - Paid in full - Their bonds are backed by specific property, such as the roasting plant. - $200,000 of $200,000 owed
+- Row: 2 - Employees owed wages - Paid in full - Unpaid payroll. - $25,000 of $25,000 owed
+- Row: 3 - Tax authorities - Paid in full - Unpaid taxes. - $25,000 of $25,000 owed
+- Row: 4 - Debenture holders and general creditors - Paid in full - A debenture is a bond backed only by the company's promise to pay. - $200,000 of $200,000 owed
+- Row: 5 - Subordinated debenture holders - Paid in full - They agreed to stand behind the other lenders in exchange for a higher interest rate. - $100,000 of $100,000 owed
+- Row: 6 - Preferred stockholders - Paid in full - Owners who are paid ahead of common stockholders. - $150,000 of $150,000 owed
+- Row: 7 - Common stockholders - Gets $600,000 - They put in $600,000 and get whatever is left. - $600,000 back on $600,000 invested
+
+Setting: "Thin year" chosen
+- Everything is sold for: $500,000
+- Chosen: Thin year
+- Profit before paying lenders: $24,000
+- Left for owners: $0
+- Lenders (bondholders): +6.0%
+- Owners (stockholders): 0.0%
+- In words: Every dollar of profit went to lenders. Owners earned nothing.
+- In words: Everyone above them is paid in full. Subordinated debenture holders get 50 cents on the dollar. Everyone below gets nothing.
+- Row: 1 - Secured bondholders - Paid in full - Their bonds are backed by specific property, such as the roasting plant. - $200,000 of $200,000 owed
+- Row: 2 - Employees owed wages - Paid in full - Unpaid payroll. - $25,000 of $25,000 owed
+- Row: 3 - Tax authorities - Paid in full - Unpaid taxes. - $25,000 of $25,000 owed
+- Row: 4 - Debenture holders and general creditors - Paid in full - A debenture is a bond backed only by the company's promise to pay. - $200,000 of $200,000 owed
+- Row: 5 - Subordinated debenture holders - Paid 50% - They agreed to stand behind the other lenders in exchange for a higher interest rate. - $50,000 of $100,000 owed
+- Row: 6 - Preferred stockholders - Gets nothing - Owners who are paid ahead of common stockholders. - $0 of $150,000 owed
+- Row: 7 - Common stockholders - Gets nothing - They put in $600,000 and get whatever is left. - $0 back on $600,000 invested
+
+## Numbers behind the lab
+The made-up figures the lab is built on, as named in the lesson's code.
+- INTEREST: 24000. Brightside Coffee, a made-up company: $400,000 of bonds paying 6% a year, and $600,000 of stock
+- DEBT: 400000. Brightside Coffee, a made-up company: $400,000 of bonds paying 6% a year, and $600,000 of stock
+- EQUITY: 600000. Brightside Coffee, a made-up company: $400,000 of bonds paying 6% a year, and $600,000 of stock
+- TIERS, in order:
+1. Secured bondholders, owed $200,000. Their bonds are backed by specific property, such as the roasting plant.
+2. Employees owed wages, owed $25,000. Unpaid payroll.
+3. Tax authorities, owed $25,000. Unpaid taxes.
+4. Debenture holders and general creditors, owed $200,000. A debenture is a bond backed only by the company's promise to pay.
+5. Subordinated debenture holders, owed $100,000. They agreed to stand behind the other lenders in exchange for a higher interest rate.
+6. Preferred stockholders, owed $150,000. Owners who are paid ahead of common stockholders.
+7. Common stockholders, invested $600,000. They put in $600,000 and get whatever is left.
+
+## Words to own (glossary)
+- Issuer: The company or government that sells a security to raise money.
+- Security: An investment you can buy and sell, such as a stock or a bond.
+- Bond: A loan from an investor to an issuer. The issuer pays interest and returns the loan on a set date.
+- Par value (principal): The amount a bond pays back at the end. For most bonds it is $1,000.
+- Coupon: A bond's stated yearly interest rate. A 6% coupon on a $1,000 bond pays $60 a year.
+- Maturity: The date a bond's principal is paid back.
+- Stock (equity): A share of ownership in a company.
+- Dividend: A payment of profits to stockholders. The board of directors decides whether to pay one.
+- Creditor: Someone the company owes money to. Bondholders are creditors.
+- Debenture: A bond backed only by the issuer's promise to pay, with no specific property behind it.
+- Preferred stock: Stock that pays a fixed dividend and ranks ahead of common stock, usually without a vote.
+- Primary market: Where a security is first sold and the issuer receives the money.
+- Secondary market: Where investors trade securities with each other.
+
+## Check yourself (the six questions, with the answer key)
+
+Q1. Brightside has a terrible year and earns no profit. Who is it still legally required to pay?
+Topic: interest is a debt
+A. Common stockholders
+B. Preferred stockholders
+C. Bondholders
+D. No one, because there is no profit
+Answer: C. Bondholders
+Why: Interest is a debt. The company owes it whether or not it made money. Dividends, common or preferred, are paid only when the board declares them.
+
+Q2. A client wants a set payment every six months and her money back in ten years. Which fits best?
+Topic: what a bond promises
+A. Common stock
+B. Preferred stock
+C. A bond
+D. Any of these
+Answer: C. A bond
+Why: Only a bond promises both scheduled interest and the return of principal at maturity. Preferred stock pays a fixed dividend, but it has no maturity date and the dividend is not a debt.
+
+Q3. Brightside's profit triples. Which group gains the most?
+Topic: who gains from growth
+A. Bondholders, because their interest rises with profit
+B. Common stockholders, because they own what is left after interest
+C. Both groups gain equally
+D. Debenture holders
+Answer: B. Common stockholders, because they own what is left after interest
+Why: Bond interest is fixed, so the extra profit flows to the owners.
+
+Q4. Brightside is liquidated. Which order of payment is correct?
+Topic: liquidation order
+A. Common stock, preferred stock, debentures, secured bonds
+B. Secured bonds, debentures, preferred stock, common stock
+C. Debentures, secured bonds, common stock, preferred stock
+D. Preferred stock, secured bonds, debentures, common stock
+Answer: B. Secured bonds, debentures, preferred stock, common stock
+Why: Creditors before owners. Secured before unsecured. Preferred before common.
+
+Q5. A client buys 100 shares of Brightside on the stock exchange from another investor. How much of her money goes to Brightside?
+Topic: secondary market trades
+A. All of it
+B. Half of it
+C. None of it
+D. Only the commission
+Answer: C. None of it
+Why: This is a secondary market trade between two investors. Brightside received its money when it first sold the shares in the primary market.
+
+Q6. Which statement about a bondholder is true?
+Topic: bondholders are creditors
+A. She owns part of the company
+B. She is a creditor of the company
+C. She votes for the board of directors
+D. Her payment depends on the board declaring it
+Answer: B. She is a creditor of the company
+Why: A bondholder has lent money to the company. She is owed interest and principal, and she has no ownership or vote.

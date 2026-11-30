@@ -1,0 +1,261 @@
+SERIES 7 FOUNDATIONS - LESSON 5 OF 9: STOCKS IN DEPTH
+Plain-text copy of an interactive lesson, for a reader that cannot run the page.
+The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-5
+This file is generated from the lesson's source. It is a study aid, simplified on purpose.
+
+Big idea: Common stock is the owner's share: a vote, no promises and no ceiling. Preferred stock gives up the vote and the upside for a fixed dividend that is paid first, so it acts more like a bond than a stock.
+
+## Counting the shares
+
+A company's shares are counted three ways. Here is an example company.
+
+[Picture: An example company. Authorized shares: 1,000,000, the most it may ever sell. Issued shares: 600,000, sold to investors so far. Outstanding shares: 550,000, still held by investors. The 50,000 share gap between issued and outstanding is treasury stock.]
+
+Caption: Treasury stock is stock the company sold and later bought back. Issued minus treasury equals outstanding. Treasury shares get no vote and no dividend. These numbers are made up.
+
+## Common and preferred, side by side
+
+Both are ownership, but they make very different deals.
+
+[Picture: A table comparing common and preferred stock. Vote: common votes and elects the board, preferred usually has no vote. Dividend: common varies and can be skipped, preferred is fixed and paid before common. If the company fails: common is paid last, preferred is paid ahead of common but behind all lenders. Price follows: company profits for common, interest rates for preferred.]
+
+Caption: A preferred dividend is stated as a percentage of par, which is often $100. A 6% preferred with $100 par pays $6 a share each year, in good years and great ones alike.
+
+### Kinds of preferred
+
+- Cumulative: skipped dividends pile up, and all of them must be paid before common gets anything.
+- Convertible: the holder can swap each share for a set number of common shares. With $100 par and a $25 conversion price, that is 4 common shares.
+- Callable: the company can buy the shares back at a set price. It tends to do so after rates fall, so callable preferred pays a higher dividend to make up for it.
+- Participating: the holder can receive an extra dividend in a very good year.
+
+## What happens after a skipped dividend
+
+A company with preferred stock has had some lean years. Choose the kind of preferred, the number of years skipped and the cash the board pays out this year.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+- Given: Preferred stock 10,000 shares 6% dividend on $100 par
+- Given: Preferred dividend $60,000 each year
+
+This company and its numbers are made up for the example.
+
+Choice: Kind of preferred
+- Option: Cumulative
+- Option: Non-cumulative
+Choice: Years of dividends skipped before this one
+- Option: None
+- Option: 1 year
+- Option: 2 years
+- Option: 3 years
+Slider: Dividends the board pays this year (from 0 to 400,000, starts at 100,000)
+
+### Who gets the cash
+
+### What to notice
+
+- A skipped preferred dividend is not a default. A skipped bond interest payment is.
+- Cumulative preferred must be caught up in full before common gets a cent.
+- Preferred prices fall when interest rates rise, the same way bond prices do.
+- Stockholders elect the board. The board decides whether to pay a dividend. Stockholders never vote on dividends.
+
+## How the vote is counted
+
+One share gives one vote for each open seat on the board. An investor owns 100 shares and three seats are open. There are two ways to count her votes.
+
+[Picture: An investor with 100 shares votes for three board seats. Under statutory voting she can give at most 100 votes to each seat. Under cumulative voting she has 300 votes in total and can place them anywhere, including all 300 on one seat.]
+
+Caption: Both methods give her 300 votes in total. Cumulative voting lets her stack them on one candidate, which gives small stockholders a better chance of winning a seat.
+
+## The four dividend dates
+
+A cash dividend has four dates. The one that matters to a buyer is the ex-dividend date: the first day the stock trades without the dividend.
+
+[Picture: A timeline of a cash dividend. First the declaration date, when the board announces the dividend. Then the ex-dividend date and the record date, which fall on the same day. To get the dividend, buy by the business day before. Last, the payable date, when the cash goes out.]
+
+Caption: A stock trade settles one business day after it is made. Buy the day before the record date and she is an owner on the record date. Buy on the ex-dividend date or later and the seller keeps the dividend.
+
+- The board sets the declaration, record and payable dates. The ex-dividend date is set by market rules, not by the company.
+- For a normal cash dividend, the ex-dividend date is the record date itself when that is a business day. Older study material puts it one business day earlier, from when trades took two days to settle.
+- On the ex-dividend date the stock usually opens lower by about the amount of the dividend.
+- Cash dividends are taxed in the year they are paid. Qualified dividends, which cover most dividends from US companies held long enough, are taxed at the lower capital gains rates.
+
+## Rights and warrants
+
+Both let the holder buy new stock from the company at a set price. They differ in who gets them, how long they last and where the price is set.
+
+[Picture: Rights go to current stockholders, last a few weeks, and have a price below the market price. Warrants come attached to a new bond or preferred stock, last for years, and have a price above the market price when issued.]
+
+Caption: The price for a warrant is above the market price on the day it is issued. It only becomes worth using if the stock climbs past it.
+
+- When a company sells more shares, each current stockholder's slice gets smaller. A preemptive right lets her buy enough new shares to keep the same slice.
+- A warrant is a sweetener. Adding it to a new bond or preferred stock lets the company pay a lower rate.
+- Neither one votes or receives dividends. Both can be sold to another investor.
+
+## Matching the stock to the client
+
+The right kind of stock depends on whether she wants growth, income or some of each.
+
+- Client: Wants growth, has many years. What fits: Common stock. Why: She can live with big price swings in exchange for the chance of a much higher return.
+- Client: Wants steady income. What fits: Preferred stock. Why: She accepts little growth, and a price that falls when interest rates rise, for a fixed dividend.
+- Client: Wants income now and some growth. What fits: Convertible preferred. Why: She takes a lower dividend in exchange for the choice to swap into common stock if it climbs.
+
+## In your STC course
+
+This lesson supports Chapter 4 (Equity Securities).
+
+Tracker topics: Equity securities.
+
+Not covered here: stock splits, American depositary receipts (ADRs) and restricted stock. Chapter 4 teaches them.
+
+Next: Lesson 6, Packaged products
+
+## Worked examples from the lab
+What the page shows at particular settings, worked out by the lesson's own math.
+
+Setting: The starting setting
+- Dividends the board pays this year: $100,000
+- Kind of preferred: Cumulative
+- Years of dividends skipped before this one: 2 years
+- Preferred stockholders: $100,000
+- Common stockholders: $0
+- Preferred comes first for: $180,000, This year's $60,000 plus $120,000 from 2 skipped years
+- Still owed to preferred: $80,000, Carried forward to next year
+- In words: Preferred comes first for $180,000, so all $100,000 goes to preferred and common gets nothing. The other $80,000 carries forward.
+
+Setting: "Dividends the board pays this year" at its lowest
+- Dividends the board pays this year: $0
+- Kind of preferred: Cumulative
+- Years of dividends skipped before this one: 2 years
+- Preferred stockholders: $0
+- Common stockholders: $0
+- Preferred comes first for: $180,000, This year's $60,000 plus $120,000 from 2 skipped years
+- Still owed to preferred: $180,000, Carried forward to next year
+- In words: The board pays nothing. This is not a default, but the full $180,000 carries forward and stays ahead of common.
+
+Setting: "Dividends the board pays this year" at its highest
+- Dividends the board pays this year: $400,000
+- Kind of preferred: Cumulative
+- Years of dividends skipped before this one: 2 years
+- Preferred stockholders: $180,000
+- Common stockholders: $220,000
+- Preferred comes first for: $180,000, This year's $60,000 plus $120,000 from 2 skipped years
+- Still owed to preferred: $0, Preferred is paid in full
+- In words: Preferred is caught up in full: $180,000, counting 2 skipped years. Common gets the remaining $220,000.
+
+Setting: "Non-cumulative" chosen
+- Dividends the board pays this year: $100,000
+- Kind of preferred: Non-cumulative
+- Years of dividends skipped before this one: 2 years
+- Preferred stockholders: $60,000
+- Common stockholders: $40,000
+- Preferred comes first for: $60,000, This year's dividend only. The skipped years are not owed.
+- Preferred goes without: $0, Preferred is paid in full
+- In words: The 2 skipped years are gone. Preferred gets only this year's $60,000. Common gets the remaining $40,000.
+
+Setting: "None" chosen
+- Dividends the board pays this year: $100,000
+- Kind of preferred: Cumulative
+- Years of dividends skipped before this one: None
+- Preferred stockholders: $60,000
+- Common stockholders: $40,000
+- Preferred comes first for: $60,000, This year's dividend only
+- Still owed to preferred: $0, Preferred is paid in full
+- In words: No dividends were skipped. Preferred gets its $60,000 first. Common gets the remaining $40,000.
+
+Setting: "1 year" chosen
+- Dividends the board pays this year: $100,000
+- Kind of preferred: Cumulative
+- Years of dividends skipped before this one: 1 year
+- Preferred stockholders: $100,000
+- Common stockholders: $0
+- Preferred comes first for: $120,000, This year's $60,000 plus $60,000 from 1 skipped year
+- Still owed to preferred: $20,000, Carried forward to next year
+- In words: Preferred comes first for $120,000, so all $100,000 goes to preferred and common gets nothing. The other $20,000 carries forward.
+
+Setting: "3 years" chosen
+- Dividends the board pays this year: $100,000
+- Kind of preferred: Cumulative
+- Years of dividends skipped before this one: 3 years
+- Preferred stockholders: $100,000
+- Common stockholders: $0
+- Preferred comes first for: $240,000, This year's $60,000 plus $180,000 from 3 skipped years
+- Still owed to preferred: $140,000, Carried forward to next year
+- In words: Preferred comes first for $240,000, so all $100,000 goes to preferred and common gets nothing. The other $140,000 carries forward.
+
+## Numbers behind the lab
+The made-up figures the lab is built on, as named in the lesson's code.
+- SHARES: 10000. The made-up preferred stock in the lab: 10,000 shares, $100 par, 6% dividend
+- PAR: 100. The made-up preferred stock in the lab: 10,000 shares, $100 par, 6% dividend
+- RATE: 6. The made-up preferred stock in the lab: 10,000 shares, $100 par, 6% dividend
+
+## Words to own (glossary)
+- Authorized shares: The most shares a company is allowed to sell.
+- Issued shares: Shares the company has sold to investors at some point.
+- Outstanding shares: Issued shares that investors still hold: issued minus treasury stock.
+- Treasury stock: Shares the company sold and later bought back, which get no vote and no dividend.
+- Cumulative preferred: Preferred stock whose skipped dividends must all be paid before common gets any dividend.
+- Convertible preferred: Preferred stock the holder can swap for a set number of common shares.
+- Callable preferred: Preferred stock the company can buy back at a set price.
+- Statutory voting: A voting method that limits a holder to one vote per share for each open seat.
+- Cumulative voting: A voting method that lets a holder place all of her votes on one candidate or spread them out.
+- Ex-dividend date: The first day a stock trades without its coming dividend.
+- Record date: The day a company checks its list of owners to see who gets the dividend.
+- Preemptive right: A current stockholder's right to buy new shares first and keep the same slice of the company.
+- Right: A short-term chance for current stockholders to buy new shares below the market price.
+- Warrant: A long-term chance to buy stock from the company at a price set above the market price when issued.
+
+## Check yourself (the six questions, with the answer key)
+
+Q1. A company is authorized to sell 1,000,000 shares. It has issued 600,000 and bought back 50,000. How many shares are outstanding?
+Topic: outstanding shares
+A. 50,000
+B. 550,000
+C. 600,000
+D. 950,000
+Answer: B. 550,000
+Why: Outstanding is issued minus treasury stock: 600,000 minus 50,000 is 550,000. The authorized number does not matter here.
+
+Q2. A 6% cumulative preferred stock with $100 par has skipped its dividend for two years. How much per share must it pay this year before common gets any dividend?
+Topic: cumulative preferred
+A. $6
+B. $12
+C. $18
+D. $24
+Answer: C. $18
+Why: It owes $6 for each of the two skipped years plus $6 for this year, which is $18.
+
+Q3. An investor owns 100 shares and three board seats are open. Under cumulative voting, what is the most she can give one candidate?
+Topic: cumulative voting
+A. 33 votes
+B. 100 votes
+C. 300 votes
+D. 900 votes
+Answer: C. 300 votes
+Why: She has 100 shares times three seats, or 300 votes, and cumulative voting lets her put all of them on one candidate.
+
+Q4. A cash dividend has a record date of Thursday. Every day that week is a business day. What is the last day to buy the stock in a regular trade and still get the dividend?
+Topic: ex-dividend date
+A. Tuesday
+B. Wednesday
+C. Thursday
+D. Friday
+Answer: B. Wednesday
+Why: The ex-dividend date is the record date, Thursday. A trade settles one business day later, so she must buy by Wednesday to be an owner on Thursday.
+
+Q5. Which statement about rights and warrants is true?
+Topic: rights and warrants
+A. Rights last for years and warrants last a few weeks
+B. Both pay dividends until they are used
+C. Rights are short-term with a price below the market, and warrants are long-term with a price above it
+D. Rights go to bond buyers and warrants go to current stockholders
+Answer: C. Rights are short-term with a price below the market, and warrants are long-term with a price above it
+Why: Rights give current stockholders a few weeks to buy below the market price. Warrants last for years and start with a price above the market.
+
+Q6. Interest rates rise. What most likely happens to the price of a preferred stock?
+Topic: preferred and interest rates
+A. It rises
+B. It falls
+C. It does not change
+D. It returns to par
+Answer: B. It falls
+Why: A preferred dividend is fixed, like a bond's interest. When new investments pay more, the old fixed payment is worth less, so the price falls.

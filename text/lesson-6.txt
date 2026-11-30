@@ -1,0 +1,231 @@
+SERIES 7 FOUNDATIONS - LESSON 6 OF 9: PACKAGED PRODUCTS
+Plain-text copy of an interactive lesson, for a reader that cannot run the page.
+The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-6
+This file is generated from the lesson's source. It is a study aid, simplified on purpose.
+
+Big idea: A packaged product pools many investors' money into one portfolio that a professional runs. Mutual funds, exchange-traded funds and variable annuities differ in how you buy them, what they cost and how they are taxed, and every cost comes straight out of the return.
+
+## What a fund is
+
+One investor with a small amount cannot buy hundreds of stocks. A fund lets many investors do it together.
+
+[Picture: Three investors each put money into one fund. The fund is one shared pool, and it holds many different stocks and bonds.]
+
+Caption: Each investor owns shares of the pool, not the stocks and bonds inside it. Net asset value, or NAV, is what one share of the pool is worth: everything the fund holds, minus what it owes, divided by the number of shares.
+
+## Three ways a fund trades
+
+Funds look alike on the inside. The difference is who you buy from and what price you get.
+
+[Picture: A table of three kinds of fund. A mutual fund, also called an open-end fund, is bought from the fund itself at net asset value plus any sales charge, and is priced once a day. A closed-end fund is bought on an exchange at a market price that can move away from net asset value, and is priced all day. An exchange-traded fund is bought on an exchange at a market price close to net asset value, and is priced all day.]
+
+Caption: ETF stands for exchange-traded fund. On an exchange she buys from another investor at whatever price the market sets. A closed-end fund's price can sit well above or below its NAV.
+
+- A mutual fund makes new shares when she buys and takes them back when she sells. Taking them back is called redeeming.
+- Her mutual fund order gets the next NAV worked out after it arrives, which happens after the market closes. This is forward pricing. Nobody can buy at an earlier price.
+- A closed-end fund sells a set number of shares once. After that, the shares trade between investors.
+- Most ETFs follow an index and have low yearly fees. An ETF can be bought on margin and sold short. A mutual fund cannot.
+- A unit investment trust, or UIT, buys a fixed set of holdings and keeps it until a set end date.
+
+## When you pay
+
+A mutual fund can charge in three places: when she buys, every year she holds, and when she sells. Share classes mix those differently.
+
+[Picture: Three mutual fund share classes over time. Class A has a sales charge up front and then low yearly fees. Class B has no charge up front, higher yearly fees, and a charge for selling early that shrinks to zero. Class C has no charge up front and higher yearly fees for as long as she holds.]
+
+Caption: Time runs left to right, and a thicker band means higher yearly fees. Class A tends to suit a large amount held for many years. Class C tends to suit a short stay.
+
+- The expense ratio is the fund's yearly costs as a percentage of its assets. It is taken out of the fund before she sees her return.
+- A 12b-1 fee is the part of the expense ratio that pays for selling the fund. It is capped at 0.75% a year, plus up to 0.25% for service.
+- The most a fund may take as a sales charge is 8.5% of the price paid.
+- A fund can call itself no-load only if it has no sales charge and its 12b-1 and service fees total 0.25% or less.
+
+## The sales charge and the breakpoint
+
+A client is buying Class A shares. The more she invests, the lower the sales charge. Each step down is called a breakpoint.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+- Given: Fund NAV $19.00 per share
+- Given: Sales charge 5% to 1% by size of purchase
+
+This fund and its breakpoint schedule are made up for the example. Every fund sets its own.
+
+- Option: $10,000
+- Option: $48,000
+- Option: $50,000
+- Option: $250,000
+Slider: Amount she invests (from 5,000 to 300,000, starts at 48,000)
+
+### The fund's breakpoint schedule
+
+### What to notice
+
+- The sales charge is a percentage of the price she pays, not of the NAV. The price she pays is called the public offering price, or POP.
+- A bigger purchase earns a lower sales charge, and the client must be told about it.
+- A letter of intent lets her reach a breakpoint with purchases spread over 13 months.
+- Selling an amount just under a breakpoint to earn the bigger sales charge is a violation called a breakpoint sale.
+
+## A variable annuity has two phases
+
+An annuity is a contract with an insurance company. She pays in now, and it pays her an income later, often for the rest of her life.
+
+[Picture: An annuity has two phases. In the accumulation phase, during the working years, she pays in and the money grows tax-deferred. In the payout phase, in retirement, it pays her income for life. Below, two kinds are compared. With a fixed annuity the insurer takes the investment risk, the rate is guaranteed and the money sits in the insurer's general account. With a variable annuity the investor takes the risk, the value moves with markets and the money sits in a separate account.]
+
+Caption: Tax-deferred means no tax is due on the growth until money comes out. In a variable annuity her money goes into fund-like choices held in a separate account, apart from the insurance company's own money.
+
+- Because the investor takes the risk, a variable annuity is a security as well as an insurance product. It is sold with a prospectus, by someone licensed for both.
+- When earnings come out, they are taxed as ordinary income, not at the lower capital gains rates.
+- Earnings taken out before age 59 1/2 usually also owe a 10% federal tax penalty.
+- Leaving in the early years usually costs a surrender charge, which typically fades away over six to eight years.
+- An IRA is already tax-deferred, so a variable annuity inside one adds no tax benefit.
+
+## Matching the package to the client
+
+The right package depends on how long she will hold it, how much cost matters and what she needs it to do.
+
+- Client: Invests for many years. What fits: Mutual fund, Class A. Why: She wants a diversified, managed portfolio. A long holding period spreads the up-front charge thin, and larger amounts earn breakpoints.
+- Client: Watches every cost. What fits: ETF. Why: She wants low yearly fees and the freedom to buy or sell at any time during the day.
+- Client: Has filled her retirement plans. What fits: Variable annuity. Why: She has many years before she needs the money and wants income for life. It does not fit someone who may need the money soon.
+
+## In your STC course
+
+This lesson supports Chapter 9 (Investment Companies) and Chapter 10 (Variable Products).
+
+Tracker topics: Mutual funds, ETFs and other investment companies; Variable annuities and insurance products.
+
+Not covered here: the assumed interest rate, the ways an annuity can pay out, and variable life insurance. Chapter 10 teaches them.
+
+Next: Lesson 7, Options
+
+## Worked examples from the lab
+What the page shows at particular settings, worked out by the lesson's own math.
+
+Setting: The starting setting
+- Amount she invests: $48,000
+- Chosen: $48,000
+- Sales charge: 4%, $1,920 of her $48,000
+- Price per share: $19.79, NAV of $19.00 plus the sales charge
+- Put to work: $46,080, What is left to buy shares
+- Shares bought: 2,425, Amount divided by price
+- In words: At $48,000 she pays 4% and gets 2,425 shares. Just $2,000 more reaches the $50,000 breakpoint, where the charge drops to 3% and she would get 2,553 shares. She must be told.
+
+Setting: "Amount she invests" at its lowest
+- Amount she invests: $5,000
+- Sales charge: 5%, $250 of her $5,000
+- Price per share: $20.00, NAV of $19.00 plus the sales charge
+- Put to work: $4,750, What is left to buy shares
+- Shares bought: 250, Amount divided by price
+- In words: At $5,000 she pays 5%: $250 goes to the sales charge and the rest buys 250 shares. The next breakpoint is $25,000, where the charge drops to 4%.
+
+Setting: "Amount she invests" at its highest
+- Amount she invests: $300,000
+- Sales charge: 1%, $3,000 of her $300,000
+- Price per share: $19.19, NAV of $19.00 plus the sales charge
+- Put to work: $297,000, What is left to buy shares
+- Shares bought: 15,632, Amount divided by price
+- In words: At $300,000 she pays 1%, the lowest rate on this schedule. Of her money, $3,000 goes to the sales charge and the rest buys 15,632 shares.
+
+Setting: "$10,000" chosen
+- Amount she invests: $10,000
+- Chosen: $10,000
+- Sales charge: 5%, $500 of her $10,000
+- Price per share: $20.00, NAV of $19.00 plus the sales charge
+- Put to work: $9,500, What is left to buy shares
+- Shares bought: 500, Amount divided by price
+- In words: At $10,000 she pays 5%: $500 goes to the sales charge and the rest buys 500 shares. The next breakpoint is $25,000, where the charge drops to 4%.
+
+Setting: "$50,000" chosen
+- Amount she invests: $50,000
+- Chosen: $50,000
+- Sales charge: 3%, $1,500 of her $50,000
+- Price per share: $19.59, NAV of $19.00 plus the sales charge
+- Put to work: $48,500, What is left to buy shares
+- Shares bought: 2,553, Amount divided by price
+- In words: At $50,000 she pays 3%: $1,500 goes to the sales charge and the rest buys 2,553 shares. The next breakpoint is $100,000, where the charge drops to 2%.
+
+Setting: "$250,000" chosen
+- Amount she invests: $250,000
+- Chosen: $250,000
+- Sales charge: 1%, $2,500 of her $250,000
+- Price per share: $19.19, NAV of $19.00 plus the sales charge
+- Put to work: $247,500, What is left to buy shares
+- Shares bought: 13,026, Amount divided by price
+- In words: At $250,000 she pays 1%, the lowest rate on this schedule. Of her money, $2,500 goes to the sales charge and the rest buys 13,026 shares.
+
+## Numbers behind the lab
+The made-up figures the lab is built on, as named in the lesson's code.
+- NAV: 19. The made-up Class A fund in the lab: net asset value per share, in dollars
+- SCHEDULE: [[0,5],[25000,4],[50000,3],[100000,2],[250000,1]]. Its made-up breakpoint schedule: [smallest amount for the step, sales charge in percent]
+
+## Words to own (glossary)
+- Net asset value (NAV): What one share of a fund is worth: its holdings minus what it owes, divided by its shares.
+- Public offering price (POP): What a buyer pays for a mutual fund share: the NAV plus any sales charge.
+- Sales charge: A fee for buying or selling a fund, also called a load, that pays the firm and person who sold it.
+- Breakpoint: A purchase size at which a fund's sales charge steps down.
+- Letter of intent: A promise to invest enough over 13 months to reach a breakpoint, which earns the lower charge from the first purchase.
+- Expense ratio: A fund's yearly costs as a percentage of its assets.
+- 12b-1 fee: A yearly fee inside the expense ratio that pays for selling and marketing the fund.
+- Forward pricing: The rule that a mutual fund order gets the next NAV calculated after the order arrives.
+- Closed-end fund: A fund that sells a set number of shares once, which then trade on an exchange at a market price.
+- Exchange-traded fund (ETF): A fund whose shares trade on an exchange all day, usually built to follow an index.
+- Variable annuity: An insurance contract whose value and payments rise and fall with investments the owner chooses.
+- Separate account: The pool that holds variable annuity investments apart from the insurance company's own money.
+- Accumulation phase: The years when the owner pays into an annuity and it grows tax-deferred.
+- Surrender charge: A fee for taking money out of an annuity in its early years.
+
+## Check yourself (the six questions, with the answer key)
+
+Q1. A mutual fund has a NAV of $19.00 and a sales charge of 5%. What is its public offering price?
+Topic: public offering price
+A. $18.05
+B. $19.95
+C. $20.00
+D. $20.95
+Answer: C. $20.00
+Why: Divide the NAV by 100% minus the sales charge: $19.00 divided by 0.95 is $20.00. The $1.00 charge is 5% of the $20.00 price.
+
+Q2. A client enters an order to buy a mutual fund at 11 a.m. What price does she pay?
+Topic: forward pricing
+A. The NAV from the previous close
+B. The fund's market price at 11 a.m.
+C. The next NAV calculated after her order, plus any sales charge
+D. The lowest NAV of that day
+Answer: C. The next NAV calculated after her order, plus any sales charge
+Why: This is forward pricing. A mutual fund works out its NAV once a day after the market closes, and every order that day gets that price.
+
+Q3. Which of these can trade at a price well below its net asset value?
+Topic: closed-end funds
+A. A mutual fund bought from the fund
+B. A closed-end fund
+C. A mutual fund redeemed with the fund
+D. A fixed annuity
+Answer: B. A closed-end fund
+Why: A closed-end fund trades between investors on an exchange, so its price is whatever buyers will pay. Mutual fund shares are bought and redeemed at NAV.
+
+Q4. A client wants to put $48,000 into a fund that has a breakpoint at $50,000. What should her representative do?
+Topic: breakpoint sales
+A. Enter the order for $48,000 without comment
+B. Tell her about the breakpoint and the letter of intent
+C. Split the money between two fund companies
+D. Suggest she invest a little less
+Answer: B. Tell her about the breakpoint and the letter of intent
+Why: She is close to a lower sales charge and must be told. Keeping quiet to earn the bigger charge is a breakpoint sale, which is a violation.
+
+Q5. In a variable annuity, who bears the investment risk?
+Topic: variable annuity risk
+A. The insurance company
+B. The investor
+C. The fund manager
+D. The federal government
+Answer: B. The investor
+Why: Her money sits in a separate account and its value moves with the investments she picked. In a fixed annuity, the insurance company takes the risk.
+
+Q6. A 50-year-old takes earnings out of a variable annuity she bought with after-tax money. How are those earnings taxed?
+Topic: annuity withdrawal taxes
+A. They are tax-free, because she paid in after-tax money
+B. As a capital gain
+C. As ordinary income, plus a 10% penalty
+D. As ordinary income, with no penalty
+Answer: C. As ordinary income, plus a 10% penalty
+Why: Annuity earnings are taxed as ordinary income when they come out, and before age 59 1/2 they usually owe a 10% federal penalty as well.

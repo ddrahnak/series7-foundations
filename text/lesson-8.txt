@@ -1,0 +1,225 @@
+SERIES 7 FOUNDATIONS - LESSON 8 OF 9: THE ECONOMY
+Plain-text copy of an interactive lesson, for a reader that cannot run the page.
+The lesson itself, to send a learner to: https://ddrahnak.github.io/series7-foundations/#lesson-8
+This file is generated from the lesson's source. It is a study aid, simplified on purpose.
+
+Big idea: The economy moves in a cycle of growth and slowdown. The Federal Reserve leans against that cycle by pushing interest rates up or down, and those rates, along with inflation, move the price of every investment in this course.
+
+## The business cycle
+
+The economy does not grow in a straight line. It speeds up, tops out, shrinks and bottoms out, again and again.
+
+[Picture: The business cycle drawn as a wave. It starts at a trough, rises through an expansion while output grows, reaches a peak, falls through a contraction while output shrinks, and ends at the next trough.]
+
+Caption: Output is measured by gross domestic product, or GDP: the value of the final goods and services produced in the country. The exam's rule of thumb for a recession is two quarters in a row of falling GDP.
+
+## Three kinds of signal
+
+Economists watch numbers called indicators. Some change direction before the economy does, some with it, and some after.
+
+[Picture: Three groups of economic indicators. Leading indicators turn before the economy: stock prices, building permits, new orders and new jobless claims. Coincident indicators turn with the economy: payroll jobs, factory output and personal income. Lagging indicators turn after the economy: the prime rate, time spent unemployed, and inventory compared with sales.]
+
+Caption: Leading indicators are about plans and expectations, so they move first. Investors buy and sell on what they expect, which is why stock prices tend to turn before the economy does.
+
+## The Fed's levers
+
+The Federal Reserve, or the Fed, is the central bank of the United States. It cools an economy that is running too hot and boosts one that is too slow, mostly by moving interest rates.
+
+[Picture: What the Fed does. To cool the economy it sells Treasuries, raises the discount rate and raises its federal funds target, which makes money scarcer and pushes rates up. To boost the economy it buys Treasuries, lowers the discount rate and lowers its federal funds target, which makes money plentiful and pushes rates down.]
+
+Caption: Cooling the economy is called tightening, and boosting it is called easing. Buying and selling Treasuries is called open market operations. When the Fed sells, buyers pay with money that leaves the banking system. When it buys, money flows in.
+
+### Four rates to know
+
+- Federal funds rate: what banks charge each other for overnight loans. The Fed sets a target for it, and the banks' own lending sets the actual rate.
+- Discount rate: what the Fed charges banks that borrow from it. The Fed sets this one itself.
+- Prime rate: what banks charge their most creditworthy business customers. Banks set it, and it tends to follow the federal funds rate.
+- Broker call rate: what banks charge brokerage firms on the loans behind customers' margin accounts.
+
+### Two more things
+
+- The reserve requirement is the share of deposits a bank must keep on hand. Raising it tightens and lowering it eases. The Fed has kept it at zero since March 2020, but it is still taught as a lever.
+- What the Fed does is monetary policy. Fiscal policy is taxing and spending, and it belongs to Congress and the President.
+
+## Inflation takes its share
+
+Inflation is a general rise in prices. It quietly reduces what every dollar of interest can buy.
+
+[Picture: A bond yield of 5 percent, minus inflation of 3 percent, leaves a real return of 2 percent.]
+
+Caption: Real return is the return after inflation. A bond that yields 5% while prices rise 3% leaves its owner only 2% better off. These numbers are made up.
+
+- The consumer price index, or CPI, is the usual measure of inflation. It tracks the price of a basket of things households buy.
+- Inflation hurts most where payments are fixed for a long time, such as long-term bonds.
+- Deflation is a general fall in prices. It is rare and tends to come with a deep slump.
+- Stagflation is high inflation in a weak economy with high unemployment.
+
+## Walk through the cycle
+
+Move through one full cycle and watch how the pieces fit together.
+
+[Interactive lab. The learner changes the settings below and the page recalculates. Worked examples are further down.]
+
+- Option: Expansion
+- Option: Peak
+- Option: Contraction
+- Option: Trough
+Slider: Where the economy is (from 0 to 100, starts at 25)
+
+This is a made-up, tidy cycle that shows the typical pattern. Real cycles are uneven, and no two are alike.
+
+### What to notice
+
+- The Fed raises rates to cool inflation and cuts them to fight a slowdown.
+- Rising rates push the prices of existing bonds down, and falling rates lift them, as in Lesson 3.
+- Stock prices are a leading indicator. The market tends to turn before the economy does.
+- Selling Treasuries pulls money out of the banking system. Buying them puts money in.
+
+## Who does well when
+
+Companies do not all feel the cycle the same way. It depends on whether people can put off buying what they sell.
+
+[Picture: Two kinds of stock. Cyclical stocks follow the economy: cars, homebuilding, airlines and machinery. Defensive stocks stay steady in any economy: food, utilities and medicine.]
+
+Caption: A family can wait a year to buy a car. It cannot wait a year to buy food or keep the lights on. Cyclical companies swing with the economy, and defensive companies sell about the same in good times and bad.
+
+## Matching the outlook to the client
+
+What a client expects from the economy changes what suits her.
+
+- Client: Expects rates to keep rising. What fits: Shorter-term bonds. Why: Short bonds lose the least when rates climb, and her money comes back sooner to reinvest at the higher rates.
+- Client: Fears a recession. What fits: Defensive stocks, high-quality bonds. Why: She wants holdings that keep their sales, and their payments, when the economy shrinks.
+- Client: Worries about inflation over decades. What fits: Stocks or TIPS. Why: A long fixed payment loses buying power every year. Stocks can grow, and TIPS rise with prices.
+
+## In your STC course
+
+This lesson supports Chapter 15 (Portfolio and Market Analysis) and Chapter 16 (Fundamental Analysis).
+
+Tracker topics: Economics and securities analysis.
+
+Not covered here: financial statements and ratios, reading price charts, the yield curve and exchange rates. Chapters 15 and 16 teach them.
+
+Next: Lesson 9, Matching investments to people
+
+## Worked examples from the lab
+What the page shows at particular settings, worked out by the lesson's own math.
+
+Setting: The starting setting
+- Where the economy is: Expansion
+- Chosen: Expansion
+- Output: Rising, Businesses are growing
+- Unemployment: Falling, Firms are hiring
+- Inflation: Rising, Demand pushes prices up
+- The Fed: Raises, rates, to cool inflation
+- Existing bond prices: Falling, as rates rise
+- Stocks that tend to lead: Cyclical, Sales grow with the economy
+- Picture: One business cycle drawn as a wave from trough to peak to trough. The marker is in the expansion phase, where output is growing.
+- In words: Businesses are hiring and people are spending. Prices start to climb, so the Fed raises rates to keep inflation in check, and that pushes the prices of existing bonds down.
+
+Setting: "Where the economy is" at its lowest
+- Where the economy is: Trough
+- Chosen: Trough
+- Output: Low, About to turn up
+- Unemployment: Highest, Hiring has not restarted
+- Inflation: Lowest, Little pressure on prices
+- The Fed: Holds low, rates, until growth returns
+- Existing bond prices: Highest, because rates are lowest
+- Stocks that tend to lead: Cyclical, They start to take the lead
+- Picture: One business cycle drawn as a wave from trough to peak to trough. The marker is in the trough phase, where output is at its low.
+- In words: The economy has hit bottom. Rates and inflation are low. Stock prices often start to rise here, before the economy itself turns, which is why they are a leading indicator.
+
+Setting: "Peak" chosen
+- Where the economy is: Peak
+- Chosen: Peak
+- Output: High, Growth is slowing
+- Unemployment: Lowest, Nearly everyone is working
+- Inflation: Highest, The economy is stretched
+- The Fed: Holds high, rates, until inflation cools
+- Existing bond prices: Lowest, because rates are highest
+- Stocks that tend to lead: Defensive, They start to take the lead
+- Picture: One business cycle drawn as a wave from trough to peak to trough. The marker is in the peak phase, where output is at its high.
+- In words: The economy is running as fast as it can. Inflation and interest rates are at their highest, which leaves existing bond prices at their lowest. Growth is about to stall.
+
+Setting: "Contraction" chosen
+- Where the economy is: Contraction
+- Chosen: Contraction
+- Output: Falling, Businesses are cutting back
+- Unemployment: Rising, Firms are laying off
+- Inflation: Easing, Demand is weak
+- The Fed: Cuts, rates, to revive spending
+- Existing bond prices: Rising, as rates fall
+- Stocks that tend to lead: Defensive, Their sales hold up
+- Picture: One business cycle drawn as a wave from trough to peak to trough. The marker is in the contraction phase, where output is shrinking.
+- In words: Spending and hiring are shrinking. Two quarters in a row of falling output is the rule of thumb for a recession. The Fed cuts rates to revive spending, which lifts the prices of existing bonds.
+
+## Words to own (glossary)
+- Gross domestic product (GDP): The value of the final goods and services produced in a country.
+- Business cycle: The repeating pattern of expansion, peak, contraction and trough in the economy.
+- Recession: A period when the economy shrinks, by rule of thumb two quarters in a row of falling GDP.
+- Inflation: A general rise in prices, which reduces what each dollar buys.
+- Deflation: A general fall in prices.
+- Consumer price index (CPI): The usual measure of inflation, based on the price of a basket of things households buy.
+- Real return: A return after subtracting inflation.
+- Monetary policy: The Fed's actions to change the supply of money and the level of interest rates.
+- Fiscal policy: Taxing and spending decisions made by Congress and the President.
+- Federal funds rate: The rate banks charge each other for overnight loans, which the Fed steers with a target.
+- Discount rate: The rate the Fed charges banks that borrow from it.
+- Open market operations: The Fed's buying and selling of Treasury securities to add or remove money from the banking system.
+- Leading indicator: A measure that tends to change direction before the economy does.
+- Defensive stock: Stock in a company whose sales hold steady in good times and bad, such as a food maker or a utility.
+
+## Check yourself (the six questions, with the answer key)
+
+Q1. The Fed wants to slow inflation. Which action fits?
+Topic: Fed tightening
+A. Buy Treasury securities in the open market
+B. Sell Treasury securities in the open market
+C. Lower the discount rate
+D. Lower its target for the federal funds rate
+Answer: B. Sell Treasury securities in the open market
+Why: Selling Treasuries pulls money out of the banking system, which pushes rates up and cools spending. The other three all ease.
+
+Q2. Which of these is a leading indicator?
+Topic: leading indicators
+A. The prime rate
+B. Payroll jobs
+C. Building permits for new homes
+D. How long people stay unemployed
+Answer: C. Building permits for new homes
+Why: A permit is a plan to build, so it moves before the economy does. Payroll jobs move with the economy, and the other two move after it.
+
+Q3. Which is an example of fiscal policy?
+Topic: fiscal policy
+A. The Fed raises the discount rate
+B. The Fed sells Treasury securities
+C. Congress cuts income tax rates
+D. Banks raise the prime rate
+Answer: C. Congress cuts income tax rates
+Why: Fiscal policy is taxing and spending by Congress and the President. What the Fed does is monetary policy.
+
+Q4. A recession is expected. Which stocks tend to hold up best?
+Topic: defensive stocks
+A. Carmakers and homebuilders
+B. Airlines and hotels
+C. Utilities and food companies
+D. Makers of heavy machinery
+Answer: C. Utilities and food companies
+Why: People keep buying food and electricity in any economy, so these defensive companies hold their sales. The others are cyclical.
+
+Q5. A bond yields 5% and inflation is running at 3%. What is the real return?
+Topic: real return
+A. 2%
+B. 3%
+C. 5%
+D. 8%
+Answer: A. 2%
+Why: Real return is the yield minus inflation: 5% minus 3% is 2%.
+
+Q6. Which of these rates does the Federal Reserve set itself?
+Topic: discount rate
+A. The prime rate
+B. The discount rate
+C. The broker call rate
+D. The rate on a 30-year mortgage
+Answer: B. The discount rate
+Why: The discount rate is what the Fed charges banks that borrow from it. Banks set the prime rate and the broker call rate.
