@@ -232,7 +232,7 @@ Foundations.register({
     <p>This lesson supports Chapter 9 (Investment Companies) and Chapter 10 (Variable Products).</p>
     <p class="muted">Tracker topics: Mutual funds, ETFs and other investment companies; Variable annuities and insurance products.</p>
     <p class="muted">Not covered here: the assumed interest rate, the ways an annuity can pay out, and variable life insurance. Chapter 10 teaches them.</p>
-    <p class="muted">Lesson 7, Options, comes next.</p>
+    <p><a href="#lesson-7">Next: Lesson 7, Options</a></p>
   </div>
 </section>
 <footer>A study aid written for this course. It is simplified on purpose. Your STC materials are the authority on exam details.</footer>

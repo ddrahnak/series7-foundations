@@ -131,6 +131,35 @@ const mathChecks = {
       ok(shares > prevShares, `L6 at $${amount} more money buys more shares`);
       prevPct = pct; prevShares = shares;
     }
+  },
+  'lesson-7': m => {
+    const K = m.STRIKE, P = m.PREMIUM;
+    ok(K === 50 && P === 3 && m.SIZE === 100, 'L7 illustrative option: 50 strike, 3 premium, 100 shares');
+    ok(m.intrinsic('call', 50, 58) === 8 && m.intrinsic('put', 50, 58) === 0, 'L7 at 58 the 50 call is worth 8 and the 50 put is worth 0');
+    ok(m.intrinsic('put', 50, 46) === 4 && m.intrinsic('call', 50, 46) === 0, 'L7 at 46 the 50 put is worth 4 and the 50 call is worth 0');
+    ok(m.intrinsic('call', 50, 57) === 7, 'L7 at 57 the 50 call has 7 of intrinsic value');
+    ok(m.profit('call', 'buy', 50, 3, 58) === 500, 'L7 buy the 50 call at 3, stock at 58: +$500');
+    ok(m.profit('call', 'buy', 50, 3, 45) === -300, 'L7 buy the 50 call at 3, stock at 45: -$300');
+    ok(m.profit('put', 'buy', 50, 3, 40) === 700, 'L7 buy the 50 put at 3, stock at 40: +$700');
+    ok(m.profit('call', 'sell', 50, 3, 60) === -700, 'L7 sell the 50 call at 3, stock at 60: -$700');
+    ok(m.profit('put', 'sell', 50, 3, 55) === 300, 'L7 sell the 50 put at 3, stock at 55: +$300');
+    ok(m.breakeven('call', 50, 3) === 53 && m.breakeven('put', 50, 3) === 47, 'L7 breakeven: call 53, put 47');
+    ok(m.maxGain('call', 'buy', 50, 3) === Infinity && m.maxLoss('call', 'buy', 50, 3) === 300, 'L7 buy a call: no limit on the gain, $300 at most lost');
+    ok(m.maxGain('put', 'buy', 50, 3) === 4700 && m.maxLoss('put', 'buy', 50, 3) === 300, 'L7 buy a put: $4,700 at most made, $300 at most lost');
+    ok(m.maxGain('call', 'sell', 50, 3) === 300 && m.maxLoss('call', 'sell', 50, 3) === Infinity, 'L7 sell a call: $300 at most made, no limit on the loss');
+    ok(m.maxGain('put', 'sell', 50, 3) === 300 && m.maxLoss('put', 'sell', 50, 3) === 4700, 'L7 sell a put: $300 at most made, $4,700 at most lost');
+    for (const type of ['call', 'put']) {
+      ok(m.profit(type, 'buy', K, P, m.breakeven(type, K, P)) === 0, `L7 ${type}: profit is zero at the breakeven price`);
+      ok(m.profit(type, 'buy', K, P, 0) === (type === 'put' ? m.maxGain('put', 'buy', K, P) : -300), `L7 ${type}: result with the stock at zero`);
+      for (let price = 30; price <= 70; price++) {
+        const buy = m.profit(type, 'buy', K, P, price), sell = m.profit(type, 'sell', K, P, price);
+        ok(buy + sell === 0, `L7 ${type} at ${price}: buyer and seller add to zero`);
+        ok(buy >= -m.maxLoss(type, 'buy', K, P) && buy <= m.maxGain(type, 'buy', K, P), `L7 ${type} at ${price}: the buyer stays inside her limits`);
+        ok(sell <= m.maxGain(type, 'sell', K, P) && sell >= -m.maxLoss(type, 'sell', K, P), `L7 ${type} at ${price}: the seller stays inside her limits`);
+        ok(Math.abs(buy) <= 2000, `L7 ${type} at ${price}: the result fits on the chart`);
+        ok(m.intrinsic(type, K, price) >= 0, `L7 ${type} at ${price}: intrinsic value is never negative`);
+      }
+    }
   }
 };
 
